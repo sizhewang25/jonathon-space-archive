@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec  2 0030:50
+# Updated 2026 Dec  3 0000:50
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -14855,7 +14855,7 @@
 2021-082 	2021 Sep 14 0355:50	2021-082G	P      R mM 	Starlink 3084	Starlink Group 2-1-06	S49136    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082H	P      L mM 	Starlink 3055	Starlink Group 2-1-07	S49137    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082J	P      L  M 	Starlink 3058	Starlink Group 2-1-08	S49138    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2021-082 	2021 Sep 14 0355:50	2021-082K	P      L cM 	Starlink 3057	Starlink Group 2-1-09	S49139    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2021-082 	2021 Sep 14 0355:50	2021-082K	P      R cM 	Starlink 3057	Starlink Group 2-1-09	S49139    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082L	P      R+cM 	Starlink 3118	Starlink Group 2-1-10	S49140    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082M	P      L  M 	Starlink 3093	Starlink Group 2-1-11	S49141    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082N	P      R cM 	Starlink 3042	Starlink Group 2-1-12	S49142    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -32344,3 +32344,4 @@
 2026-272 	2026 Nov 30 0422:05	2026-272Y	P      DC   	USA 842	SBST R-7 PL23	S101550   	SFSSC	US	Falcon 9	xxx/B1082.27 F708	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-273 	2026 Dec  1 0149	2026-273A	P           	Tiangang Xitong 01-01	TGXT 01-01	S101551   	HUOYAN	CN	Lijian-1	Y17	DFHT	YJ	LP4	-	-	ZKYT	CN	OS  	nasaspaceflight.com
 2026-273 	2026 Dec  1 0149	2026-273B	P           	Tiangang Xitong 01-02	TGXT 01-02	S101552   	HUOYAN	CN	Lijian-1	Y17	DFHT	YJ	LP4	-	-	ZKYT	CN	OS  	nasaspaceflight.com
+2026-274 	2026 Dec  2 1156	-	-	-	-	-	-	-	Kuaizhou-11	Yx	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
