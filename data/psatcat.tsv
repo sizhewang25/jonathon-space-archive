@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec  3 0002:45
+# Updated 2026 Dec  4 0103:57
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -1814,7 +1814,7 @@ S07544    	1974-093A	[Intelsat 4 F-8]	1974 Nov 21 	1985 Aug 20?	1985 Aug 20?	198
 S07547    	1974-094A	Skynet 2B	1974 Nov 23 	1994	1994?	1994?	-	Skynet	-	-	M	D	COM	U	RAF Oakhanger	-	UK	ST/SG/SER.E/214	 1437.8 	   35760	   35815	  9.2 	1994 Jan 13 	   35776	   35819	 12.30 	-
 S07551    	1974-095A	Cosmos-696	1974 Nov 27 	1974 Dec  9	1974 Dec  9	1974 Dec  9 0638?	-	Zenit-2M	-	-	D	D	IMG	U	-	-	SU	A/AC.105/INF.307	-	     212	     345	 72.9 	1974 Dec  8 	     201	     311	 72.85 	-
 S07561    	1974-096A	Soyuz-16	1974 Dec  2 	1974 Dec  8	1974 Dec  8	1974 Dec  8 0804	-	7K-TM	-	-	M	C	SS	U	-	-	SU	A/AC.105/INF.307	-	     177	     223	 51.8 	1974 Dec  8 	    -184	     211	 51.77 	-
-S07567    	1974-097A	Helios 1	1974 Dec 10 	1985	1981?	1985?	-	DLR Helios	-	-	-	C	PLAN	U	-	P/F/MM*	D	A/AC.105/INF.380	-	-	-	-	-	       0	       0	  0.00 	Solar probe
+S07567    	1974-097A	Helios 1	1974 Dec 10 	1985	1981?	1986 Mar 15	-	DLR Helios	-	-	-	C	PLAN	U	-	P/F/MM*	D	A/AC.105/INF.380	-	-	-	-	-	       0	       0	  0.00 	Solar probe
 S07568    	1974-097B	Centaur TC-2	1974 Dec 10 	1974 Dec 10	1974 Dec 10	1974 Dec 10 1200?	-	Centaur HCO	-	-	-	C	TECH	U	-	-	[US]	-	-	-	-	-	1974 Dec 10 	    1765	  157261	 31.77 	-
 S07571    	1974-098A	Cosmos-697	1974 Dec 13 	1974 Dec 25	1974 Dec 25	1974 Dec 25 0450?	-	Feniks	-	-	M	D	IMG	U	-	-	SU	A/AC.105/INF.307	-	     182	     415	 62.8 	1974 Dec 24 	     175	     376	 62.80 	-
 S07574    	1974-099A	Meteor	1974 Dec 17 	1975 Jul 10	1975 Jul 10	1975 Jul 10	-	Meteor C	-	-	-	D	MET	U	-	-	SU	A/AC.105/INF.307	-	     861	     910	 81.2 	1974 Dec 20 	     840	     896	 81.24 	-
@@ -1992,7 +1992,7 @@ S08519    	1975-124A	Meteor	1975 Dec 25 	1976 Oct 15	1976 Oct 15	1976 Oct 15	-	M
 S08521    	1975-125A	Molniya-3	1975 Dec 27 	1978 Mar  1	1978 Mar  1	1978 Mar  1	-	Molniya-3	-	-	M	C	COM	U	-	-	SU	A/AC.105/INF.336	-	     470	   40800	 62.8 	1978 Mar 20 	     470	   39879	 63.39 	-
 S08530    	1976-001A	Cosmos-787	1976 Jan  6 	1976?	1976?	1976?	-	Tselina-OM	-	-	-	D	SIG	U	-	-	SU	A/AC.105/INF.341	-	     519	     564	 74.0 	1976 Jan  8 	     517	     545	 74.03 	-
 S08551    	1976-002A	Cosmos-788	1976 Jan  7 	1976 Jan 20	1976 Jan 20	1976 Jan 20 0604?	-	Zenit-4MK	-	-	M	D	IMG	U	-	-	SU	A/AC.105/INF.341	-	     191	     343	 62.8 	1976 Jan 20 	    -189	     269	 62.80 	-
-S08582    	1976-003A	[Helios 2]	1976 Jan 15 	1980 May 15	1980 May 15	1980 May 15	-	DLR Helios	-	-	-	C	PLAN	U	-	PL	US*	A/AC.105/INF.342	-	-	-	-	-	       0	       0	  0.00 	Solar probe
+S08582    	1976-003A	[Helios 2]	1976 Jan 15 	1980 May 15	1980 Mar  3	1981 Jan  8	-	DLR Helios	-	-	-	C	PLAN	U	-	PL	US*	A/AC.105/INF.342	-	-	-	-	-	       0	       0	  0.00 	Solar probe
 S08583    	1976-003B	Centaur TC-5	1976 Jan 15 	1976 Jan 15	1976 Jan 15	1976 Jan 15 1440	-	Centaur HCO	-	-	-	C	TECH	U	-	-	[US]	-	-	-	-	-	1976 Jan 15 	    1485	 -171109	 28.48 	-
 S08585    	1976-004A	[CTS 1]	1976 Jan 17 	1979 Dec  8	1979 Dec  8	1979 Dec  8	-	CTS	-	-	M	C	COM	U	-	-	US*	A/AC.105/INF.342	 1436.2 	   35781	   35796	  0.7 	1979 Dec 13 	   35705	   35864	  1.56 	-
 S08591    	1976-005A	Cosmos-789	1976 Jan 20 	1977 Sep 12	1977 Sep 12	1977 Sep 12?	-	Parus	1 PB	-	-	D	NAV	U	-	-	SU	A/AC.105/INF.341	-	     993	    1029	 83.0 	1976 Jan 24 	     973	    1015	 82.97 	-
@@ -2514,7 +2514,7 @@ S11082    	1978-099A	Intercosmos-18	1978 Oct 24 	1981 Mar 17	1981 Mar 17	1981 Ma
 S11084    	1978-100A	Cosmos-1045	1978 Oct 26 	1978 Oct	1978 Oct	1978 Oct	-	Meteor-2	-	-	-	C	MET	S	-	-	SU	ST/SG/SER.E/017	  120.4 	    1688	    1724	 82.6 	1978 Oct 30 	    1685	    1705	 82.54 	-
 S11085    	1978-100B	Radio-1	1978 Oct 26 	1990?	1993?	1993?	-	Radio RS	-	-	-	D	COM	U	-	-	SU	ST/SG/SER.E/017	-	-	-	-	1978 Oct 29 	    1686	    1707	 82.55 	-
 S11086    	1978-100C	Radio-2	1978 Oct 26 	1979 Jul	1979 Jul	1979 Jul	-	Radio RS	-	-	-	D	COM	U	-	-	SU	ST/SG/SER.E/017	-	-	-	-	1978 Oct 28 	    1686	    1706	 82.55 	-
-S11088    	1978-101A	Prognoz-7	1978 Oct 30 	1979 Apr 13	1979 Apr 13	1979 Apr 13	-	SO-M	-	-	-	C	SCI/AST	U	-	P/F/UVA/GRA*	SU	ST/SG/SER.E/017	 5888.0 	     483	  202965	 65.0 	1980 Oct 18 	     177	  203053	 69.55 	Geocorona, GRBs
+S11088    	1978-101A	Prognoz-7	1978 Oct 30 	1979 Apr 13	1979 Apr 13	1979 May 31	-	SO-M	-	-	-	C	SCI/AST	U	-	P/F/UVA/GRA*	SU	ST/SG/SER.E/017	 5888.0 	     483	  202965	 65.0 	1980 Oct 18 	     177	  203053	 69.55 	Geocorona, GRBs
 S11098    	1978-102A	Cosmos-1046	1978 Nov  1 	1978 Nov 13	1978 Nov 13	1978 Nov 13 0651?	-	Orion	-	-	D	D	IMG	U	-	-	SU	ST/SG/SER.E/018	   89.9 	     212	     353	 72.9 	1978 Nov 13 	    -168	     239	 72.87 	-
 S11101    	1978-103A	[HEAO 2]	1978 Nov 13 	1981 Apr 26	1981 Apr 26	1981 Apr 26	-	HEAO	-	-	-	C	AST	U	-	XRA*	US	ST/SG/SER.E/019	   95.4 	     526	     547	 23.5 	1978 Nov 15 	     522	     542	 23.51 	First X-ray imaging observatory
 S11105    	1978-102E	KBE	1978 Nov  1 	1978 Nov 13	1978 Nov 13	1978 Nov 13 0618?	-	Cap B	-	-	-	D	TECH	U	-	-	[SU]	-	-	-	-	-	1978 Nov 13 	     198	     361	 73.13 	-
@@ -2654,7 +2654,7 @@ S11514    	1979-063E	Kosmos-1112 SS 3	1979 Jul  6 	1979 Aug 28	1979 Aug 28	1979 
 S11515    	1979-079A	Cosmos-1126	1979 Aug 31 	1979 Sep 14	1979 Sep 14	1979 Sep 14 0736?	-	Zenit-6	-	-	M	D	IMG	U	-	-	SU	ST/SG/SER.E/027	   90.5 	     208	     421	 72.9 	1979 Sep 14 	     -77	     386	 72.86 	-
 S11520    	1979-080A	Cosmos-1127	1979 Sep  5 	1979 Sep 18	1979 Sep 18	1979 Sep 18 0654?	-	Resurs-F1	-	-	M	C	IMG	U	-	-	SU	ST/SG/SER.E/029	   89.4 	     226	     300	 81.4 	1979 Sep 18 	    -162	     259	 81.34 	-
 S11529    	1979-081A	Cosmos-1128	1979 Sep 14 	1979 Sep 27	1979 Sep 27	1979 Sep 27 0728?	-	Zenit-4MKM	-	-	M	D	IMG	U	-	-	SU	ST/SG/SER.E/029	   89.6 	     184	     352	 62.8 	1979 Sep 27 	    -183	     262	 62.80 	-
-S11532    	1979-082A	[HEAO 3]	1979 Sep 20 	1981 May 20	1981 May 20	1981 May 20	-	HEAO	-	-	-	C	AST	U	-	GRA*	US	ST/SG/SER.E/028	   94.5 	     485	     504	 43.6 	1979 Sep 23 	     484	     502	 43.61 	Gamma rays, cosmic rays
+S11532    	1979-082A	[HEAO 3]	1979 Sep 20 	1981 May 20	1981 May 20	1981 May 29	-	HEAO	-	-	-	C	AST	U	-	GRA*	US	ST/SG/SER.E/028	   94.5 	     485	     504	 43.6 	1979 Sep 23 	     484	     502	 43.61 	Gamma rays, cosmic rays
 S11535    	1979-063F	Kosmos-1112 SS 4	1979 Jul  6 	1979 Sep 20	1979 Sep 20	1979 Sep 20	-	ESO	-	-	-	D	CAL	U	-	-	-	-	-	-	-	-	1979 Sep 25 	     330	     499	 50.72 	-
 S11536    	1979-083A	Cosmos-1129	1979 Sep 25 	1979 Oct 14	1979 Oct 14	1979 Oct 14 0330?	-	Bion	-	-	D	C	BIO	U	-	-	SU	ST/SG/SER.E/029	   90.5 	     226	     406	 62.8 	1979 Oct 14 	    -207	     330	 62.81 	-
 S11538    	1979-084A	Cosmos-1130	1979 Sep 25 	1981?	1981?	1981?	-	Strela-1M	A	-	-	D	COM	U	-	-	SU	ST/SG/SER.E/029	  115.0 	    1446	    1515	 74.0 	1979 Sep 30 	    1398	    1480	 74.03 	-
@@ -3017,11 +3017,11 @@ S12897    	1981-102A	Raduga	1981 Oct  9 	1987 Jul?	1987 Jul?	1987 Jul?	-	Raduga	
 S12903    	1981-103A	Cosmos-1315	1981 Oct 13 	1983?	1983?	1983?	-	Tselina-D	-	-	-	D	SIG	S	-	-	SU	ST/SG/SER.E/060	   97.7 	     628	     685	 81.2 	1981 Oct 17 	     625	     664	 81.19 	-
 S12905    	1981-104A	Cosmos-1316	1981 Oct 15 	1981 Oct 29	1981 Oct 29	1981 Oct 29 0637?	-	Zenit-6	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/060	   90.5 	     215	     407	 70.3 	1981 Oct 29 	    -182	     251	 70.33 	-
 S12915    	1981-105A	Molniya-3	1981 Oct 17 	1987 Mar 16	1987 Mar 16	1987 Mar 16	-	Molniya-3	-	-	M	C	COM	S	-	-	SU	ST/SG/SER.E/060	  736.0 	     649	   40644	 63.0 	1987 Jun 25 	    2396	   37762	 64.50 	-
-S12927    	1981-106A	Venera-13	1981 Oct 30 	1982 Jun 10	1983 Mar?	1983 Mar?	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/060	-	-	-	-	-	       0	       0	  0.00 	Venus probe
+S12927    	1981-106A	Venera-13	1981 Oct 30 	1982 Jun 10	1983 Apr 25	1983 Apr 25	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/060	-	-	-	-	-	       0	       0	  0.00 	Venus probe
 S12930    	1981-107A	-	1981 Oct 31 	1982	1991?	1991?	-	VORTEX	-	-	M	D	SIG	S	-	-	US	ST/SG/SER.E/059	   90.4 	     134	     382	 29.3 	2006 Jul 17 	   31728	   39876	  7.25 	-
 S12933    	1981-108A	Cosmos-1317	1981 Oct 31 	1984 Jan 25	1984 Jan 25	1984 Jan 25	-	Oko C	-	-	M	D	EW	S	-	-	SU	ST/SG/SER.E/062	  726.0 	     636	   40165	 62.9 	1984 Jan 27 	    1321	   39095	 62.79 	-
 S12936    	1981-109A	Cosmos-1318	1981 Nov  3 	1981 Dec  4	1981 Dec  4	1981 Dec  4 0209?	-	Feniks	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/062	   89.8 	     183	     379	 67.2 	1981 Dec  3 	     161	     288	 67.13 	-
-S12938    	1981-110A	Venera-14	1981 Nov  4 	1983 Mar?	1983 Mar?	1983 Mar?	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/062	-	-	-	-	-	       0	       0	  0.00 	Venus probe
+S12938    	1981-110A	Venera-14	1981 Nov  4 	1983 Apr  9	1983 Apr  9	1983 Apr  9	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/062	-	-	-	-	-	       0	       0	  0.00 	Venus probe
 S12953    	1981-111A	[STS 2]	1981 Nov 12 	1981 Nov 14	1981 Nov 14	1981 Nov 14 2123	-	OV-102	-	-	M	C	SS	S	-	ATM	US	ST/SG/SER.E/063	   88.9 	     219	     229	 38.0 	1981 Nov 14 	     -53	     255	 38.03 	Lightning
 S12954    	1981-112A	Cosmos-1319	1981 Nov 13 	1981 Nov 27	1981 Nov 27	1981 Nov 27 0658?	-	Zenit-6	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/062	   90.4 	     216	     400	 70.4 	1981 Nov 27 	     -79	     395	 70.36 	-
 S12959    	1981-113A	Molniya-1	1981 Nov 17 	1986 Oct?	1986 Oct?	1986 Oct?	-	Molniya-1K	-	-	M	D	COM	S	-	-	SU	ST/SG/SER.E/062	  702.0 	     472	   39117	 62.8 	1986 Oct  2 	     442	   39913	 64.09 	-
@@ -3235,7 +3235,7 @@ S13766    	1983-002F	Cosmos-1434	1983 Jan 19 	1985?	1985?	1985?	-	Strela-1M	A	-	
 S13767    	1983-002G	Cosmos-1435	1983 Jan 19 	1985?	1985?	1985?	-	Strela-1M	A	-	-	D	COM	S	-	-	SU	ST/SG/SER.E/080	  115.3 	    1449	    1513	 74.0 	1983 Jan 21 	    1415	    1468	 74.02 	-
 S13768    	1983-002H	Cosmos-1436	1983 Jan 19 	1985?	1985?	1985?	-	Strela-1M	A	-	-	D	COM	S	-	-	SU	ST/SG/SER.E/080	  115.3 	    1449	    1513	 74.0 	1983 Jan 21 	    1399	    1466	 74.02 	-
 S13770    	1983-003A	Cosmos-1437	1983 Jan 20 	1985?	1985?	1985?	-	Tselina-D	-	-	-	D	SIG	S	-	-	SU	ST/SG/SER.E/080	   97.6 	     629	     678	 81.2 	1983 Feb  7 	     627	     655	 81.17 	-
-S13777    	1983-004A	[IRAS]	1983 Jan 26 	1985 Nov 21	1985 Nov 21	1985 Nov 21	-	IRAS	-	-	-	C	AST	S	-	IRA*	US	ST/SG/SER.E/081	  103.0 	     891	     908	 99.1 	1983 Feb  6 	     894	     911	 99.10 	IR sky survey
+S13777    	1983-004A	[IRAS]	1983 Jan 26 	1985 Nov 21	1983 Nov 22	1985 Nov 21	-	IRAS	-	-	-	C	AST	S	-	IRA*	US	ST/SG/SER.E/081	  103.0 	     891	     908	 99.1 	1983 Feb  6 	     894	     911	 99.10 	IR sky survey
 S13779    	1983-005A	Cosmos-1438	1983 Jan 27 	1983 Feb  7	1983 Feb  7	1983 Feb  7 0553?	-	Zenit-6	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/080	   88.9 	     213	     254	 70.4 	1983 Feb  7 	    -220	     254	 70.39 	-
 S13782    	1983-006A	CS-2a	1983 Feb  4 	1990 Dec  4	1990 Dec  4	1990 Dec  4	-	CS	-	-	M	C	COM	S	-	-	J	A/AC.105/INF.393	 1436.0 	   35783	   35787	  0.1 	1990 Dec 14 	   36005	   36057	  3.26 	-
 S13784    	1983-007A	Cosmos-1439	1983 Feb  6 	1983 Feb 22	1983 Feb 22	1983 Feb 22 0840?	-	Feniks	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/082	   89.7 	     180	     371	 70.4 	1983 Feb 22 	     165	     318	 70.33 	-
@@ -3350,8 +3350,8 @@ S14087    	1983-049A	Cosmos-1465	1983 May 26 	1983 Aug?	1983 Aug?	1983 Aug?	-	Ta
 S14089    	1983-050A	Cosmos-1466	1983 May 26 	1983 Jul  6	1983 Jul  6	1983 Jul  6 0028?	-	Oktan	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/089	   89.7 	     180	     367	 64.9 	1983 Jul  5 	     159	     311	 64.86 	-
 S14095    	1983-051A	Exosat	1983 May 26 	1986 Apr  9	1986 Apr  9	1986 Apr  9	-	ESA Ast	-	-	-	C	AST	S	-	XRA*	I-ESA	ST/SG/SER.E/085	 5430.0 	     340	  192000	 72.5 	1986 May  6 	     108	  191099	 75.12 	X-ray telescope
 S14100    	1983-052A	Cosmos-1467	1983 May 31 	1983 Jun 12	1983 Jun 12	1983 Jun 12 0635?	-	Zenit-6	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/089	   90.0 	     209	     389	 72.9 	1983 Jun 12 	     -72	     398	 72.86 	-
-S14104    	1983-053A	Venera-15	1983 Jun  2 	1985 Mar	1985 Mar	1985 Mar	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/090	-	-	-	-	-	       0	       0	  0.00 	Venus radar
-S14107    	1983-054A	Venera-16	1983 Jun  7 	1985 Mar	1985 Mar	1985 Mar	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/090	-	-	-	-	-	       0	       0	  0.00 	Venus radar
+S14104    	1983-053A	Venera-15	1983 Jun  2 	1985 Jan  5	1985 Jan  5	1985 Jan  5	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/090	-	-	-	-	-	       0	       0	  0.00 	Venus radar
+S14107    	1983-054A	Venera-16	1983 Jun  7 	1985 Jun 13	1985 Jun 13	1985 Jun 13	-	4V-1	-	-	M	C	PLAN	S	-	PL	SU	ST/SG/SER.E/090	-	-	-	-	-	       0	       0	  0.00 	Venus radar
 S14110    	1983-055A	Cosmos-1468	1983 Jun  7 	1983 Jun 21	1983 Jun 21	1983 Jun 21 0434?	-	Resurs-F1	-	-	M	C	IMG	S	-	-	SU	ST/SG/SER.E/090	   89.3 	     227	     283	 82.3 	1983 Jun 21 	    -165	     263	 82.34 	-
 S14112    	1983-056A	-	1983 Jun  9 	1984?	1988?	1988?	-	PARCAE	-	-	-	D	SIG	S	-	-	US	ST/SG/SER.E/096	  107.4 	    1049	    1167	 63.4 	-	       0	       0	  0.00 	-
 S14123    	1983-057A	Cosmos-1469	1983 Jun 14 	1983 Jun 24	1983 Jun 24	1983 Jun 24 0745?	-	Zenit-6	-	-	M	D	IMG	S	-	-	SU	ST/SG/SER.E/090	   90.0 	     211	     377	 72.8 	1983 Jun 24 	    -188	     249	 72.85 	-
@@ -7961,7 +7961,7 @@ S41038    	2015-069A	29th Remote Sensing Sat.	2015 Nov 26 	2022 Apr 29	2022 Apr?
 S41043    	2015-070A	LISA Pathfinder	2015 Dec  3 	2017 Jul 18	2017 Jul 18	2017 Jul 18	-	ESA Plan	-	-	M	C	AST	S	-	-	I-ESA	ST/SG/SER.E/819	-	-	-	-	-	       0	       0	  0.00 	-
 S41098    	2015-071A	Cosmos-2511	2015 Dec  5 	2015 Dec  8	2015 Dec  8	2015 Dec  8	-	Kanopus	-	-	-	D	IMG	F	-	-	RU	ST/SG/SER.E/764	   87.6 	      91	     235	 98.2 	2015 Dec  8 	      88	     297	 98.16 	-
 S41099    	2015-071B	Cosmos-2512	2015 Dec  5 	2015 Dec  5?	2015 Dec  5?	2015 Dec  5?	-	SKRL	-	-	-	D	CAL	S	-	-	RU	ST/SG/SER.E/764	   98.6 	     690	     695	 98.2 	2015 Dec  7 	     684	     693	 98.18 	-
-S41101    	2015-072A	Cygnus ORB-4	2015 Dec  6 	2016 Feb 20	2016 Feb 20	2016 Feb 20	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/796	   89.2 	     392	     398	 51.6 	2016 Feb 20 	      49	     388	 51.64 	-
+S41101    	2015-072A	Cygnus ORB-4	2015 Dec  6 	2016 Feb 20	2016 Feb 20	2016 Feb 20	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/796	   89.2 	     392	     398	 51.6 	2016 Feb 20 	      49	     388	 51.64 	-
 S41103    	2015-073A	ZX-1C	2015 Dec  9 	2023 May 25	2023 May 26	2023 Jun 24	-	Fenghuo	-	-	M	D	COM	S	-	-	CN	ST/SG/SER.E/789	-	-	-	-	2023 Jun 26 	   36085	   36110	  4.33 	-
 S41105    	2015-074A	Elektro-L 2	2015 Dec 11 	2023 Feb 22	*	*	-	Elektro-L	-	-	M	C	MET	S	-	-	RU	ST/SG/SER.E/764	 1429.0 	   35505	   35826	  0.5 	2026 Aug  7 	   35781	   35792	  6.82 	-
 S41121    	2015-075A	Cosmos-2513	2015 Dec 13 	2023 Feb 23	*	*	-	Garpun	-	-	M	D	COM	S	-	-	RU	ST/SG/SER.E/764	 1423.0 	   35446	   35628	  0.0 	2026 Aug  7 	   35779	   35793	  0.05 	-
@@ -8012,7 +8012,7 @@ S41384    	2016-015A	IRNSS-R1F	2016 Mar 10 	2023 Feb 23	*	*	-	IRNSS	-	-	M	C	NAV	
 S41386    	2016-016A	Resurs-P No. 3	2016 Mar 13 	2022 Nov 11	2022 Nov 11	2022 Nov 11	-	ResursP	-	-	M	C	IMG	S	-	-	RU	ST/SG/SER.E/771	   91.9 	     290	     474	 97.3 	2022 Nov 13 	     385	     400	 97.19 	-
 S41388    	2016-017A	ExoMars Trace Gas Orbiter	2016 Mar 14 	2023 Feb	*	*	-	ESA Plan	-	-	M	C	PLAN	S	-	-	I-ESA	ST/SG/SER.E/819	-	-	-	-	-	       0	       0	  0.00 	-
 S41391    	2016-018A	Soyuz TMA-20M	2016 Mar 18 	2016 Sep  7	2016 Sep  7	2016 Sep  7 0113	-	7K-STMM	-	-	M	C	SS	S	TsUP	-	RU	ST/SG/SER.E/771	   88.7 	     199	     247	 51.7 	2016 Sep  6 	     401	     405	 51.65 	-
-S41393    	2016-019A	Cygnus OA-6	2016 Mar 23 	2016 Jun 22	2016 Jun 22	2016 Jun 22	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/800	   89.2 	     244	     250	 51.6 	2016 Jun 22 	      56	     387	 51.64 	-
+S41393    	2016-019A	Cygnus OA-6	2016 Mar 23 	2016 Jun 22	2016 Jun 22	2016 Jun 22	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/800	   89.2 	     244	     250	 51.6 	2016 Jun 22 	      56	     387	 51.64 	-
 S41394    	2016-020A	Kosmos-2515	2016 Mar 24 	2017?	2017?	2017?	-	Bars	-	-	M	D	IMG	S	-	-	RU	ST/SG/SER.E/771	   93.3 	     340	     568	 97.6 	2017 Jan  2 	     546	     595	 97.66 	-
 S41434    	2016-021A	BD-IGSO-6	2016 Mar 29 	2023 Feb	*	*	-	Beidou-2I	3	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/789	-	-	-	-	2026 Aug  7 	   35529	   36033	 60.30 	-
 S41436    	2016-022A	Progress MS-02	2016 Mar 31 	2016 Oct 14	2016 Oct 14	2016 Oct 14	-	Progress MS	-	-	M	C	SS	S	TsUP	-	RU	ST/SG/SER.E/771	   88.6 	     193	     241	 51.7 	2016 Oct 13 	     399	     409	 51.64 	-
@@ -8153,7 +8153,7 @@ S41790    	2016-059H	SCATSAT-1	2016 Sep 26 	2021 Feb 28	2021 Feb 28	2024 Sep 26	
 S41793    	2016-060A	GSAT-18	2016 Oct  5 	2023 Feb 24	*	*	-	GSAT I3K	-	-	M	C	COM	S	-	-	IN	ST/SG/SER.E/820	 1436.0 	   35757	   35817	  0.0 	2026 Aug  7 	   35769	   35803	  0.02 	-
 S41794    	2016-060B	Sky Muster II	2016 Oct  5 	2023 Feb 24	*	*	-	NBN	-	-	M	B	COM	S	-	-	AU	ST/SG/SER.E/861	 1436.1 	   35780	   35780	  0.0 	2026 Aug  7 	   35781	   35792	  0.01 	-
 S41812    	2016-061A	Shenzhou 11 hao	2016 Oct 16 	2016 Nov 18	2016 Nov 18	2016 Nov 18 0559	-	Shenzhou	-	-	M	C	SS	S	-	-	CN	ST/SG/SER.E/898	   90.2 	     200	     380	 42.8 	2016 Nov 17 	     375	     386	 42.78 	-
-S41818    	2016-062A	Cygnus OA-5	2016 Oct 17 	2016 Nov 27	2016 Nov 27	2016 Nov 27	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/802	   94.6 	     496	     504	 51.6 	2016 Nov 27 	     495	     503	 51.64 	-
+S41818    	2016-062A	Cygnus OA-5	2016 Oct 17 	2016 Nov 27	2016 Nov 27	2016 Nov 27	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/802	   94.6 	     496	     504	 51.6 	2016 Nov 27 	     495	     503	 51.64 	-
 S41820    	2016-063A	Soyuz MS-02	2016 Oct 19 	2017 Apr 10	2017 Apr 10	2017 Apr 10 1120	-	Soyuz MS	-	-	M	C	SS	S	TsUP	-	RU	ST/SG/SER.E/786	   88.7 	     198	     254	 51.7 	2017 Apr 10 	     -31	     406	 51.64 	-
 S41834    	2016-057H	Banxing 2 hao	2016 Sep 15 	2016 Dec?	2016 Dec?	2016 Dec?	-	Shenzhou SS	-	-	-	C	TECH	S	-	-	CN	ST/SG/SER.E/898	   91.0 	     378	     393	 42.7 	2016 Oct 25 	     374	     383	 42.78 	-
 S41836    	2016-064A	Himawari 9	2016 Nov  2 	2023 Feb 23	*	*	-	GMS	-	-	M	C	MET	S	-	-	J	ST/SG/SER.E/812	 1436.1 	   35784	   35791	  0.1 	2026 Aug  7 	   35777	   35797	  0.02 	-
@@ -8357,7 +8357,7 @@ S42072    	2017-015A	2017-015A	2017 Mar 17 	2022 Sep	*	*	-	IGS-R-G3	-	-	M	D	IMG-
 S42075    	2017-016A	WGS 9 (USA 275)	2017 Mar 19 	2023 Feb 25	*	*	-	WGS	-	-	M	D	COM	S	-	-	US	ST/SG/SER.E/803	  809.2 	     471	   44303	 27.0 	2026 Aug  7 	   35785	   35788	  0.02 	-
 S42432    	2017-017A	SES 10	2017 Mar 30 	2023 Feb 24	*	*	-	SES	-	-	M	B	COM	S	-	-	US*	ST/SG/SER.E/803	 1436.1 	   35778	   35796	  0.0 	2026 Aug  7 	   35776	   35797	  0.01 	-
 S42662    	2017-018A	Shi Jian 13 (ChinaSat 16)	2017 Apr 12 	2023 Feb 23	*	*	-	ZX	-	-	M	C	COM	S	-	-	CN	ST/SG/SER.E/856	-	-	-	-	2026 Aug  7 	   35762	   35813	  0.08 	-
-S42681    	2017-019A	Cygnus OA-7	2017 Apr 18 	2017 Jun 11	2017 Jun 11	2017 Jun 11	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/803	   89.2 	     242	     247	 51.6 	2017 Jun 11 	      55	     396	 51.64 	-
+S42681    	2017-019A	Cygnus OA-7	2017 Apr 18 	2017 Jun 11	2017 Jun 11	2017 Jun 11	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/803	   89.2 	     242	     247	 51.6 	2017 Jun 11 	      55	     396	 51.64 	-
 S42682    	2017-020A	Soyuz MS-04	2017 Apr 20 	2017 Sep  3	2017 Sep  3	2017 Sep  3 0121	-	Soyuz MS	-	-	M	C	SS	S	TsUP	-	RU	ST/SG/SER.E/806	   88.8 	     199	     257	 51.6 	2017 Sep  3 	     -29	     404	 51.64 	-
 S42684    	2017-021A	Tianzhou 1 hao	2017 Apr 20 	2017 Sep 22	2017 Sep 22	2017 Sep 22	-	Tianzhou	-	-	M	C	SS	S	-	-	CN	ST/SG/SER.E/898	   90.4 	     200	     383	 42.8 	2017 Sep 21 	     388	     392	 42.78 	-
 S42689    	2017-022A	USA 276	2017 May  1 	2022 Jul 16	*	*	-	NRO T	-	-	M	D	TECH/IMG-R?	S	-	-	US	ST/SG/SER.E/859	   92.3 	     388	     395	 50.0 	2022 Jul 16 	     366	     370	 50.00 	-
@@ -8604,7 +8604,7 @@ S42998    	2017-068M	Flock 3M 2	2017 Oct 31 	2022 Feb 23	2022 Feb 23	2022 Feb 23
 S43001    	2017-069A	Beidou-3 M1 (BD-1)	2017 Nov  5 	2023 Feb	*	*	-	Beidou-3M	1 B	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/856	-	-	-	-	2026 Aug  7 	   21505	   21550	 56.74 	-
 S43002    	2017-069B	Beidou-3 M2 (BD-2)	2017 Nov  5 	2023 Feb	*	*	-	Beidou-3M	1 B	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/856	-	-	-	-	2026 Jul 23 	   21478	   21544	 56.69 	-
 S43005    	2017-070A	MOHAMMED VI-A	2017 Nov  8 	2023 Feb	*	*	-	MN35	-	-	M	D	IMG	S	-	-	MA	ST/SG/SER.E/1036	   97.0 	     636	     636	 97.9 	2026 Aug  7 	     637	     639	 97.95 	-
-S43006    	2017-071A	Cygnus OA-8	2017 Nov 12 	2017 Dec 18	2017 Dec 18	2017 Dec 18	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/877	   92.2 	     373	     393	 51.6 	2017 Dec 17 	     373	     393	 51.63 	-
+S43006    	2017-071A	Cygnus OA-8	2017 Nov 12 	2017 Dec 18	2017 Dec 18	2017 Dec 18	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/877	   92.2 	     373	     393	 51.6 	2017 Dec 17 	     373	     393	 51.63 	-
 S43010    	2017-072A	Fengyun 3D	2017 Nov 14 	2023 May	*	*	-	FY-3	-	-	M	C	MET	S	-	-	CN	ST/SG/SER.E/856	  101.4 	-	-	 98.6 	2026 Aug  7 	     825	     826	 99.02 	-
 S43011    	2017-072B	HEAD-1	2017 Nov 14 	2017 Nov 14	*	*	-	HEAD	-	-	-	B	COM	S	-	-	[CN]	-	-	-	-	-	2017 Nov 16 	     796	     809	 98.65 	-
 S43012    	2017-072C	Xinyun	2017 Nov 14 	2023 Feb	2018?	*	-	FUDAN	-	-	-	A	TECH	S	-	-	[CN]	-	-	-	-	-	-	       0	       0	  0.00 	-
@@ -8809,7 +8809,7 @@ S43470    	2018-045A	Queqiao	2018 May 20 	2024 Mar	2024 Mar?	2024 Mar?	E	Queqiao
 S43471    	2018-045B	Longjiang 1 hao	2018 May 20 	2018 May 21	2018 May 21	2018 May 21 1954	-	Longjiang	-	-	M	C	PLAN	S	-	-	CN	ST/SG/SER.E/898	-	     203	  388650	 20.0 	2018 May 22 	      85	  372762	 29.41 	-
 S43472    	2018-045C	Longjiang 2 hao	2018 May 20 	2019 Jul 31	2019 Jul 31	2019 Jul 31 1400?	-	Longjiang	-	-	M	C	PLAN	S	-	-	CN	ST/SG/SER.E/898	-	     357	   13704	 40.3 	-	       0	       0	  0.00 	-
 S43473    	2018-045D	CZ-4C Y27 Stage 3	2018 May 20 	2018 May 20	2018 May 20	2018 May 20 2200?	-	CZ Deep	-	-	-	C	PLAN	S	-	-	-	-	-	-	-	-	2018 Sep 25 	    6925	  100714	 21.44 	-
-S43474    	2018-046A	Cygnus OA-9	2018 May 21 	2018 Jul 30	2018 Jul 30	2018 Jul 30	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/877	   89.9 	     229	     323	 51.6 	2018 Jul 30 	     -23	     407	 51.64 	-
+S43474    	2018-046A	Cygnus OA-9	2018 May 21 	2018 Jul 30	2018 Jul 30	2018 Jul 30	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/877	   89.9 	     229	     323	 51.6 	2018 Jul 30 	     -23	     407	 51.64 	-
 S43476    	2018-047A	Grace-FO 1	2018 May 22 	2023 Feb	*	*	-	DLR Geo	-	-	M	C	SCI	S	-	ALT	US	ST/SG/SER.E/877	   94.4 	     502	     523	 89.0 	2026 Aug  7 	     445	     455	 88.99 	-
 S43477    	2018-047B	Grace-FO 2	2018 May 22 	2023 Feb	*	*	-	DLR Geo	-	-	M	C	SCI	S	-	ALT	US	ST/SG/SER.E/877	   94.4 	     497	     518	 89.0 	2026 Aug  7 	     445	     455	 88.99 	-
 S43478    	2018-047C	Iridium 161	2018 May 22 	2023 Feb	*	*	-	Iridium Next	-	-	M	B	COM	S	-	-	US	ST/SG/SER.E/877	   96.6 	     495	     709	 86.7 	2026 Aug  7 	     746	     749	 86.44 	-
@@ -8933,7 +8933,7 @@ S43697    	2018-088H	Lemur-2-Chanusiak	2018 Nov 11 	2023 Feb	2023 Aug?	2023 Aug?
 S43698    	2018-089A	GSAT-29	2018 Nov 14 	2023 Feb 26	*	*	-	GSAT I3K	-	-	M	C	COM	S	-	-	IN	ST/SG/SER.E/889	 1436.1 	   35777	   35795	  0.0 	2026 Aug  7 	   35774	   35796	  0.02 	-
 S43700    	2018-090A	Es'hailsat-2	2018 Nov 15 	2023 Feb 26	*	*	-	Eshail	-	-	M	B	COM	S	-	-	[QA]	-	-	-	-	-	2026 Aug  7 	   35777	   35797	  0.01 	-
 S43702    	2018-091A	Progress MS-10	2018 Nov 16 	2019 Jun  4	2019 Jun  4	2019 Jun  4 1229	-	Progress MS	-	-	M	C	SS	S	-	-	RU	ST/SG/SER.E/872	   88.6 	     193	     243	 51.6 	2019 Jun  2 	     408	     418	 51.64 	-
-S43704    	2018-092A	Cygnus NG-10	2018 Nov 17 	2019 Feb 25	2019 Feb 25	2019 Feb 25	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/924	   92.7 	     401	     408	 51.6 	2019 Feb 24 	     300	     315	 51.64 	-
+S43704    	2018-092A	Cygnus NG-10	2018 Nov 17 	2019 Feb 25	2019 Feb 25	2019 Feb 25	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/924	   92.7 	     401	     408	 51.6 	2019 Feb 24 	     300	     315	 51.64 	-
 S43706    	2018-093A	di 42 ke Beidou DW	2018 Nov 18 	2023 Feb	*	*	-	Beidou-3M3	1 C	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/898	  773.0 	   21507	   21549	 54.9 	2026 Aug  4 	   21501	   21555	 54.17 	-
 S43707    	2018-093B	di 43 ke Beidou DW	2018 Nov 18 	2023 Feb	*	*	-	Beidou-3M3	1 C	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/898	  773.0 	   21509	   21547	 54.9 	2026 Aug  7 	   21506	   21550	 54.17 	-
 S43710    	2018-094A	Tianzhi 1 hao	2018 Nov 19 	2019 May 20	2019 May 20	2019 Nov 20	-	Tianzhi	-	-	-	C	COM	S	-	-	CN	ST/SG/SER.E/898	   97.1 	     500	     500	 97.4 	2018 Nov 22 	     487	     504	 97.41 	-
@@ -9208,7 +9208,7 @@ S44113    	2019-020B	O3b M019	2019 Apr  4 	2023 Feb	*	*	-	O3b	-	-	-	B	COM	S	-	-	
 S44114    	2019-020C	O3b M017	2019 Apr  4 	2023 Feb	*	*	-	O3b	-	-	-	B	COM	S	-	-	UK	ST/SG/SER.E/909	  288.0 	    8064	    8074	  0.1 	2025 Apr  4 	    8061	    8070	  0.07 	-
 S44115    	2019-020D	O3b M018	2019 Apr  4 	2023 Feb	*	*	-	O3b	-	-	-	B	COM	S	-	-	UK	ST/SG/SER.E/909	  288.0 	    8064	    8074	  0.1 	2025 Apr  4 	    8061	    8070	  0.05 	-
 S44186    	2019-021A	Arabsat 6A	2019 Apr 11 	2023 Feb 27	*	*	-	Arabsat	-	-	M	B	COM	S	-	-	[I-ARAB]	-	-	-	-	-	2026 Aug  7 	   35771	   35799	  0.04 	-
-S44188    	2019-022A	Cygnus NG-11	2019 Apr 17 	2019 Dec  6	2019 Dec  6	2019 Dec  6 1655?	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/924	   92.7 	     408	     410	 51.6 	2019 Dec  5 	     211	     375	 51.68 	-
+S44188    	2019-022A	Cygnus NG-11	2019 Apr 17 	2019 Dec  6	2019 Dec  6	2019 Dec  6 1655?	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/924	   92.7 	     408	     410	 51.6 	2019 Dec  5 	     211	     375	 51.68 	-
 S44204    	2019-023A	Beidou san hao IGSO-1	2019 Apr 20 	2023 Feb	*	*	-	Beidou-3I	3	-	M	D	NAV	S	-	-	CN	ST/SG/SER.E/948	 1435.9 	   35716	   35850	 55.0 	2026 Aug  7 	   35674	   35896	 58.77 	-
 S44207    	2019-024A	Tianhui er hao 01 zu A xing	2019 Apr 29 	2023 Feb	*	*	-	TH-2	-	-	M	C	IMG-R	S	-	-	CN	ST/SG/SER.E/948	   94.9 	     514	     517	 97.5 	2026 Aug  7 	     514	     516	 97.48 	-
 S44209    	2019-024C	Tianhui er hao 01 zu B xing	2019 Apr 29 	2023 Feb	*	*	-	TH-2	-	-	M	C	IMG-R	S	-	-	CN	ST/SG/SER.E/948	   94.9 	     514	     517	 97.5 	2026 Aug  7 	     514	     516	 97.48 	-
@@ -9427,7 +9427,7 @@ S44625    	2019-067B	MEV-1	2019 Oct  9 	2023 Feb 28	*	*	-	MEV	-	-	M	B	TECH	S	-	-
 S44628    	2019-068A	ICON	2019 Oct 11 	2022 Nov 22	2022 Nov 22	2022 Nov 22	-	MIDEX	-	-	-	C	SCI	S	-	-	US	ST/SG/SER.E/928	   96.5 	     580	     606	 27.0 	2019 Oct 13 	     579	     606	 26.99 	-
 S44634    	2019-069A	Palisade	2019 Oct 17 	2019 Nov	2020?	*	-	ADIG Tech	-	-	-	B	IMG	S	-	-	NZ*	ST/SG/SER.E/952	  109.8 	    1208	    1225	 87.9 	2019 Oct 19 	    1207	    1224	 87.90 	-
 S44637    	2019-070A	Tongxin Jishu Sh. W. si hao	2019 Oct 17 	2023 Feb 28	*	*	-	TJS Q	-	-	M	D	SIG?	S	-	-	CN	ST/SG/SER.E/948	 1436.1 	   35748	   35825	  0.1 	2026 Aug  7 	   35781	   35794	  0.06 	-
-S44701    	2019-071A	Cygnus NG-12	2019 Nov  2 	2020 Mar 17	2020 Mar 17	2020 Mar 17 2316	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/928	   92.9 	     413	     421	 51.7 	2020 Mar 17 	     454	     470	 51.62 	-
+S44701    	2019-071A	Cygnus NG-12	2019 Nov  2 	2020 Mar 17	2020 Mar 17	2020 Mar 17 2316	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/928	   92.9 	     413	     421	 51.7 	2020 Mar 17 	     454	     470	 51.62 	-
 S44703    	2019-072A	Gaofen qi hao	2019 Nov  3 	2023 Feb	*	*	-	ZY3	-	-	M	C	IMG	S	-	-	CN	ST/SG/SER.E/948	   95.0 	     480	     491	 97.0 	2026 Aug  7 	     490	     514	 97.57 	-
 S44704    	2019-072B	Sudan Kexue Shiyan W. yi hao	2019 Nov  3 	2019 Dec	2022?	2022?	X	ISRA	-	-	-	C	TECH	S	-	-	CN*	ST/SG/SER.E/948	   94.6 	     499	     502	 97.5 	2019 Nov  5 	     484	     505	 97.49 	-
 S44705    	2019-072C	Huangpu yi hao	2019 Nov  3 	2022 Aug	2023 Aug?	2023 Aug?	-	Lizheng	-	-	-	B	IMG	S	-	-	CN	ST/SG/SER.E/948	   94.7 	     500	     504	 97.5 	2019 Nov  5 	     485	     504	 97.49 	-
@@ -9760,7 +9760,7 @@ S45169    	2017-052C	USA 295	2017 Sep  7 	2017 Oct	2019?	2019?	-	NRO X	-	-	-	D	T
 S45170    	2017-052D	USA 296	2017 Sep  7 	2017 Oct	2019?	2019?	-	NRO X	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/942	   89.9 	     182	     356	 56.9 	-	       0	       0	  0.00 	-
 S45171    	2017-052E	USA 297	2017 Sep  7 	2017 Oct	2019?	2019?	-	NRO X	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/942	   89.9 	     182	     356	 56.9 	-	       0	       0	  0.00 	-
 S45174    	2019-022L	AC-10 Probe Gangestad	2019 Apr 17 	2019 Apr 17	2019 Apr 17	2019 Apr 17	-	AC10 Probe	-	-	-	D	SCI	S	-	ATM	US	ST/SG/SER.E/942	   93.9 	     446	     463	 51.6 	2020 Feb 14 	     468	     482	 51.64 	-
-S45175    	2020-011A	Cygnus NG-13	2020 Feb 15 	2020 May 29	2020 May 29	2020 May 29 1930	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/942	   93.0 	     417	     423	 51.6 	2020 May 29 	     355	     360	 51.64 	-
+S45175    	2020-011A	Cygnus NG-13	2020 Feb 15 	2020 May 29	2020 May 29	2020 May 29 1930	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/942	   93.0 	     417	     423	 51.6 	2020 May 29 	     355	     360	 51.64 	-
 S45178    	2020-012A	Starlink 1138	2020 Feb 17 	2023 Mar  1	2024 Nov  8	2025 Jan 11?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   94.5 	     494	     496	 53.0 	2025 Jan 13 	     265	     267	 53.04 	-
 S45179    	2020-012B	Starlink 1143	2020 Feb 17 	2023 Mar  1	2024 Dec  1	2025 May 10?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   94.5 	     495	     496	 53.0 	2025 May 12 	     494	     499	 53.06 	-
 S45180    	2020-012C	Starlink 1192	2020 Feb 17 	2022 Feb 22	2022 Feb 22	2022 Feb 22?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   94.5 	     494	     495	 53.0 	2022 Feb 24 	     546	     548	 53.05 	-
@@ -10168,7 +10168,7 @@ S45916    	1998-067RP	DeMi	2020 Feb 15 	2022 Mar 13	2022 Mar 13	2022 Mar 13 2348
 S45917    	1998-067RQ	TechEdSat-10	2020 Feb 15 	2020 Feb 15	2021 Mar 15?	2021 Mar 15?	-	TES	-	-	-	C	TECH	S	-	-	US	ST/SG/SER.E/951	   92.9 	     410	     418	 51.6 	2020 Jul 16 	     412	     418	 51.64 	-
 S45918    	2020-047A	Hope Probe	2020 Jul 19 	2022 Feb	*	*	-	UAE Deep	-	-	M	C	PLAN	S	-	-	UAE	ST/SG/SER.E/957	 3300.0 	   20000	   43000	 18.6 	-	       0	       0	  0.00 	[Mars orbit]
 S45920    	2020-048A	ANASIS-2	2020 Jul 20 	2023 Mar  2	*	*	-	Koreasat	-	-	M	D	COM	S	-	-	KR	ST/SG/SER.E/1049	 1440.0 	   35786	   35786	  0.0 	2026 Aug  7 	   35783	   35790	  0.02 	-
-S45935    	2020-049A	Tianwen yi hao	2020 Jul 23 	2022 Dec 29	2023 Jan?	2023 Jan?	-	Tianwen	-	-	M	C	PLAN	S	-	-	CN	ST/SG/SER.E/1033	-	-	-	-	-	       0	       0	  0.00 	-
+S45935    	2020-049A	Tianwen yi hao	2020 Jul 23 	2025 Dec	2023 Jan?	*	-	Tianwen	-	-	M	C	PLAN	S	-	-	CN	ST/SG/SER.E/1033	-	-	-	-	-	       0	       0	  0.00 	-
 S45937    	2020-050A	Progress MS-15	2020 Jul 23 	2021 Feb  9	2021 Feb  9	2021 Feb   9 0913	-	Progress MS	-	-	M	C	SS	S	-	-	RU	ST/SG/SER.E/950	   88.5 	     193	     241	 51.7 	2021 Feb  9 	     418	     422	 51.63 	-
 S45939    	2020-051A	Zi Yuan 3 03 xing	2020 Jul 25 	2023 Feb	*	*	-	ZY3	-	-	M	C	IMG	S	-	-	CN	ST/SG/SER.E/1033	   94.7 	     494	     509	 97.5 	2026 Aug  7 	     498	     506	 97.53 	-
 S45940    	2020-051B	Longxia yan X shexian tance	2020 Jul 25 	2023 Feb	2023 Jun?	2023 Jun?	-	NJU	-	-	-	A	AST	S	-	-	CN	ST/SG/SER.E/1033	   94.3 	     475	     492	 97.5 	2020 Jul 27 	     483	     498	 97.50 	-
@@ -10459,7 +10459,7 @@ S46507    	2020-068X	NetSat 4	2020 Sep 28 	2023 Mar	*	*	-	ZFT	-	-	-	B	TECH	S	-	-
 S46527    	2020-061BD	Flock 4v 16	2020 Sep  3 	2023 Dec 22	2023 Dec 22	2023 Dec 22	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/956	   95.1 	     516	     528	 97.5 	2020 Sep 30 	     515	     529	 97.47 	-
 S46528    	2020-061BE	Flock 4v 15	2020 Sep  3 	2024 Jan 12	2024 Jan 12	2024 Jan 12	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/956	   95.0 	     515	     520	 97.5 	2020 Sep 30 	     515	     520	 97.46 	-
 S46529    	2020-061BF	Flock 4v 17	2020 Sep  3 	2024 Jan  4	2024 Jan  4	2024 Jan  4	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/956	   95.0 	     515	     521	 97.5 	2020 Oct  6 	     515	     521	 97.46 	-
-S46530    	2020-069A	Cygnus NG-14	2020 Oct  3 	2021 Jan 26	2021 Jan 26	2021 Jan 26 2023	-	Cygnus	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/964	   92.9 	     417	     420	 51.7 	2021 Jan 26 	     169	     360	 51.65 	-
+S46530    	2020-069A	Cygnus NG-14	2020 Oct  3 	2021 Jan 26	2021 Jan 26	2021 Jan 26 2023	-	Cygnus E	-	-	M	B	SS	S	-	-	US	ST/SG/SER.E/964	   92.9 	     417	     420	 51.7 	2021 Jan 26 	     169	     360	 51.65 	-
 S46532    	2020-070A	Starlink-1644	2020 Oct  6 	2023 Mar  1	2024 Oct  5	2025 Jan 16?	-	Starlink 1.0V1	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/964	   92.2 	     379	     381	 53.0 	2025 Jan 18 	     318	     319	 53.05 	-
 S46533    	2020-070B	Starlink-1648	2020 Oct  6 	2023 Mar  1	2025 Oct 14	2025 Dec 20?	-	Starlink 1.0V1	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/964	   92.2 	     379	     381	 53.0 	2025 Dec 22 	     404	     406	 53.05 	-
 S46534    	2020-070C	Starlink-1659	2020 Oct  6 	2023 Mar  1	2024 Nov  6	2024 Dec  1?	-	Starlink 1.0V1	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/964	   92.2 	     380	     380	 53.0 	2024 Dec  3 	     449	     451	 53.05 	-
@@ -11187,7 +11187,7 @@ S47685    	2021-006EL	Flock 4s 47	2021 Jan 24 	2024 Sep 10	2024 Sep 10	2024 Sep 
 S47686    	2021-006EM	Flock 4s 44	2021 Jan 24 	2024 Sep  5	2024 Sep  5	2024 Sep  5	-	Flock-4	2	P	-	B	IMG	S	-	-	US	ST/SG/SER.E/983	   95.2 	     519	     538	 97.5 	2021 Feb 18 	     519	     537	 97.51 	-
 S47687    	2021-006EN	Flock 4s 43	2021 Jan 24 	2024 Jul  5	2024 Jul  5	2024 Jul  5	-	Flock-4	2	P	-	B	IMG	S	-	-	US	ST/SG/SER.E/983	   95.2 	     525	     537	 97.5 	2021 Feb 22 	     525	     537	 97.51 	-
 S47688    	2021-006EP	Flock 4s 45	2021 Jan 24 	2024 Jul  3	2024 Jul  3	2024 Jul  3	-	Flock-4	2	P	-	B	IMG	S	-	-	US	ST/SG/SER.E/983	   95.2 	     523	     541	 97.5 	2021 Feb 17 	     523	     541	 97.51 	-
-S47689    	2021-013A	Cygnus NG-15	2021 Feb 20 	2021 Jul  2	2021 Jul  2	2021 Jul  2 0130	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/983	   93.0 	     417	     422	 51.7 	2021 Jul  1 	     487	     499	 51.64 	-
+S47689    	2021-013A	Cygnus NG-15	2021 Feb 20 	2021 Jul  2	2021 Jul  2	2021 Jul  2 0130	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/983	   93.0 	     417	     422	 51.7 	2021 Jul  1 	     487	     499	 51.64 	-
 S47691    	2021-014A	Yaogan 31 G	2021 Feb 24 	2023 Mar	*	*	-	JB-8	-	-	M	D	SIG	S	-	-	CN	ST/SG/SER.E/1033	  107.1 	    1078	    1102	 63.4 	2026 Aug  7 	     953	    1224	 63.40 	-
 S47693    	2021-014C	Yaogan 31 H	2021 Feb 24 	2023 Mar	*	*	-	JB-8	-	-	M	D	SIG	S	-	-	CN	ST/SG/SER.E/1033	  107.1 	    1077	    1102	 63.4 	2026 Aug  7 	     953	    1224	 63.40 	-
 S47695    	2021-014E	Yaogan 31 J	2021 Feb 24 	2023 Mar	*	*	-	JB-8	-	-	M	D	SIG	S	-	-	CN	ST/SG/SER.E/1033	  107.1 	    1078	    1102	 63.4 	2026 Aug  7 	     953	    1224	 63.40 	-
@@ -12201,7 +12201,7 @@ S49056    	2021-069B	Eutelsat QUANTUM	2021 Jul 30 	2023 Mar  2	*	*	-	Eut Special
 S49059    	2021-070A	Duomeiti beta shiyan A xing	2021 Aug  4 	2024 Jun	*	*	-	KLEO	-	-	-	B	COM	S	-	-	CN*	ST/SG/SER.E/1123	  106.0 	    1050	    1050	 89.0 	2021 Aug  6 	     899	     907	 88.99 	-
 S49060    	2021-070B	Duomeiti beta shiyan B xing	2021 Aug  4 	2024 Jun	*	*	-	KLEO	-	-	-	B	COM	S	-	-	CN*	ST/SG/SER.E/1123	  106.0 	    1050	    1050	 89.0 	2021 Aug  6 	     899	     907	 88.99 	-
 S49062    	2021-071A	Zhongxing 2E	2021 Aug  5 	2023 Mar  2	*	*	-	Shentong	-	-	M	D	COM	S	-	-	CN	ST/SG/SER.E/1123	 1436.1 	   35775	   35799	  0.1 	2026 Aug  7 	   35781	   35792	  0.02 	-
-S49064    	2021-072A	Cygnus NG-16	2021 Aug 10 	2021 Dec 15	2021 Dec 15	2021 Dec 15 0604:02	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1031	   93.0 	     420	     424	 51.6 	2021 Dec 14 	     455	     464	 51.60 	-
+S49064    	2021-072A	Cygnus NG-16	2021 Aug 10 	2021 Dec 15	2021 Dec 15	2021 Dec 15 0604:02	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1031	   93.0 	     420	     424	 51.6 	2021 Dec 14 	     455	     464	 51.60 	-
 S49066    	2021-073A	BRO-4	2021 Aug 17 	2023 Mar	2025 Jan?	2025 Jan?	-	Unseen	-	-	-	B	SIG	S	-	-	F	ST/SG/SER.E/1047	   95.5 	     521	     561	 97.6 	2021 Aug 19 	     522	     561	 97.56 	-
 S49067    	2021-073B	RadCube	2021 Aug 17 	2023 Mar	2024 Jul?	2024 Jul?	-	CERHU	-	-	-	A	SCI	S	-	P/F	HU	ST/SG/SER.E/1029	   95.5 	     524	     565	 97.6 	2021 Aug 19 	     526	     563	 97.56 	-
 S49068    	2021-073C	Sunstorm	2021 Aug 17 	2022 Nov	2024 Aug?	2024 Aug?	-	Reaktor	-	-	-	B	AST	S	-	-	FI	ST/SG/SER.E/1019	   95.6 	     526	     564	 97.6 	2021 Aug 19 	     526	     563	 97.56 	-
@@ -12943,7 +12943,7 @@ S51656    	2022-013A	EOS-4	2022 Feb 14 	2023 Mar	*	*	-	RISAT	-	-	M	C	IMG-R	S	-	-
 S51657    	2022-013B	INSPIREsat-1	2022 Feb 14 	2023 Mar	2026 Apr?	2026 Apr?	-	IIST	-	-	-	A	SCI	S	-	ION/SX	IN	ST/SG/SER.E/1085	   95.1 	     513	     529	 97.5 	2022 Feb 16 	     520	     534	 97.56 	-
 S51658    	2022-013C	INS-2TD	2022 Feb 14 	2023 Mar	2024 Oct?	2024 Oct?	-	INS	-	-	-	C	TECH	S	-	-	IN	ST/SG/SER.E/1085	   97.6 	     509	     524	 95.0 	2022 Feb 16 	     520	     533	 97.56 	-
 S51660    	2022-014A	Progress MS-19	2022 Feb 15 	2022 Oct 24	2022 Oct 24	2022 Oct 24 0207?	-	Progress MS	-	P	M	C	SS	S	-	-	RU	ST/SG/SER.E/1046	   88.6 	     193	     241	 51.7 	2022 Oct 23 	     414	     421	 51.64 	-
-S51712    	2022-015A	Cygnus NG-17	2022 Feb 19 	2022 Jun 29	2022 Jun 29	2022 Jun 29 0654:03	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1055	   92.9 	     414	     422	 51.6 	2022 Jun 29 	     164	     396	 51.64 	-
+S51712    	2022-015A	Cygnus NG-17	2022 Feb 19 	2022 Jun 29	2022 Jun 29	2022 Jun 29 0654:03	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1055	   92.9 	     414	     422	 51.6 	2022 Jun 29 	     164	     396	 51.64 	-
 S51714    	2022-016A	Starlink-3528	2022 Feb 21 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1055	   91.5 	     349	     351	 53.2 	2026 Aug  8 	     461	     462	 53.16 	-
 S51715    	2022-016B	Starlink-3533	2022 Feb 21 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 5	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1055	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
 S51716    	2022-016C	Starlink-3543	2022 Feb 21 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1055	   91.5 	     349	     351	 53.2 	2026 Aug  8 	     464	     465	 53.16 	-
@@ -14370,7 +14370,7 @@ S53635    	2022-104AZ	Starlink-4587	2022 Aug 28 	2023 Mar  1	2025 Nov 24	2026 Ja
 S53636    	2022-104BA	Starlink-4586	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     507	     510	 53.16 	-
 S53637    	2022-104BB	Starlink-4396	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     520	     523	 53.16 	-
 S53638    	2022-104BC	Starlink-4594	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     526	     526	 53.16 	-
-S53639    	2022-104BD	Starlink-4422	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     421	     422	 53.22 	-
+S53639    	2022-104BD	Starlink-4422	2022 Aug 28 	2023 Mar  1	2026 Apr 19	2026 Nov 20?	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     421	     422	 53.22 	-
 S53640    	2022-104BE	Starlink-4597	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     520	     520	 53.16 	-
 S53641    	2022-104BF	Starlink-4588	2022 Aug 28 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 5	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   91.5 	     349	     351	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S53648    	2022-105A	Starlink-4622	2022 Aug 31 	2023 Mar  1	*	*	-	Starlink 1.5 G3	3 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   92.8 	     410	     413	 97.7 	2026 Aug  7 	     547	     551	 97.28 	-
@@ -14874,7 +14874,7 @@ S54223    	2022-145A	Kosmos-2563	2022 Nov  2 	2025 Aug	2025 Aug	2025 Aug?	-	EKS	
 S54225    	2022-146A	EUTELSAT HOTBIRDTM 13G	2022 Nov  3 	2023 Mar  7	*	*	-	Eutelsat HB	-	-	M	B	COM	S	-	-	F	ST/SG/SER.E/1113	 1436.0 	   35786	   35786	  0.0 	2026 Aug  7 	   35777	   35795	  0.05 	-
 S54227    	2022-147A	MATS	2022 Nov  4 	2023 Mar	*	*	-	SSC	-	-	-	C	EOSCI	S	-	-	S	ST/SG/SER.E/1112	   96.5 	     581	     597	 97.7 	2022 Nov  7 	     581	     597	 97.65 	-
 S54230    	2022-148A	Zhongxing 19	2022 Nov  5 	2023 Mar	*	*	-	ZX	-	-	M	C	COM	S	-	-	CN	ST/SG/SER.E/1123	 1436.0 	   35786	   35786	  0.0 	2026 Aug  7 	   35771	   35802	  0.05 	-
-S54232    	2022-149A	Cygnus NG-18	2022 Nov  7 	2023 Mar	2023 Apr 22	2023 Apr 22 0142?	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1091	   92.9 	     414	     420	 51.6 	2023 Apr 21 	     191	     420	 51.70 	-
+S54232    	2022-149A	Cygnus NG-18	2022 Nov  7 	2023 Mar	2023 Apr 22	2023 Apr 22 0142?	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1091	   92.9 	     414	     420	 51.6 	2023 Apr 21 	     191	     420	 51.70 	-
 S54234    	2022-150A	JPSS 2 (NOAA-21)	2022 Nov 10 	2023 Mar	*	*	-	JPSS	-	-	M	C	MET	S	-	-	US	ST/SG/SER.E/1091	  101.3 	     810	     829	 98.7 	2026 Aug  7 	     824	     828	 98.71 	-
 S54235    	2022-151A	Yunhai san hao	2022 Nov 11 	2022 Dec	*	*	-	Yunhai-3	-	-	M	D	MET	S	-	-	CN	ST/SG/SER.E/1123	  101.9 	     840	     857	 98.8 	2026 Aug  7 	     847	     848	 98.82 	-
 S54237    	2022-152A	Tianzhou 5 hao	2022 Nov 12 	2023 Sep 12	2023 Sep 12	2023 Sep 12 0113	-	Tianzhou	-	P	M	C	SS	S	-	-	CN	ST/SG/SER.E/1123	   88.9 	     200	     240	 41.6 	2023 Sep 11 	     377	     392	 41.47 	-
@@ -16972,7 +16972,7 @@ S57484    	2023-109D	SCOOB-II	2023 Jul 30 	2023 Jul 30	*	*	-	NTU	-	-	-	A	TECH	F	
 S57485    	2023-109E	ARCADE	2023 Jul 30 	2023 Jul 30	*	*	-	NTU	-	-	-	A	TECH	F	-	-	[SG]	-	-	-	-	-	2023 Aug  1 	     524	     537	  5.00 	-
 S57486    	2023-109F	Galassia-2	2023 Jul 30 	2023 Jul 30	*	*	-	NUS	-	-	-	A	EOSCI	U	-	-	[SG]	-	-	-	-	-	2023 Aug  1 	     530	     538	  5.01 	-
 S57487    	2023-109G	NuLIoN	2023 Jul 30 	2023 Jul 30	2024 Sep?	2024 Sep?	-	NuSpace	-	-	-	B	COM	S	-	-	[SG]	-	-	-	-	-	2023 Aug  4 	     527	     542	  5.01 	-
-S57488    	2023-110A	Cygnus NG-19	2023 Aug  2 	2024 Jan  9	2024 Jan  9	2024 Jan  9 1911:25	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1156	   93.0 	     415	     423	 51.6 	2024 Jan  9 	     397	     400	 51.64 	-
+S57488    	2023-110A	Cygnus NG-19	2023 Aug  2 	2024 Jan  9	2024 Jan  9	2024 Jan  9 1911:25	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1156	   93.0 	     415	     423	 51.6 	2024 Jan  9 	     397	     400	 51.64 	-
 S57490    	2023-111A	Feng Yun san hao 06 xing	2023 Aug  3 	2023 Aug  3	*	*	-	FY-3	-	P	M	C	MET	S	-	-	CN	ST/SG/SER.E/1237	  101.5 	     822	     837	 98.7 	2026 Aug  7 	     824	     826	 98.68 	-
 S57493    	2023-112A	Galaxy 37	2023 Aug  3 	2023 Aug  3	*	*	-	Galaxy	-	-	M	B	COM	S	-	-	US	ST/SG/SER.E/1156	 1436.1 	   35772	   35801	  0.0 	2026 Aug  7 	   35779	   35794	  0.01 	-
 S57495    	2023-113A	Starlink-30154	2023 Aug  7 	2023 Aug  7	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1156	   95.8 	     558	     561	 43.0 	2026 Aug  7 	     482	     484	 43.00 	-
@@ -18191,7 +18191,7 @@ S58894    	2024-020U	Starlink-31243	2024 Jan 29 	2024 Jan 29	*	*	-	Starlink 2M S
 S58895    	2024-020V	Starlink-31218	2024 Jan 29 	2024 Jan 29	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   93.3 	     434	     435	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S58896    	2024-020W	Starlink-31221	2024 Jan 29 	2024 Jan 29	2025 Mar 27	2025 Sep 17?	-	Starlink 2M S1	7 5	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   93.3 	     434	     435	 53.2 	2025 Sep 19 	     303	     327	 53.13 	-
 S58897    	2024-020X	Starlink-31190	2024 Jan 29 	2024 Jan 29	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   93.3 	     434	     436	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
-S58898    	2024-021A	Cygnus NG-20	2024 Jan 30 	2024 Jul 13	2024 Jul 13	2024 Jul 13 1625?	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1195	   92.9 	     415	     418	 51.6 	2024 Jul 12 	     412	     426	 51.63 	-
+S58898    	2024-021A	Cygnus NG-20	2024 Jan 30 	2024 Jul 13	2024 Jul 13	2024 Jul 13 1625?	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1195	   92.9 	     415	     418	 51.6 	2024 Jul 12 	     412	     426	 51.63 	-
 S58899    	2024-022A	Lemur	2024 Jan 31 	2024 Jan 31	*	*	-	Lemur SSA	-	-	-	B	EW	S	-	-	[US]	-	-	-	-	-	2024 Feb  6 	     520	     541	 97.49 	-
 S58900    	2024-022B	Lemur	2024 Jan 31 	2024 Jan 31	*	*	-	Lemur SSA	-	-	-	B	EW	S	-	-	[US]	-	-	-	-	-	2024 Feb  6 	     519	     541	 97.49 	-
 S58902    	2024-022D	Lemur	2024 Jan 31 	2024 Jan 31	2026 May?	2026 May?	-	Lemur SSA	-	-	-	B	EW	S	-	-	[US]	-	-	-	-	-	2024 Feb  6 	     520	     537	 97.49 	-
@@ -19390,7 +19390,7 @@ S60205    	2024-125C	Serenity	2024 Jul  4 	2024 Jul  4	2024 Aug?	2024 Aug?	-	TIS
 S60206    	2024-125D	R5-S4	2024 Jul  4 	2024 Jul  4	*	*	-	JSC Cube	-	-	-	C	TECH	S	-	-	US	ST/SG/SER.E/1229	   94.5 	     480	     513	 97.3 	2024 Jul  8 	     488	     523	 97.32 	-
 S60207    	2024-125E	R5-S2	2024 Jul  4 	2024 Jul  4	*	*	-	JSC Cube	-	-	-	C	TECH	S	-	-	US	ST/SG/SER.E/1229	   94.5 	     479	     512	 97.3 	2024 Jul  8 	     488	     524	 97.32 	-
 S60208    	2024-125F	TechEdSat-11	2024 Jul  4 	2024 Jul  4	2026 Feb 15?	2026 Feb 15?	-	TES	-	-	-	C	TECH	S	-	-	US	ST/SG/SER.E/1229	   94.5 	     480	     513	 97.3 	2024 Jul  8 	     489	     525	 97.32 	-
-S60209    	2024-125G	MESAT-1	2024 Jul  4 	2024 Jul  4	*	*	-	Maine	-	-	-	A	SCI	S	-	-	[US]	-	-	-	-	-	2024 Jul  8 	     491	     525	 97.32 	-
+S60209    	2024-125G	MESAT-1	2024 Jul  4 	2024 Jul  4	2026 Nov?	2026 Nov?	-	Maine	-	-	-	A	SCI	S	-	-	[US]	-	-	-	-	-	2024 Jul  8 	     491	     525	 97.32 	-
 S60211    	2024-126A	Tianhui-5 2-01	2024 Jul  4 	2024 Jul  5	*	*	-	TH-5	-	-	-	C	IMG-R	S	-	-	[CN]	-	-	-	-	-	2024 Jul  8 	     606	     610	 97.82 	-
 S60212    	2024-126B	Tianhui-5 2-02	2024 Jul  4 	2024 Jul  5	*	*	-	TH-5	-	-	-	C	IMG-R	S	-	-	[CN]	-	-	-	-	-	2024 Jul  8 	     607	     608	 97.83 	-
 S60233    	2024-127A	TURKSAT-6A	2024 Jul  8 	2024 Jul  8	*	*	-	Turksat	-	P	M	B	COM	S	-	-	TR	ST/SG/SER.E/1219	 1440.0 	   35787	   35787	  0.0 	2026 Aug  7 	   35770	   35802	  0.06 	-
@@ -19405,7 +19405,7 @@ S60242    	2024-128H	Curium One	2024 Jul  9 	2024 Jul  9	*	*	-	PTS	-	-	-	B	TECH	
 S60243    	2024-128J	Robusta-3A	2024 Jul  9 	2024 Jul  9	*	*	-	Montpellier	-	-	-	A	TECH	S	-	-	[F]	-	-	-	-	-	2024 Jul 12 	     571	     589	 61.99 	-
 S60244    	2024-129A	Starlink-11214	2024 Jul 12 	2024 Jul 12	2024 Jul 12	2024 Jul 12 1100?	-	Starlink 2M D1	8 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   87.2 	     134	     140	 53.3 	2024 Jul 15 	     146	     229	 53.30 	-
 S60245    	2024-129B	Starlink-11202	2024 Jul 12 	2024 Jul 12	2024 Jul 12	2024 Jul 12 1100?	-	Starlink 2M D1	8 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   87.2 	     129	     145	 53.1 	2024 Jul 15 	     175	     299	 53.10 	-
-S60246    	2024-125J	CatSat	2024 Jul  4 	2024 Jul  4	*	*	-	Arizona	-	-	-	A	TECH	S	-	-	US	ST/SG/SER.E/1222	   94.8 	     469	     543	 97.3 	2024 Jul 12 	     135	     308	 53.15 	-
+S60246    	2024-125J	CatSat	2024 Jul  4 	2024 Jul  4	2026 Nov?	2026 Nov?	-	Arizona	-	-	-	A	TECH	S	-	-	US	ST/SG/SER.E/1222	   94.8 	     469	     543	 97.3 	2024 Jul 12 	     135	     308	 53.15 	-
 S60249    	2024-130A	Gao Fen 11 hao 05 xing	2024 Jul 19 	2024 Jul 19	*	*	-	JB-16	-	-	M	D	IMG	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	     492	     496	 97.40 	-
 S60255    	2024-131A	Starlink-32138	2024 Jul 27 	2024 Jul 27	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   92.0 	     370	     372	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S60256    	2024-131B	Starlink-32212	2024 Jul 27 	2024 Jul 27	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   92.0 	     370	     371	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -19525,7 +19525,7 @@ S60374    	2024-138V	Starlink-32180	2024 Aug  4 	2024 Aug  4	*	*	-	Starlink 2M S
 S60375    	2024-138W	Starlink-32281	2024 Aug  4 	2024 Aug  4	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
 S60376    	2024-138X	Starlink-32277	2024 Aug  4 	2024 Aug  4	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     474	     476	 53.16 	-
 S60377    	2024-138Y	Starlink-32269	2024 Aug  4 	2024 Aug  4	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
-S60378    	2024-139A	Cygnus NG-21	2024 Aug  4 	2025 Mar 30	2025 Mar 30	2025 Mar 30 1015	-	Cygnus	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1227	   93.0 	     414	     424	 51.6 	2025 Mar 29 	     407	     412	 51.63 	-
+S60378    	2024-139A	Cygnus NG-21	2024 Aug  4 	2025 Mar 30	2025 Mar 30	2025 Mar 30 1015	-	Cygnus E	-	P	M	B	SS	S	-	-	US	ST/SG/SER.E/1227	   93.0 	     414	     424	 51.6 	2025 Mar 29 	     407	     412	 51.63 	-
 S60379    	2024-140A	Qianfan Xingzuo I-2-01	2024 Aug  6 	2024 Aug  6	*	*	-	Qianfan	1	P	M	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1056	    1080	 88.97 	-
 S60380    	2024-140B	Qianfan Xingzuo I-2-02	2024 Aug  6 	2024 Aug  6	*	*	-	Qianfan	1	P	M	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1059	    1077	 88.97 	-
 S60381    	2024-140C	Qianfan Xingzuo I-2-03	2024 Aug  6 	2024 Aug  6	*	*	-	Qianfan	1	P	M	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1059	    1077	 88.97 	-
@@ -19647,7 +19647,7 @@ S60507    	2024-149AR	Tanager 4001	2024 Aug 16 	2024 Aug 16	*	*	-	Tanager	-	-	-	
 S60508    	2024-149AS	EAGLEEYE	2024 Aug 16 	2024 Aug 16	2026 Aug?	2026 Aug?	-	Creotech	-	-	-	B	IMG	S	-	-	PL	ST/SG/SER.E/1226	   94.8 	     505	     514	 97.4 	2024 Aug 29 	     505	     515	 97.44 	-
 S60509    	2024-149AT	Flock 4BE 29	2024 Aug 16 	2024 Aug 16	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1227	   94.8 	     505	     512	 97.4 	2024 Aug 29 	     506	     514	 97.45 	-
 S60510    	2024-149AU	CAKRA-1	2024 Aug 16 	2024 Aug 16	*	*	-	Cakra	-	-	-	C	COM	S	-	-	[ID]	-	-	-	-	-	2024 Aug 29 	     505	     515	 97.44 	-
-S60511    	2024-149AV	Flock 4BE 2	2024 Aug 16 	2024 Aug 16	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1227	   94.8 	     504	     511	 97.4 	2024 Aug 29 	     505	     513	 97.45 	-
+S60511    	2024-149AV	Flock 4BE 2	2024 Aug 16 	2026 Aug  5	2026 Aug  5	2026 Aug  5	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1227	   94.8 	     504	     511	 97.4 	2024 Aug 29 	     505	     513	 97.45 	-
 S60512    	2024-149AW	Flock 4BE 13	2024 Aug 16 	2024 Aug 16	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1227	   94.8 	     504	     513	 97.4 	2024 Aug 29 	     505	     515	 97.44 	-
 S60513    	2024-149AX	Flock 4BE 27	2024 Aug 16 	2024 Aug 16	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1227	   94.8 	     504	     513	 97.4 	2024 Aug 29 	     505	     515	 97.45 	-
 S60514    	2024-149AY	Flock 4BE 9	2024 Aug 16 	2024 Aug 16	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	[US]	-	-	-	-	-	2024 Aug 28 	     506	     514	 97.44 	-
@@ -23730,7 +23730,7 @@ S65612    	2025-207W	Starlink-35154	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO 
 S65613    	2025-207X	Starlink-35162	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     548	     550	 97.28 	-
 S65614    	2025-207Y	Starlink-35206	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     548	     550	 97.28 	-
 S65615    	2025-207Z	Starlink-35174	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     548	     550	 97.28 	-
-S65616    	2025-208A	Cygnus NG-23	2025 Sep 14 	2026 Mar 14	2026 Mar 14	2026 Mar 14	-	Cygnus	-	P	M	B	SS	S	-	-	[US]	-	-	-	-	-	2026 Mar 14 	     411	     422	 51.63 	-
+S65616    	2025-208A	Cygnus NG-23	2025 Sep 14 	2026 Mar 14	2026 Mar 14	2026 Mar 14	-	Cygnus XL	-	P	M	B	SS	S	-	-	[US]	-	-	-	-	-	2026 Mar 14 	     411	     422	 51.63 	-
 S65617    	2025-209A	Hulianwang Jishu Shiyan	2025 Sep 16 	2025 Sep 16	*	*	-	RSW50	3 1	P	-	C	COM	S	-	-	[CN]	-	-	-	-	-	2025 Sep 18 	     807	     811	 50.00 	-
 S65618    	2025-209B	Hulianwang Jishu Shiyan	2025 Sep 16 	2025 Sep 16	*	*	-	RSW50	3 1	P	-	C	COM	S	-	-	[CN]	-	-	-	-	-	2025 Sep 18 	     808	     810	 50.00 	-
 S65619    	2025-209C	Hulianwang Jishu Shiyan	2025 Sep 16 	2025 Sep 16	*	*	-	RSW50	3 1	P	-	C	COM	S	-	-	[CN]	-	-	-	-	-	2025 Sep 18 	     807	     810	 50.00 	-
@@ -25138,7 +25138,7 @@ S67065    	2025-295G	Hulianwang W. Digui 16-07	2025 Dec 11 	2025 Dec 11	*	*	-	HW
 S67066    	2025-295H	Hulianwang W. Digui 16-08	2025 Dec 11 	2025 Dec 11	*	*	-	HWD	3 0	P	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1148	    1150	 50.00 	-
 S67067    	2025-295J	Hulianwang W. Digui 16-09	2025 Dec 11 	2025 Dec 11	*	*	-	HWD	3 0	P	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1148	    1150	 50.00 	-
 S67069    	2025-296A	Xi Wang 5-2	2025 Dec 13 	2025 Dec 13	*	*	-	XW2	-	-	-	C	IMG	S	-	-	[CN]	-	-	-	-	-	2025 Dec 15 	     505	     525	 41.35 	-
-S67070    	2025-296B	Dier-5	2025 Dec 13 	2025 Dec 13	*	*	-	DEAR SM	-	-	-	B	MGRAV	S	-	-	[CN]	-	-	-	-	-	2025 Dec 15 	     503	     525	 41.36 	-
+S67070    	2025-296B	Dier-5	2025 Dec 13 	2026 Sep 11	*	*	-	DEAR SM	-	-	-	B	MGRAV	S	-	-	[CN]	-	-	-	-	-	2025 Dec 15 	     503	     525	 41.36 	-
 S67073    	2025-297B	RAISE-4	2025 Dec 14 	2025 Dec 14	*	*	-	JAXA Tech	-	-	-	C	TECH	S	-	-	[J]	-	-	-	-	-	2025 Dec 16 	     536	     553	 97.48 	-
 S67075    	2025-298A	Starlink 36230	2025 Dec 14 	2025 Dec 14	*	*	-	Starlink 2MO S3	10 5	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     569	     574	 70.00 	-
 S67076    	2025-298B	Starlink 36240	2025 Dec 14 	2025 Dec 14	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     569	     574	 70.00 	-
@@ -25353,7 +25353,7 @@ S67298    	2025-313BC	Trisat-2	2025 Dec 28 	2025 Dec 28	2026 Jul?	2026 Jul?	-	OK
 S67299    	2025-313BD	TriSat-3	2025 Dec 28 	2025 Dec 28	2026 Jul?	2026 Jul?	-	QAU	-	-	-	A	TECH	S	-	-	RU*	ST/SG/SER.E/1326	   94.7 	     494	     509	 97.4 	2026 Feb  2 	     486	     498	 97.41 	-
 S67300    	2025-314A	Tianhui-7	2025 Dec 30 	2025 Dec 30	*	*	-	TH-7	-	-	-	C	IMG	S	-	-	[CN]	-	-	-	-	-	2026 Jan  4 	     488	     490	 97.42 	-
 S67302    	2025-315A	Shi Jian 29A	2025 Dec 30 	2025 Dec 30	*	*	-	SJ29	-	-	-	D	TECH	S	-	-	[CN]	-	-	-	-	-	2026 Jan  9 	   35781	   35791	  3.00 	-
-S67304    	2026-001A	CSG FM3	2026 Jan  3 	2025 Jan  3	*	*	-	COSMO-2	-	-	M	D	IMG-R	S	-	-	[I]	-	-	-	-	-	2026 Aug  7 	     621	     623	 97.89 	-
+S67304    	2026-001A	CSG FM3	2026 Jan  3 	2026 Nov	-	*	-	COSMO-2	-	-	M	D	IMG-R	S	-	-	[I]	-	-	-	-	-	2026 Aug  7 	     621	     623	 97.89 	-
 S67305    	2026-002A	Starlink 36490	2026 Jan  4 	2026 Jan  4	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
 S67306    	2026-002B	Starlink 36488	2026 Jan  4 	2026 Jan  4	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     481	     484	 43.00 	-
 S67307    	2026-002C	Starlink 36481	2026 Jan  4 	2026 Jan  4	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
@@ -26690,7 +26690,7 @@ S68684    	2026-077Y	Starlink 37287	2026 Apr 11 	2026 Apr 11	*	*	-	Starlink 2MO 
 S68685    	2026-077Z	Starlink 36278	2026 Apr 11 	2026 Apr 11	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.29 	-
 S68686    	2026-077AA	Starlink 37213	2026 Apr 11 	2026 Apr 11	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.29 	-
 S68687    	2026-078A	Xingwang Jishu Shiyan W.	2026 Apr 11 	2026 Apr 11	*	*	-	RSW	2 0	P	-	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Apr 13 	     997	    1009	 86.50 	-
-S68689    	2026-079A	S.S. Steven R. Nagel	2026 Apr 11 	2026 Oct 12	2026 Oct 12	2026 Oct 12 1211:49	-	Cygnus	-	P	M	B	SS	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     413	     423	 51.63 	-
+S68689    	2026-079A	S.S. Steven R. Nagel	2026 Apr 11 	2026 Oct 12	2026 Oct 12	2026 Oct 12 1211:49	-	Cygnus XL	-	P	M	B	SS	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     413	     423	 51.63 	-
 S68691    	2026-080A	Jilin-1 GaoFen 07A 02 xin	2026 Apr 14 	2026 Apr 14	*	*	-	Jilin-1 GF	-	P	-	B	IMG	S	-	-	[CN]	-	-	-	-	-	2026 Apr 16 	     533	     548	 97.66 	-
 S68692    	2026-080B	Jilin-1 GaoFen 07A 03 xin	2026 Apr 14 	2026 Apr 14	*	*	-	Jilin-1 GF	-	P	-	B	IMG	S	-	-	[CN]	-	-	-	-	-	2026 Apr 16 	     528	     548	 97.66 	-
 S68693    	2026-080C	Jilin-1 GaoFen 07A 04 xin	2026 Apr 14 	2026 Apr 14	*	*	-	Jilin-1 GF	-	P	-	B	IMG	S	-	-	[CN]	-	-	-	-	-	2026 Apr 19 	     528	     548	 97.66 	-

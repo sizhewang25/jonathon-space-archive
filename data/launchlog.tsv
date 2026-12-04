@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec  3 0000:50
+# Updated 2026 Dec  4 0101:56
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -17028,7 +17028,7 @@
 2022-104 	2022 Aug 28 0341:20	2022-104BA	P      O  M 	Starlink 4586	Starlink Group 4-23-49	S53636    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-104 	2022 Aug 28 0341:20	2022-104BB	P      O  M 	Starlink 4396	Starlink Group 4-23-50	S53637    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-104 	2022 Aug 28 0341:20	2022-104BC	P      O  M 	Starlink 4594	Starlink Group 4-23-51	S53638    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2022-104 	2022 Aug 28 0341:20	2022-104BD	P      L  M 	Starlink 4422	Starlink Group 4-23-52	S53639    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2022-104 	2022 Aug 28 0341:20	2022-104BD	P      R  M 	Starlink 4422	Starlink Group 4-23-52	S53639    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-104 	2022 Aug 28 0341:20	2022-104BE	P      O  M 	Starlink 4597	Starlink Group 4-23-53	S53640    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-104 	2022 Aug 28 0341:20	2022-104BF	P      L  M 	Starlink 4588	Starlink Group 4-23-54	S53641    	SPXS	US	Falcon 9	173/B1069.2  F173	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-105 	2022 Aug 31 0540:10	2022-105A	P      L  M 	Starlink 4622	Starlink Group 3-4-01	S53648    	SPXS	US	Falcon 9	174/B1063.7  F174	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -32344,4 +32344,22 @@
 2026-272 	2026 Nov 30 0422:05	2026-272Y	P      DC   	USA 842	SBST R-7 PL23	S101550   	SFSSC	US	Falcon 9	xxx/B1082.27 F708	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-273 	2026 Dec  1 0149	2026-273A	P           	Tiangang Xitong 01-01	TGXT 01-01	S101551   	HUOYAN	CN	Lijian-1	Y17	DFHT	YJ	LP4	-	-	ZKYT	CN	OS  	nasaspaceflight.com
 2026-273 	2026 Dec  1 0149	2026-273B	P           	Tiangang Xitong 01-02	TGXT 01-02	S101552   	HUOYAN	CN	Lijian-1	Y17	DFHT	YJ	LP4	-	-	ZKYT	CN	OS  	nasaspaceflight.com
-2026-274 	2026 Dec  2 1156	-	-	-	-	-	-	-	Kuaizhou-11	Yx	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-274 	2026 Dec  2 1156	2026-274	PX-RT       	Dier-11 RV	DEAR-11 RV	A12088    	ZYK	CN	Kuaizhou-11	Yx	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-274 	2026 Dec  2 1156	2026-274C	P  T        	Dier-11	DEAR-11 SM	T00022    	ZYK	CN	Kuaizhou-11	Yx	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-274 	2026 Dec  2 1156	2026-274A	P  T        	Haidian-1	Dier-6	S101557   	ZYK	CN	Kuaizhou-11	Yx	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-275 	2026 Dec  3 0350?	2026-275A	P      D    	Rassvet-3 No. 33	Rassvet-R3Dxx	S101559   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275B	P      D    	Rassvet-3 No. 34	Rassvet-R3Dxx	S101560   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275C	P      D    	Rassvet-3 No. 35	Rassvet-R3Dxx	S101561   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275D	P      D    	Rassvet-3 No. 36	Rassvet-R3Dxx	S101562   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275E	P      D    	Rassvet-3 No. 37	Rassvet-R3Dxx	S101563   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275F	P      D    	Rassvet-3 No. 38	Rassvet-R3Dxx	S101564   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275G	P      D    	Rassvet-3 No. 39	Rassvet-R3Dxx	S101565   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275H	P      D    	Rassvet-3 No. 40	Rassvet-R3Dxx	S101566   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275J	P      D    	Rassvet-3 No. 41	Rassvet-R3Dxx	S101567   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275K	P      D    	Rassvet-3 No. 42	Rassvet-R3Dxx	S101568   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275L	P      D    	Rassvet-3 No. 43	Rassvet-R3Dxx	S101569   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275M	P      D    	Rassvet-3 No. 44	Rassvet-R3Dxx	S101570   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275N	P      D    	Rassvet-3 No. 45	Rassvet-R3Dxx	S101571   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275P	P      D    	Rassvet-3 No. 46	Rassvet-R3Dxx	S101572   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275Q	P      D    	Rassvet-3 No. 47	Rassvet-R3Dxx	S101573   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
+2026-275 	2026 Dec  3 0350?	2026-275R	P      D    	Rassvet-3 No. 48	Rassvet-R3Dxx	S101574   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
