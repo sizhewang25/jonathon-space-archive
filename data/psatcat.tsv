@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec  4 0103:57
+# Updated 2026 Dec  5 0138:38
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -11894,7 +11894,7 @@ S48592    	2021-041AR	Starlink-2249	2021 May 15 	2023 Mar  1	2026 Mar 21	2026 Ma
 S48593    	2021-041AS	Starlink-2250	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48594    	2021-041AT	Starlink-2251	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     477	 53.0 	2026 Aug  7 	     476	     478	 53.16 	-
 S48595    	2021-041AU	Starlink-2252	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
-S48596    	2021-041AV	Starlink-2253	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
+S48596    	2021-041AV	Starlink-2253	2021 May 15 	2023 Mar  1	2026 Feb 17	2026 Nov 24	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48597    	2021-041AW	Starlink-2255	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48598    	2021-041AX	Starlink-2256	2021 May 15 	2024 Feb  1	2023 Oct 23	2024 Apr 13	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2024 Apr 15 	     356	     356	 53.05 	-
 S48599    	2021-041AY	Starlink-2274	2021 May 15 	2024 Mar  7	2024 Mar  7	2024 May 11?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     478	 53.0 	2024 May 13 	     252	     254	 53.04 	-
@@ -17632,7 +17632,7 @@ S58278    	2023-174Y	Flock 4Q 19	2023 Nov 11 	2025 Apr  8	2025 Apr  8	2025 Apr  
 S58279    	2023-174Z	Flock 4Q 8	2023 Nov 11 	2025 Jan  2	2025 Jan  2	2025 Jan  2	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     514	     532	 97.5 	2023 Nov 28 	     516	     531	 97.49 	-
 S58280    	2023-174AA	Flock 4Q 28	2023 Nov 11 	2023 Nov 11	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     515	     531	 97.5 	2023 Nov 28 	     516	     530	 97.48 	-
 S58281    	2023-174AB	AETHER-1	2023 Nov 11 	2023 Nov 11	2026 Jun?	2026 Jun?	-	Kepler	-	-	-	B	COM	S	-	-	CA	ST/SG/SER.E/1221	   95.0 	     509	     521	 97.5 	2023 Nov 28 	     516	     529	 97.48 	-
-S58282    	2023-174AC	Flock 4Q 27	2023 Nov 11 	2023 Nov 11	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     515	     530	 97.5 	2023 Nov 28 	     517	     529	 97.48 	-
+S58282    	2023-174AC	Flock 4Q 27	2023 Nov 11 	2026 Aug 30	2026 Aug 30	2026 Aug 30	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     515	     530	 97.5 	2023 Nov 28 	     517	     529	 97.48 	-
 S58283    	2023-174AD	Flock 4Q 17	2023 Nov 11 	2023 Nov 11	2026 Apr 30	2026 Apr 30	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1188	   95.0 	     513	     528	 97.5 	2023 Nov 28 	     516	     529	 97.48 	-
 S58284    	2023-174AE	Flock 4Q 26	2023 Nov 11 	2023 Nov 11	2026	2026	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     514	     531	 97.5 	2023 Nov 28 	     516	     530	 97.48 	-
 S58285    	2023-174AF	Flock 4Q 31	2023 Nov 11 	2023 Nov 11	2026	2026	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.1 	     514	     531	 97.5 	2023 Nov 28 	     515	     530	 97.49 	-
