@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec  5 0138:38
+# Updated 2026 Dec  6 1020:54
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -11853,7 +11853,7 @@ S48486    	2021-040BL	Starlink-2496	2021 May  9 	2024 Mar  7	2024 Mar  7	2024 Ma
 S48487    	2021-040BM	Starlink-2494	2021 May  9 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   91.8 	     359	     361	 53.1 	2026 Aug  7 	     469	     471	 53.16 	-
 S48553    	2021-041A	Starlink-2063	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     478	 53.0 	2026 Aug  7 	     470	     471	 53.16 	-
 S48554    	2021-041B	Starlink-2139	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     478	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
-S48555    	2021-041C	Starlink-2145	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     560	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
+S48555    	2021-041C	Starlink-2145	2021 May 15 	2023 Mar  1	2026 Apr 16	2026 Nov 26	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     560	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48556    	2021-041D	Starlink-2151	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   95.9 	     559	     561	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48557    	2021-041E	Starlink-2155	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     478	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
 S48558    	2021-041F	Starlink-2166	2021 May 15 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1010	   94.1 	     476	     478	 53.0 	2026 Aug  7 	     469	     471	 53.16 	-
@@ -18835,7 +18835,7 @@ S59582    	2024-076U	Starlink-31701	2024 Apr 23 	2024 Apr 23	*	*	-	Starlink 2M S
 S59583    	2024-076V	Starlink-31697	2024 Apr 23 	2024 Apr 23	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   92.3 	     384	     386	 43.0 	2026 Aug  7 	     481	     484	 43.00 	-
 S59584    	2024-076W	Starlink-31662	2024 Apr 23 	2024 Apr 23	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   92.3 	     384	     386	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
 S59585    	2024-076X	Starlink-31702	2024 Apr 23 	2024 Apr 23	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   92.3 	     384	     386	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
-S59586    	2024-076Y	Starlink-31704	2024 Apr 23 	2024 Apr 23	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   91.5 	     346	     350	 43.0 	2026 Aug  7 	     354	     389	 42.98 	-
+S59586    	2024-076Y	Starlink-31704	2024 Apr 23 	2024 Apr 23	2026 Feb 18	2026 Aug 27	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   91.5 	     346	     350	 43.0 	2026 Aug  7 	     354	     389	 42.98 	-
 S59587    	2024-077A	NEONSAT-01	2024 Apr 23 	2024 Apr 23	*	*	-	Neonsat	-	-	-	C	IMG	S	-	-	KR	ST/SG/SER.E/1212	   94.9 	     510	     593	 97.4 	2024 Apr 26 	     508	     528	 97.41 	-
 S59588    	2024-077B	ACS 3	2024 Apr 23 	2024 Apr 23	*	*	-	Ames	-	-	-	C	TECH	S	-	-	US	ST/SG/SER.E/1214	  105.3 	     993	    1023	 97.4 	2024 Apr 26 	     993	    1022	 97.41 	-
 S59591    	2024-078A	Shenzhou 18	2024 Apr 25 	2024 Nov  3	2024 Nov  3	2024 Nov  3 1724:27	-	Shenzhou	-	P	M	C	SS	S	-	-	[CN]	-	-	-	-	-	2024 Dec 15 	     386	     389	 41.47 	-
