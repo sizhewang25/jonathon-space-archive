@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 10 0055:16
+# Updated 2026 Dec 11 2305:57
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -17668,7 +17668,7 @@ S58314    	2023-174BL	Flock 4Q 24	2023 Nov 11 	2023 Nov 11	2024 Dec 22	2024 Dec 
 S58315    	2023-174BM	Flock 4Q 6	2023 Nov 11 	2025 Oct  2	2025 Oct  2	2025 Oct  2	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.0 	     512	     530	 97.5 	2023 Nov 28 	     513	     529	 97.48 	-
 S58316    	2023-174BN	Flock 4Q 34	2023 Nov 11 	2023 Nov 11	2026	2026	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.0 	     511	     530	 97.5 	2023 Nov 28 	     512	     529	 97.48 	-
 S58317    	2023-174BP	KAFASAT	2023 Nov 11 	2023 Nov 11	2025 Mar?	2025 Mar?	-	KAFA	-	-	-	D	IMG	S	-	-	KR	ST/SG/SER.E/1163	   95.0 	     508	     526	 97.5 	2023 Nov 28 	     511	     528	 97.48 	-
-S58318    	2023-174BQ	Flock 4Q 7	2023 Nov 11 	2023 Nov 11	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.0 	     511	     530	 97.5 	2023 Nov 28 	     512	     529	 97.49 	-
+S58318    	2023-174BQ	Flock 4Q 7	2023 Nov 11 	2026 Aug 27	2026 Aug 27	2026 Aug 27	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.0 	     511	     530	 97.5 	2023 Nov 28 	     512	     529	 97.49 	-
 S58319    	2023-174BR	Flock 4Q 15	2023 Nov 11 	2023 Nov 11	2026 May?	2026 May?	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1186	   95.0 	     511	     529	 97.5 	2023 Nov 28 	     512	     529	 97.48 	-
 S58320    	2023-174BS	Flock 4Q 2	2023 Nov 11 	2023 Nov 11	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/1188	   95.0 	     510	     528	 97.5 	2023 Nov 28 	     512	     529	 97.48 	-
 S58321    	2023-174BT	ProtoMethee	2023 Nov 11 	2023 Nov 11	*	*	-	Promethee	-	-	-	B	IMG	S	-	-	[F]	-	-	-	-	-	2023 Nov 28 	     513	     528	 97.48 	-
@@ -20215,7 +20215,7 @@ S61741    	2024-199G	SITRO-AIS-24	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B
 S61742    	2024-199H	SITRO-AIS-23	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   96.4 	     588	     600	 97.4 	2024 Dec  6 	     583	     603	 97.38 	-
 S61743    	2024-199J	SITRO-AIS-13	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   96.2 	     572	     600	 97.4 	2024 Dec  6 	     583	     593	 97.38 	-
 S61744    	2024-199K	CSTP-2.11	2024 Nov  4 	2024 Nov  4	*	*	-	STTs	-	-	-	B	TECH	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     503	     512	 97.4 	2024 Dec  6 	     478	     500	 97.38 	-
-S61745    	2024-199L	Polytech Universe-5	2024 Nov  4 	2024 Nov  4	*	*	-	Polytech	-	-	-	A	SCI	S	-	-	RU	ST/SG/SER.E/1238	   94.3 	     475	     505	 97.4 	2024 Dec  6 	     479	     498	 97.38 	-
+S61745    	2024-199L	Polytech Universe-5	2024 Nov  4 	2024 Nov  4	2026 Nov?	2026 Nov?	-	Polytech	-	-	-	A	SCI	S	-	-	RU	ST/SG/SER.E/1238	   94.3 	     475	     505	 97.4 	2024 Dec  6 	     479	     498	 97.38 	-
 S61746    	2024-199M	Kolibri-S	2024 Nov  4 	2024 Nov  4	*	*	-	Samsat	-	-	-	A	IMG	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     502	     512	 97.4 	2024 Dec  6 	     479	     500	 97.38 	-
 S61747    	2024-199N	Polytech Universe-4	2024 Nov  4 	2024 Nov  4	*	*	-	Polytech	-	-	-	A	SCI	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     501	     515	 97.4 	2024 Dec  6 	     479	     500	 97.38 	-
 S61748    	2024-199P	SITRO-AIS-44	2024 Nov  4 	2024 Nov  4	2026 Sep?	2026 Sep?	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.3 	     475	     505	 97.4 	2024 Dec  6 	     479	     497	 97.38 	-
@@ -20245,7 +20245,7 @@ S61772    	2024-199AP	SXC6-2362 HyperView-1G	2024 Nov  4 	2024 Nov  4	2026 Jul?	
 S61773    	2024-199AQ	SITRO-AIS-47	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.7 	     504	     515	 97.4 	2024 Dec  6 	     480	     503	 97.38 	-
 S61774    	2024-199AR	SITRO-AIS-46	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.7 	     504	     515	 97.4 	2024 Dec  6 	     480	     503	 97.38 	-
 S61775    	2024-199AS	MTUSI-1	2024 Nov  4 	2024 Nov  4	*	*	-	MTUSI	-	-	-	A	TECH	S	-	-	RU	ST/SG/SER.E/1238	   94.3 	     477	     506	 97.4 	2024 Dec  6 	     481	     506	 97.38 	-
-S61776    	2024-199AT	SITRO-AIS-40	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     501	     515	 97.4 	2024 Dec  6 	     480	     503	 97.38 	-
+S61776    	2024-199AT	SITRO-AIS-40	2024 Nov  4 	2024 Nov  4	2026 Nov?	2026 Nov?	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     501	     515	 97.4 	2024 Dec  6 	     480	     503	 97.38 	-
 S61777    	2024-199AU	Hodhod	2024 Nov  4 	2024 Nov  4	*	*	-	SpaceOmid Cube	-	-	-	B	COM	S	-	-	[IR]	-	-	-	-	-	2024 Dec  6 	     481	     506	 97.38 	-
 S61778    	2024-199AV	SITRO-AIS-39	2024 Nov  4 	2024 Nov  4	*	*	-	Sputnix	-	-	-	B	COM	S	-	-	RU	ST/SG/SER.E/1238	   94.6 	     498	     514	 97.4 	2024 Dec  6 	     481	     504	 97.38 	-
 S61779    	2024-199AW	Al'tair	2024 Nov  4 	2024 Nov  4	*	*	-	MGU	-	-	-	A	SCI	S	-	-	RU	ST/SG/SER.E/1238	   94.3 	     475	     505	 97.4 	2024 Dec  6 	     481	     506	 97.38 	-
