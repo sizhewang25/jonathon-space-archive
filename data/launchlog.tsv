@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 11 2304:31
+# Updated 2026 Dec 14 0010:30
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -20031,7 +20031,7 @@
 2023-147 	2023 Sep 24 0338:30	2023-147F	P      O  M 	Starlink 30499	Starlink Group 6-18-06	S57918    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-147 	2023 Sep 24 0338:30	2023-147G	P      O  M 	Starlink 30496	Starlink Group 6-18-07	S57919    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-147 	2023 Sep 24 0338:30	2023-147H	P      O  M 	Starlink 30485	Starlink Group 6-18-08	S57920    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2023-147 	2023 Sep 24 0338:30	2023-147J	P      L  M 	Starlink 30492	Starlink Group 6-18-09	S57921    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2023-147 	2023 Sep 24 0338:30	2023-147J	P      R  M 	Starlink 30492	Starlink Group 6-18-09	S57921    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-147 	2023 Sep 24 0338:30	2023-147K	P      F rM 	Starlink 30490	Starlink Group 6-18-10	S57922    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-147 	2023 Sep 24 0338:30	2023-147L	P      O  M 	Starlink 30440	Starlink Group 6-18-11	S57923    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-147 	2023 Sep 24 0338:30	2023-147M	P      O  M 	Starlink 30487	Starlink Group 6-18-12	S57924    	SPXS	US	Falcon 9	259/B1060.17 F259	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -31875,8 +31875,8 @@
 2026-232 	2026 Oct 13 0028:11	2026-232AB	P      A  M 	Starlink 38473	Starlink Group 15-25-26	S101029   	SPXS	US	Falcon 9	xxx/B1088.20 F695	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-232 	2026 Oct 13 0028:11	2026-232AC	P      A  M 	Starlink 38472	Starlink Group 15-25-27	S101030   	SPXS	US	Falcon 9	xxx/B1088.20 F695	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-233 	2026 Oct 13 1033:44	2026-233A	PP-H-V-     	Dragon CRS-35	Dragon C211.4	S101031   	SPX	US	Falcon 9	xxx/B1096.8  F696	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-233 	2026 Oct 13 1033:44	1998-067YR	P    D  ?   	Proves-Maia	Proves-Maia	S101555   	TSU	US	Falcon 9	xxx/B1096.8  F696	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-233 	2026 Oct 13 1033:44	1998-067YS	P    D  ?   	Proves-Taygeta	Proves-Taygeta	S101556   	BRONC	US	Falcon 9	xxx/B1096.8  F696	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-233 	2026 Oct 13 1033:44	1998-067YR	P    D      	Proves-Taygeta	Proves-Taygeta	S101555   	BRONC	US	Falcon 9	xxx/B1096.8  F696	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-233 	2026 Oct 13 1033:44	1998-067YS	P    D      	Proves-Maia	Proves-Maia	S101556   	TSU	US	Falcon 9	xxx/B1096.8  F696	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2026-234 	2026 Oct 14 1140	2026-234A	P       ?   	Xingshidai 39	XSD-39	S101060   	GUOX	CN	Zhuque-2E	Y4	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
 2026-234 	2026 Oct 14 1140	2026-234B	P       ?   	Xingshidai 44	XSD-44	S101061   	GUOX	CN	Zhuque-2E	Y4	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
 2026-234 	2026 Oct 14 1140	2026-234C	P       ?   	Xingshidai 45	XSD-45	S101062   	GUOX	CN	Zhuque-2E	Y4	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
@@ -32213,7 +32213,7 @@
 2026-F07  	2026 Nov 15 1740	2026-F07	P      F  M 	Kuiper-00687	Kuiper LV01-38	F01843    	KUIP	US	Vulcan Centaur VC6L	V-012	-	CC	SLC41	-	-	ULAD	US	OF  	Wire
 2026-F07  	2026 Nov 15 1740	2026-F07	P      F  M 	Kuiper-00695	Kuiper LV01-39	F01844    	KUIP	US	Vulcan Centaur VC6L	V-012	-	CC	SLC41	-	-	ULAD	US	OF  	Wire
 2026-F07  	2026 Nov 15 1740	2026-F07	P      F  M 	Kuiper-00870	Kuiper LV01-40	F01845    	KUIP	US	Vulcan Centaur VC6L	V-012	-	CC	SLC41	-	-	ULAD	US	OF  	Wire
-2026-259 	2026 Nov 18 2251	2026-259A	P           	Shi Jian 24	Shi Jian 24	S101415   	CAST	CN	Chang Zheng 2D	Y106	-	TYSC	LC9A	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-259 	2026 Nov 18 2251	2026-259A	P           	Shi Jian 24	Shi Jian 24	S101415   	CAST	CN	Chang Zheng 2D	Y106	-	TYSC	LC9A	-	-	SAST/ZHSH	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260A	P      A  M 	WHDW 30-01	Xingwang Digui 30-01	S101416   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260B	P      A  M 	WHDW 30-02	Xingwang Digui 30-02	S101417   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260C	P      A  M 	WHDW 30-03	Xingwang Digui 30-03	S101418   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
@@ -32364,10 +32364,10 @@
 2026-275 	2026 Dec  3 0330?	2026-275Q	P      D    	Rassvet-3 No. 47	Rassvet-R3Dxx	S101572   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
 2026-275 	2026 Dec  3 0330?	2026-275R	P      D    	Rassvet-3 No. 48	Rassvet-R3Dxx	S101573   	B1440	RU	Soyuz-2-1B	-	-	GIK-1	LC43/4	-	-	GKLS	RU	OS  	telegram.ru
 2026-276 	2026 Dec  4 1255	2026-276A	P           	CHORUS-C	CHORUS-C	S101577   	MDABC2	CA	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-276 	2026 Dec  4 1255	2026-276B	P           	CHORUS-X	ICEYE-X??	S101578   	MDABC2	CA	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-276 	2026 Dec  4 1255	2026-276C	P           	ROSE	PECCY	S101579   	UNKUS	US	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-276 	2026 Dec  4 1255	2026-276D	P       ?   	ICEYE-X??	ICEYE-X??	S101580   	ICEYE	FI	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2026-276 	2026 Dec  4 1255	2026-276E	P       ?   	ICEYE-X??	ICEYE-X??	S101581   	ICEYE	FI	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-276 	2026 Dec  4 1255	2026-276B	P           	CHORUS-X	ICEYE-X68	S101578   	MDABC2	CA	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-276 	2026 Dec  4 1255	2026-276C	P           	AMZLFG	ROSE	S101579   	AMZLFG	US	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-276 	2026 Dec  4 1255	2026-276D	P           	ICEYE-X69	ICEYE-X69	S101580   	ICEYE	FI	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-276 	2026 Dec  4 1255	2026-276E	P           	ICEYE-X70	ICEYE-X70	S101581   	ICEYE	FI	Falcon 9	xxx/B1090.15 F709	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2026-277 	2026 Dec  5 2100	2026-277A	P      DC M 	USA 843	Starshield PA A10-01	S101582   	NROC	US	Falcon 9	xxx/B1088.21 F710	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-277 	2026 Dec  5 2100	2026-277B	P      DC M 	USA 844	Starshield PA A10-02	S101583   	NROC	US	Falcon 9	xxx/B1088.21 F710	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-277 	2026 Dec  5 2100	2026-277C	P      DC M 	USA 845	Starshield PA A10-03	S101584   	NROC	US	Falcon 9	xxx/B1088.21 F710	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
@@ -32430,8 +32430,8 @@
 2026-279 	2026 Dec  9 2327	2026-279E	P           	Yaogan 56-26	Yaogan 56-26	S101641   	ZLZB?	CN	Chang Zheng 4B	Y80	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-279 	2026 Dec  9 2327	2026-279F	P           	Yaogan 56-27	Yaogan 56-27	S101642   	ZLZB?	CN	Chang Zheng 4B	Y80	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-280 	2026 Dec 11 0311	2026-280A	P           	Gao Fen 7-02	Gaofen 7-02	S101644   	GCDX	CN	Chang Zheng 4B	Y54	-	TYSC	LC9	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-281 	2026 Dec 11 1300?	2026-281A	P           	Kosmos-2622	OO-MKA No. 11?	S101646   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	nasaspaceflight.com
-2026-281 	2026 Dec 11 1300?	2026-281B	P           	Kosmos-2623	OO-MKA No. 12?	S101647   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	nasaspaceflight.com
-2026-281 	2026 Dec 11 1300?	2026-281C	P           	Kosmos-2624	OO-MKA No. 13?	S101648   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	nasaspaceflight.com
-2026-281 	2026 Dec 11 1300?	2026-281D	P           	Kosmos-2625	OO-MKA No. 14?	S101649   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	nasaspaceflight.com
-2026-282 	2026 Dec 11 1400	2026-282A	P       ?   	USA 866	TOPAZ 6?	S101650   	NROC	US	Falcon 9	xxx/B1097.15 F712	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-281 	2026 Dec 11 1050?	2026-281A	P           	Kosmos-2622	OO-MKA No. 11?	S101646   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-281 	2026 Dec 11 1050?	2026-281B	P           	Kosmos-2623	OO-MKA No. 12?	S101647   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-281 	2026 Dec 11 1050?	2026-281C	P           	Kosmos-2624	OO-MKA No. 13?	S101648   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-281 	2026 Dec 11 1050?	2026-281D	P           	Kosmos-2625	OO-MKA No. 14?	S101649   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-282 	2026 Dec 11 1400	2026-282A	P           	USA 866	TOPAZ 6?	S101650   	NROC	US	Falcon 9	xxx/B1097.15 F712	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
