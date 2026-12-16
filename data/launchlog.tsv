@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 15 2245:23
+# Updated 2026 Dec 16 1648:45
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -28206,7 +28206,7 @@
 2025-311 	2025 Dec 25 2326	2025-311G	P      O  M 	WHDW 17-07	Xingwang Digui 17-07	S67242    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311H	P      O  M 	WHDW 17-08	Xingwang Digui 17-08	S67243    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311J	P      O  M 	WHDW 17-09	Xingwang Digui 17-09	S67244    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-312 	2025 Dec 26 1607	2025-312A	P   G       	Feng Yun 4C	FY-4 03 xing	S67246    	NSMC	CN	Chang Zheng 3B	Y113	-	XSC	LC2	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-312 	2025 Dec 26 1607	2025-312A	P   G       	Feng Yun 4C	FY-4 03 xing	S67246    	NSMC	CN	Chang Zheng 3B	Y120	-	XSC	LC2	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-313 	2025 Dec 28 1318:05	2025-313B	P       ?   	Marafon No. 1	Marafon E	S67249    	NPOPM/MAIO	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS95 	nasaspaceflight.com
 2025-313 	2025 Dec 28 1318:05	2025-313D	P       ?   	Marafon No. 2 GMM?	Marafon	S67251    	NPOPM/MAIO	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS95 	nasaspaceflight.com
 2025-313 	2025 Dec 28 1318:05	2025-313E	P           	Zorkiy-2M VPE	Zorkiy-2M No. 3	S67252    	SPUT	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS95 	nasaspaceflight.com
@@ -28451,7 +28451,7 @@
 2026-010 	2026 Jan 15 2010?	2026-010B	P           	Tianqi Xingzuo 1-39	Tianqi-38	S67477    	GUOG	CN	Gushenxing 1	Y7	DEFU1	HHAI	LP6	-	-	XIDO	CN	OS  	nasaspaceflight.com
 2026-010 	2026 Jan 15 2010?	2026-010C	P           	Tianqi Xingzuo 1-40	Tianqi-39	S67478    	GUOG	CN	Gushenxing 1	Y7	DEFU1	HHAI	LP6	-	-	XIDO	CN	OS  	nasaspaceflight.com
 2026-010 	2026 Jan 15 2010?	2026-010D	P           	Tianqi Xingzuo 1-41	Tianqi-40	S67479    	GUOG	CN	Gushenxing 1	Y7	DEFU1	HHAI	LP6	-	-	XIDO	CN	OS  	nasaspaceflight.com
-2026-F02  	2026 Jan 16 1655	2026-F02	P           	Shi Jian 32A	SJ-32	F01783    	ZZB?	CN	Chang Zheng 3B	Y115	-	XSC	LC2	-	-	CALT	CN	OF  	nasaspaceflight.com
+2026-F02  	2026 Jan 16 1655	2026-F02	P           	Shi Jian 32A	SJ-32	F01783    	ZZB?	CN	Chang Zheng 3B	Y113	-	XSC	LC2	-	-	CALT	CN	OF  	nasaspaceflight.com
 2026-F03  	2026 Jan 17 0408	2026-F03	P           	Zidingxiang-3	Lilacsat-3	F01785    	HARB	CN	Gushenxing-2	Y1	-	JQ	-	-	-	XIDO	CN	OF  	nasaspaceflight.com
 2026-F03  	2026 Jan 17 0408	2026-F03	P           	Jilin-1 Gao Fen 07A01	-	F01786    	CGSTL	CN	Gushenxing-2	Y1	-	JQ	-	-	-	XIDO	CN	OF  	nasaspaceflight.com
 2026-F03  	2026 Jan 17 0408	2026-F03	P           	Xingshidai?	Unknown payload	F01787    	UNKCN	CN	Gushenxing-2	Y1	-	JQ	-	-	-	XIDO	CN	OF  	nasaspaceflight.com
@@ -31498,12 +31498,12 @@
 2026-204 	2026 Sep  6 1426:54	2026-204AA	P      O  M 	Starlink 38411	Starlink Group 15-24-25	S100639   	SPXS	US	Falcon 9	xxx/B1088.19 F686	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-204 	2026 Sep  6 1426:54	2026-204AB	P      O  M 	Starlink 38412	Starlink Group 15-24-26	S100640   	SPXS	US	Falcon 9	xxx/B1088.19 F686	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-204 	2026 Sep  6 1426:54	2026-204AC	P      O  M 	Starlink 38436	Starlink Group 15-24-27	S100641   	SPXS	US	Falcon 9	xxx/B1088.19 F686	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-205 	2026 Sep 10 0900	2026-205A	P           	Yaogan 53-01	Yaogan 53-01	S100651   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-205 	2026 Sep 10 0900	2026-205B	P           	Yaogan 53-02	Yaogan 53-02	S100652   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-205 	2026 Sep 10 0900	2026-205C	P           	Yaogan 53-03	Yaogan 53-03	S100653   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-205 	2026 Sep 10 0900	2026-205D	P           	Yaogan 56-01	Yaogan 56-01	S100654   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-205 	2026 Sep 10 0900	2026-205E	P           	Yaogan 56-02	Yaogan 56-02	S100655   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2026-205 	2026 Sep 10 0900	2026-205F	P           	Yaogan 56-03	Yaogan 56-03	S100656   	ZLZB?	CN	Chang Zheng 4B	Y78?	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205A	P           	Yaogan 53-01	Yaogan 53-01	S100651   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205B	P           	Yaogan 53-02	Yaogan 53-02	S100652   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205C	P           	Yaogan 53-03	Yaogan 53-03	S100653   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205D	P           	Yaogan 56-01	Yaogan 56-01	S100654   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205E	P           	Yaogan 56-02	Yaogan 56-02	S100655   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-205 	2026 Sep 10 0900	2026-205F	P           	Yaogan 56-03	Yaogan 56-03	S100656   	ZLZB?	CN	Chang Zheng 4B	Y76	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-206 	2026 Sep 10 1542:30	2026-206A	P      DC M 	USA 644	SBST R-2 PL01	S100658   	SFSSC	US	Falcon 9	xxx/B1081.27 F687	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-206 	2026 Sep 10 1542:30	2026-206B	P      DC M 	USA 645	SBST R-2 PL02	S100659   	SFSSC	US	Falcon 9	xxx/B1081.27 F687	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-206 	2026 Sep 10 1542:30	2026-206C	P      DC M 	USA 646	SBST R-2 PL03	S100660   	SFSSC	US	Falcon 9	xxx/B1081.27 F687	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
@@ -32432,10 +32432,10 @@
 2026-279 	2026 Dec  9 2327	2026-279F	P           	Yaogan 56-27	Yaogan 56-27	S101642   	ZLZB?	CN	Chang Zheng 4B	Y80	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-280 	2026 Dec 11 0311	2026-280A	P           	Gao Fen 7-02	Gaofen 7-02	S101644   	GCDX	CN	Chang Zheng 4B	Y54	-	TYSC	LC9	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-281 	2026 Dec 11 1050?	2026-281A	P           	Kosmos-2622	OO-MKA No. 11?	S101646   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
-2026-281 	2026 Dec 11 1050?	2026-281B	P           	Kosmos-2623	OO-MKA No. 12?	S101647   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
-2026-281 	2026 Dec 11 1050?	2026-281C	P           	Kosmos-2624	OO-MKA No. 13?	S101648   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
-2026-281 	2026 Dec 11 1050?	2026-281D	P           	Kosmos-2625	OO-MKA No. 14?	S101649   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
-2026-282 	2026 Dec 11 1400	2026-282A	P           	USA 866	TOPAZ 6?	S101650   	NROC	US	Falcon 9	xxx/B1097.15 F712	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-281 	2026 Dec 11 1050?	2026-281B	P           	Kosmos-2623	OO-MKA No. 12?	S101648   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-281 	2026 Dec 11 1050?	2026-281C	P           	Kosmos-2624	OO-MKA No. 13?	S101649   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-281 	2026 Dec 11 1050?	2026-281D	P           	Kosmos-2625	OO-MKA No. 14?	S101650   	MORF	RU	Angara-1.2	71609?/8L?	-	GIK-1	LC35/1	-	-	KHRU	RU	OS  	R. Christy
+2026-282 	2026 Dec 11 1400	2026-282A	P           	USA 866	TOPAZ 6?	S101647   	NROC	US	Falcon 9	xxx/B1097.15 F712	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-283 	2026 Dec 14 0210:58	2026-283A	P      DC M 	USA 867	SBST TH-4 PL01	S101651   	SFSSC	US	Falcon 9	xxx/B1103.8  F713	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-283 	2026 Dec 14 0210:58	2026-283B	P      DC M 	USA 868	SBST TH-4 PL02	S101652   	SFSSC	US	Falcon 9	xxx/B1103.8  F713	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-283 	2026 Dec 14 0210:58	2026-283C	P      DC M 	USA 869	SBST TH-4 PL03	S101653   	SFSSC	US	Falcon 9	xxx/B1103.8  F713	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
@@ -32463,3 +32463,4 @@
 2026-284 	2026 Dec 14 0725	2026-284H	P      D  M 	WHDW 31-08	Xingwang Digui 31-08	S101675   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-284 	2026 Dec 14 0725	2026-284J	P      D  M 	WHDW 31-09	Xingwang Digui 31-09	S101676   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-285 	2026 Dec 14 1234	-	-	-	-	-	-	-	Electron	102	-	MAHIA	LC1A?	-	-	RLABN	NZ	OS  	Wire
+2026-286 	2026 Dec 16 0321	-	-	-	-	-	-	-	Lijian-1	Y16	DFHT	HHAI	LP6	-	-	ZKYT	CN	OS  	nasaspaceflight.com
