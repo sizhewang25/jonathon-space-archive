@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 14 2051:37
+# Updated 2026 Dec 15 2245:23
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -26583,8 +26583,8 @@
 2025-203 	2025 Sep 10 1412:10	2025-203W	P      O bM 	Praetorian SDA-601	SDA T1TL-B-21	S65585    	SDA	US	Falcon 9	534/B1093.6  F531	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-204 	2025 Sep 11 1554:06	2025-204A	PP-H-V-     	Progress MS-32	Progress 7K-TGM No. 462	S65586    	RKKE	RU	Soyuz-2-1A	K 15000-079	-	GIK-5	LC31	-	-	FKA	RU	OS  	spaceflightnow.com
 2025-205 	2025 Sep 12 0156	2025-205A	P   G       	Nusantara Lima	Nusantara Lima	S65588    	PSNT	ID	Falcon 9	533/B1078.23 F532	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
-2025-206 	2025 Sep 13 0210	2025-206A	P           	Kosmos-2596	Mozhaets-6	S65589    	MOZHA	RU	Soyuz-2-1B	V 15000-061/ 112-22	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	spaceflightnow.com
-2025-206 	2025 Sep 13 0210	2025-206B	P           	Kosmos-2595	Uragan-K1 No. 18L	S65590    	VVKOV/IACG	RU	Soyuz-2-1B	V 15000-061/ 112-22	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	spaceflightnow.com
+2025-206 	2025 Sep 13 0210	2025-206A	P           	Kosmos-2595	Mozhaets-6	S65589    	MOZHA	RU	Soyuz-2-1B	V 15000-061/ 112-22	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	spaceflightnow.com
+2025-206 	2025 Sep 13 0210	2025-206B	P           	Kosmos-2596	Uragan-K1 No. 18L	S65590    	VVKOV/IACG	RU	Soyuz-2-1B	V 15000-061/ 112-22	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	spaceflightnow.com
 2025-207 	2025 Sep 13 1755:49	2025-207A	P      O  M 	Starlink 35267	Starlink Group 17-10-01	S65592    	SPXS	US	Falcon 9	536/B1071.28 F533	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-207 	2025 Sep 13 1755:49	2025-207B	P      O  M 	Starlink 35269	Starlink Group 17-10-02	S65593    	SPXS	US	Falcon 9	536/B1071.28 F533	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-207 	2025 Sep 13 1755:49	2025-207C	P      O  M 	Starlink 35191	Starlink Group 17-10-03	S65594    	SPXS	US	Falcon 9	536/B1071.28 F533	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -31582,7 +31582,7 @@
 2026-214 	2026 Sep 17 0129:18	2026-214S	P      DC M 	USA 684	SBST TH-1 PL17	S100740   	SFSSC	US	Falcon 9	xxx/B1097.13 F689	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-215 	2026 Sep 17 0240	2026-215A	P           	Caiyun SAR01	Tianyi-51	S100741   	YDK/CTYK	CN	Kuaizhou-11	Y3	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
 2026-215 	2026 Sep 17 0240	2026-215B	P           	Xinglianti Tianyuan YG01	Tianyi-52	S100742   	XLT/CTYK	CN	Kuaizhou-11	Y3	-	JQ	LC43/95?	-	-	EXPACE	CN	OS  	nasaspaceflight.com
-2026-216 	2026 Sep 17 1650?	2026-216A	P           	Kosmos-2620	Uragan-K1 No. 19L?	S100744   	VVKOV/IACG	RU	Soyuz-2-1B	-	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	nasaspaceflight.com
+2026-216 	2026 Sep 17 1650?	2026-216A	P           	Kosmos-2620	Uragan-K1 No. 19L	S100744   	VVKOV/IACG	RU	Soyuz-2-1B	-	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	nasaspaceflight.com
 2026-217 	2026 Sep 19 0322	2026-217A	P           	Strix-10	Strix-10	S100746   	SYNSP	J	Electron	96	-	MAHIA	LC1B	-	-	RLABN	NZ	OS  	Wire
 2026-218 	2026 Sep 19 1050	2026-218A	P           	Hongtu 2-13	PIESAT-2-13	S100749   	ZTAIX/PIESAT	CN	Chang Zheng 2D	Y104	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2026-218 	2026 Sep 19 1050	2026-218B	P           	Hongtu 2-14	PIESAT-2-14	S100750   	ZTAIX/PIESAT	CN	Chang Zheng 2D	Y104	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
@@ -32095,7 +32095,7 @@
 2026-251 	2026 Nov  7 0048:42	2026-251W	P      DC M 	USA 746	SBST R-4 PL21	S101315   	SFSSC	US	Falcon 9	xxx/B1095.8  F702	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-251 	2026 Nov  7 0048:42	2026-251X	P      DC M 	USA 747	SBST R-4 PL22	S101316   	SFSSC	US	Falcon 9	xxx/B1095.8  F702	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-251 	2026 Nov  7 0048:42	2026-251Y	P      DC M 	USA 748	SBST R-4 PL23	S101317   	SFSSC	US	Falcon 9	xxx/B1095.8  F702	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-252 	2026 Nov  7 1325?	2026-252A	P           	Kosmos-2621	Uragan-K1 No. 20L?	S101318   	VVKOV/IACG	RU	Soyuz-2-1B	-	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	nasaspaceflight.com
+2026-252 	2026 Nov  7 1325?	2026-252A	P           	Kosmos-2621	Uragan-K1 No. 21L	S101318   	VVKOV/IACG	RU	Soyuz-2-1B	-	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253A	P      A  M 	WHDW 29-01	Xingwang Digui 29-01	S101320   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253B	P      A  M 	WHDW 29-02	Xingwang Digui 29-02	S101321   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253C	P      A  M 	WHDW 29-03	Xingwang Digui 29-03	S101322   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com

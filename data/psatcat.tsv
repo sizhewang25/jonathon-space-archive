@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 14 2053:01
+# Updated 2026 Dec 15 2246:42
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -23704,8 +23704,8 @@ S65584    	2025-203V	T1TL-B-20	2025 Sep 10 	2025 Sep 10	*	*	-	SDA-TR1-TPL York	5
 S65585    	2025-203W	T1TL-B-21	2025 Sep 10 	2025 Sep 10	*	*	-	SDA-TR1-TPL York	3	-	M	D	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     947	     957	 81.31 	-
 S65586    	2025-204A	Progress MS-32	2025 Sep 11 	2026 Apr 21	2026 Apr 21	2026 Apr 21 0205?	-	Progress MS	-	P	M	C	SS	S	-	-	RU	ST/SG/SER.E/1309	   90.5 	     149	     451	 51.7 	2026 Apr 20 	     415	     424	 51.63 	-
 S65588    	2025-205A	Nusantara Lima	2025 Sep 12 	2025 Sep 12	*	*	-	PSN	-	-	M	B	COM	S	-	-	[ID]	-	-	-	-	-	2026 Aug  7 	   35784	   35789	  0.00 	-
-S65589    	2025-206A	Kosmos-2596	2025 Sep 13 	2025 Sep 13	*	*	-	Mozhaets	-	-	-	C	TECH	S	Mozhaiskiy	-	RU	ST/SG/SER.E/1309	  222.1 	      56	     222	 64.8 	2026 Mar 31 	   18818	   19156	 64.68 	-
-S65590    	2025-206B	Kosmos-2595	2025 Sep 13 	2025 Sep 13	*	*	-	Uragan-K	-	-	M	D	NAV	S	-	-	RU	ST/SG/SER.E/1309	  222.1 	      56	     222	 64.8 	2026 Aug  7 	   19100	   19159	 64.60 	-
+S65589    	2025-206A	Kosmos-2595	2025 Sep 13 	2025 Sep 13	*	*	-	Mozhaets	-	-	-	C	TECH	S	Mozhaiskiy	-	RU	ST/SG/SER.E/1309	  222.1 	      56	     222	 64.8 	2026 Mar 31 	   18818	   19156	 64.68 	-
+S65590    	2025-206B	Kosmos-2596	2025 Sep 13 	2025 Sep 13	*	*	-	Uragan-K	-	-	M	D	NAV	S	-	-	RU	ST/SG/SER.E/1309	  222.1 	      56	     222	 64.8 	2026 Aug  7 	   19100	   19159	 64.60 	-
 S65592    	2025-207A	Starlink-35267	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     548	     550	 97.28 	-
 S65593    	2025-207B	Starlink-35269	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     548	     550	 97.28 	-
 S65594    	2025-207C	Starlink-35191	2025 Sep 13 	2025 Sep 13	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     547	     551	 97.28 	-
@@ -25721,7 +25721,7 @@ S67681    	2026-023H	Kosmos-2607	2026 Feb  5 	2026 Feb  5	*	*	-	RU Group 1	-	-	M
 S67682    	2026-023J	Kosmos-2608	2026 Feb  5 	2026 Feb  5	*	*	-	RU Group 1	-	-	M	D	COM?	S	-	-	[RU]	-	-	-	-	-	2026 Aug  7 	     474	     499	 96.62 	-
 S67683    	1998-067YA	KNACKSAT-2	2025 Oct 26 	2025 Oct 26	*	*	-	Kyutech	-	-	-	A	TECH	S	-	-	[T]	-	-	-	-	-	2026 Feb  5 	     413	     423	 51.63 	-
 S67684    	1998-067YB	CORAL	2025 Oct 26 	2025 Oct 26	2026 Jul?	2026 Jul?	-	ROSAP	-	-	-	A	TECH	S	-	-	[I]	-	-	-	-	-	2026 Feb  6 	     413	     423	 51.63 	-
-S67685    	1998-067YC	Gxiba-1	2025 Oct 26 	2025 Oct 26	*	*	-	Puebla	-	-	-	A	TECH	S	-	-	[MX]	-	-	-	-	-	2026 Feb  6 	     409	     427	 51.63 	-
+S67685    	1998-067YC	Gxiba-1	2025 Oct 26 	2025 Oct 26	2026 Oct?	2026 Oct?	-	Puebla	-	-	-	A	TECH	S	-	-	[MX]	-	-	-	-	-	2026 Feb  6 	     409	     427	 51.63 	-
 S67686    	1998-067YD	UiTMSAT-2	2025 Oct 26 	2025 Oct 26	2026 Sep?	2026 Sep?	-	UITM	-	-	-	A	TECH	S	-	-	[MY]	-	-	-	-	-	2026 Feb  6 	     411	     426	 51.63 	-
 S67687    	1998-067YE	LEOPARD	2025 Oct 26 	2025 Oct 26	2026 Oct?	2026 Oct?	-	Kyutech	-	-	-	A	TECH	S	-	-	[J]	-	-	-	-	-	2026 Feb  6 	     409	     427	 51.63 	-
 S67688    	1998-067YF	HMU-SAT2	2025 Oct 26 	2025 Oct 26	2026 Oct?	2026 Oct?	-	HUS	-	-	-	A	TECH	S	-	-	[J]	-	-	-	-	-	2026 Feb  6 	     408	     426	 51.63 	-
