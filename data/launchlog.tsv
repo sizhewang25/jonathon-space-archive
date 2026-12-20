@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 17 2247:24
+# Updated 2026 Dec 19 1614:43
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -12633,14 +12633,14 @@
 2020-038 	2020 Jun 13 0921:18	2020-038Q	P      R cM 	Starlink 1500	Starlink V1.0-L8-42	S45744    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038R	P      R  M 	Starlink 1503	Starlink V1.0-L8-45	S45745    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038S	P      M+ M 	Starlink 1504	Starlink V1.0-L8-46	S45746    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2020-038 	2020 Jun 13 0921:18	2020-038T	P      L  M 	Starlink 1506	Starlink V1.0-L8-48	S45747    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2020-038 	2020 Jun 13 0921:18	2020-038T	P      M  M 	Starlink 1506	Starlink V1.0-L8-48	S45747    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038U	P      M+ M 	Starlink 1507	Starlink V1.0-L8-49	S45748    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038V	P      F  M 	Starlink 1516	Starlink V1.0-L8-56	S45749    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038W	P      R  M 	Starlink 1391	Starlink V1.0-L8-01	S45750    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038X	P      R  M 	Starlink 1464	Starlink V1.0-L8-06	S45751    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038Y	P      R rM 	Starlink 1469	Starlink V1.0-L8-11	S45752    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038Z	P      R  M 	Starlink 1476	Starlink V1.0-L8-18	S45753    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2020-038 	2020 Jun 13 0921:18	2020-038AA	P      L  M 	Starlink 1477	Starlink V1.0-L8-19	S45754    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2020-038 	2020 Jun 13 0921:18	2020-038AA	P      M  M 	Starlink 1477	Starlink V1.0-L8-19	S45754    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AB	P      R  M 	Starlink 1478	Starlink V1.0-L8-20	S45755    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AC	P      M+ M 	Starlink 1484	Starlink V1.0-L8-26	S45756    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AD	P      M  M 	Starlink 1486	Starlink V1.0-L8-28	S45757    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -12659,7 +12659,7 @@
 2020-038 	2020 Jun 13 0921:18	2020-038AS	P      R+ M 	Starlink 1462	Starlink V1.0-L8-04	S45770    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AT	P      R  M 	Starlink 1463	Starlink V1.0-L8-05	S45771    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AU	P      R  M 	Starlink 1470	Starlink V1.0-L8-12	S45772    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2020-038 	2020 Jun 13 0921:18	2020-038AV	P      L  M 	Starlink 1482	Starlink V1.0-L8-24	S45773    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2020-038 	2020 Jun 13 0921:18	2020-038AV	P      M  M 	Starlink 1482	Starlink V1.0-L8-24	S45773    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AW	P      R  M 	Starlink 1485	Starlink V1.0-L8-27	S45774    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AX	P      M  M 	Starlink 1488	Starlink V1.0-L8-30	S45775    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2020-038 	2020 Jun 13 0921:18	2020-038AY	P      M+ M 	Starlink 1489	Starlink V1.0-L8-31	S45776    	SPXS	US	Falcon 9	090/B1059.3  F088	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -23508,7 +23508,7 @@
 2024-241 	2024 Dec 16 1850	2024-241B	P           	Hongtu 2-10	PIESAT-2-10	S62334    	ZTAIX/PIESAT	CN	Chang Zheng 2D	Y99	-	TYSC	LC9	-	-	SAST	CN	OS  	nasaspaceflight.com
 2024-241 	2024 Dec 16 1850	2024-241C	P           	Hongtu 2-11	PIESAT-2-11	S62335    	ZTAIX/PIESAT	CN	Chang Zheng 2D	Y99	-	TYSC	LC9	-	-	SAST	CN	OS  	nasaspaceflight.com
 2024-241 	2024 Dec 16 1850	2024-241D	P           	Hongtu 2-12	PIESAT-2-12	S62336    	ZTAIX/PIESAT	CN	Chang Zheng 2D	Y99	-	TYSC	LC9	-	-	SAST	CN	OS  	nasaspaceflight.com
-2024-242 	2024 Dec 17 0052	2024-242A	P           	GPS III SV07	RRT-1	S62339    	SFSSC	US	Falcon 9	412/B1085.4  F411	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2024-242 	2024 Dec 17 0052	2024-242A	P           	GPS III SV07	GPS SVN 80	S62339    	SFSSC	US	Falcon 9	412/B1085.4  F411	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-243 	2024 Dec 17 1319	2024-243A	P      O mM 	USA 441	Starshield PA A5-01	S62340    	NROC	US	Falcon 9	413/B1063.22 F412	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2024-243 	2024 Dec 17 1319	2024-243B	P      O mM 	USA 442	Starshield PA A5-02	S62341    	NROC	US	Falcon 9	413/B1063.22 F412	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2024-243 	2024 Dec 17 1319	2024-243C	P      O mM 	USA 443	Starshield PA A5-03	S62342    	NROC	US	Falcon 9	413/B1063.22 F412	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -25333,7 +25333,7 @@
 2025-114 	2025 May 28 1731	2025-114A	P   D      D	Tianwen-2	Tianwen-2	S64197    	CASC	CN	Chang Zheng 3B	Y110	-	XSC	LC2	-	-	CALT	CN	DS  	nasaspaceflight.com
 2025-114 	2025 May 28 1731	2025-114A	PX--RD      	Tianwen-2 Reentry Capsule	TW-2 Capsule	A11518    	CASC	CN	Chang Zheng 3B	Y110	-	XSC	LC2	-	-	CALT	CN	DS  	nasaspaceflight.com
 2025-115 	2025 May 29 0412	2025-115A	P           	Shi Jian 26	SJ-26	S64199    	CASC?	CN	Chang Zheng 4B	Y62	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
-2025-116 	2025 May 30 1737:59	2025-116A	P           	GPS III SV08	GPS III SV08	S64202    	SFSSC	US	Falcon 9	483/B1092.4  F483	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2025-116 	2025 May 30 1737:59	2025-116A	P           	GPS III SV08	GPS SVN 81	S64202    	SFSSC	US	Falcon 9	483/B1092.4  F483	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-117 	2025 May 31 2010:00	2025-117A	P      O  M 	Starlink 33966	Starlink Group 11-18-01	S64203    	SPXS	US	Falcon 9	485/B1071.25 F484	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-117 	2025 May 31 2010:00	2025-117B	P      O  M 	Starlink 34331	Starlink Group 11-18-02	S64204    	SPXS	US	Falcon 9	485/B1071.25 F484	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-117 	2025 May 31 2010:00	2025-117C	P      O  M 	Starlink 34251	Starlink Group 11-18-03	S64205    	SPXS	US	Falcon 9	485/B1071.25 F484	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -28557,7 +28557,7 @@
 2026-016 	2026 Jan 25 1730:39	2026-016Y	P      O  M 	Starlink 36577	Starlink Group 17-20-23	S67583    	SPXS	US	Falcon 9	595/B1097.6  F593	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-016 	2026 Jan 25 1730:39	2026-016Z	P      O  M 	Starlink 36419	Starlink Group 17-20-24	S67584    	SPXS	US	Falcon 9	595/B1097.6  F593	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-016 	2026 Jan 25 1730:39	2026-016AA	P      O  M 	Starlink 36560	Starlink Group 17-20-25	S67585    	SPXS	US	Falcon 9	595/B1097.6  F593	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-017 	2026 Jan 28 0453:16	2026-017A	P           	GPS III SV09	GPS III SV09	S67588    	SFSSC	US	Falcon 9	593/B1096.5  F594	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-017 	2026 Jan 28 0453:16	2026-017A	P           	GPS III SV09	GPS SVN 82	S67588    	SFSSC	US	Falcon 9	593/B1096.5  F594	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2026-018 	2026 Jan 29 1753:20	2026-018A	P      O  M 	Starlink 36641	Starlink Group 17-19-01	S67589    	SPXS	US	Falcon 9	597/B1082.19 F595	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-018 	2026 Jan 29 1753:20	2026-018B	P      O  M 	Starlink 36376	Starlink Group 17-19-02	S67590    	SPXS	US	Falcon 9	597/B1082.19 F595	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-018 	2026 Jan 29 1753:20	2026-018C	P      O  M 	Starlink 36391	Starlink Group 17-19-03	S67591    	SPXS	US	Falcon 9	597/B1082.19 F595	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -29735,7 +29735,7 @@
 2026-086 	2026 Apr 19 1603:09	2026-086Y	P      O  M 	Starlink 37403	Starlink Group 17-22-23	S68788    	SPXS	US	Falcon 9	xxx/B1097.8  F630	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-086 	2026 Apr 19 1603:09	2026-086Z	P      O  M 	Starlink 37413	Starlink Group 17-22-24	S68789    	SPXS	US	Falcon 9	xxx/B1097.8  F630	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-086 	2026 Apr 19 1603:09	2026-086AA	P      O  M 	Starlink 37313	Starlink Group 17-22-25	S68790    	SPXS	US	Falcon 9	xxx/B1097.8  F630	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-087 	2026 Apr 21 0653:25	2026-087A	P           	GPS III SV10	GPS III SV10	S68791    	SFSSC	US	Falcon 9	xxx/B1095.7  F631	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2026-087 	2026 Apr 21 0653:25	2026-087A	P           	GPS III SV10	GPS SVN 83	S68791    	SFSSC	US	Falcon 9	xxx/B1095.7  F631	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2026-088 	2026 Apr 23 0309	2026-088A	P           	FSI-SAT2	FSI-SAT2	S68792    	FSI/HSU	J	Electron	87	-	MAHIA	LC1A	-	-	RLABN	NZ	OS  	Wire
 2026-088 	2026 Apr 23 0309	2026-088B	P       ?   	KOSEN-2R	KOSEN-2R	S68793    	YONA	J	Electron	87	-	MAHIA	LC1A	-	-	RLABN	NZ	OS  	Wire
 2026-088 	2026 Apr 23 0309	2026-088C	P       ?   	PRELUDE	PRELUDE	S68794    	NIHON	J	Electron	87	-	MAHIA	LC1A	-	-	RLABN	NZ	OS  	Wire
@@ -32488,3 +32488,28 @@
 2026-287 	2026 Dec 17 0619:16	2026-287W	P      DC   	USA 904	SBST R-8 PL21	S101712   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-287 	2026 Dec 17 0619:16	2026-287X	P      DC   	USA 905	SBST R-8 PL22	S101713   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-287 	2026 Dec 17 0619:16	2026-287Y	P      DC   	USA 906	SBST R-8 PL23	S101714   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-288 	2026 Dec 18 1712	2026-288A	P           	Yaogan 50 hao 05 xing	Yaogan 50-05	S101715   	ZXW	CN	Chang Zheng 6A	Y34	-	TYSC	LC9A	-	-	SAST	CN	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289A	P      D  M 	Kuiper-001xx	Kuiper LF04-01	S101717   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289B	P      D  M 	Kuiper-001xx	Kuiper LF04-02	S101718   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289C	P      D  M 	Kuiper-001xx	Kuiper LF04-03	S101719   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289D	P      D  M 	Kuiper-001xx	Kuiper LF04-04	S101720   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289E	P      D  M 	Kuiper-001xx	Kuiper LF04-05	S101721   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289F	P      D  M 	Kuiper-001xx	Kuiper LF04-06	S101722   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289G	P      D  M 	Kuiper-001xx	Kuiper LF04-07	S101723   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289H	P      D  M 	Kuiper-001xx	Kuiper LF04-08	S101724   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289J	P      D  M 	Kuiper-001xx	Kuiper LF04-09	S101725   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289K	P      D  M 	Kuiper-001xx	Kuiper LF04-10	S101726   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289L	P      D  M 	Kuiper-001xx	Kuiper LF04-11	S101727   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289M	P      D  M 	Kuiper-001xx	Kuiper LF04-12	S101728   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289N	P      D  M 	Kuiper-001xx	Kuiper LF04-13	S101729   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289P	P      D  M 	Kuiper-001xx	Kuiper LF04-14	S101730   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289Q	P      D  M 	Kuiper-001xx	Kuiper LF04-15	S101731   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289R	P      D  M 	Kuiper-001xx	Kuiper LF04-16	S101732   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289S	P      D  M 	Kuiper-001xx	Kuiper LF04-17	S101733   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289T	P      D  M 	Kuiper-001xx	Kuiper LF04-18	S101734   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289U	P      D  M 	Kuiper-001xx	Kuiper LF04-19	S101735   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289V	P      D  M 	Kuiper-001xx	Kuiper LF04-20	S101736   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289W	P      D  M 	Kuiper-001xx	Kuiper LF04-21	S101737   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289X	P      D  M 	Kuiper-001xx	Kuiper LF04-22	S101738   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289Y	P      D  M 	Kuiper-001xx	Kuiper LF04-23	S101739   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-289 	2026 Dec 19 1118	2026-289Z	P      D  M 	Kuiper-001xx	Kuiper LF04-24	S101740   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
