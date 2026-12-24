@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 22 0009:10
+# Updated 2026 Dec 24 1114:06
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -14860,7 +14860,7 @@
 2021-082 	2021 Sep 14 0355:50	2021-082M	P      R  M 	Starlink 3093	Starlink Group 2-1-11	S49141    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082N	P      R cM 	Starlink 3042	Starlink Group 2-1-12	S49142    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082P	P      L mM 	Starlink 3109	Starlink Group 2-1-13	S49143    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2021-082 	2021 Sep 14 0355:50	2021-082Q	P      L  M 	Starlink 3100	Starlink Group 2-1-14	S49144    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2021-082 	2021 Sep 14 0355:50	2021-082Q	P      O  M 	Starlink 3100	Starlink Group 2-1-14	S49144    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082R	P      R cM 	Starlink 3119	Starlink Group 2-1-15	S49145    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082S	P      L mM 	Starlink 3116	Starlink Group 2-1-16	S49146    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-082 	2021 Sep 14 0355:50	2021-082T	P      R cM 	Starlink 3071	Starlink Group 2-1-17	S49147    	SPXS	US	Falcon 9	125/B1049.10 F126	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -15190,7 +15190,7 @@
 2021-125 	2021 Dec 18 1241:40	2021-125AH	P      L  M 	Starlink 3272	Starlink Group 4-4-32	S50187    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-125 	2021 Dec 18 1241:40	2021-125AJ	P      M  M 	Starlink 3275	Starlink Group 4-4-33	S50188    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-125 	2021 Dec 18 1241:40	2021-125AK	P      L  M 	Starlink 3276	Starlink Group 4-4-34	S50189    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2021-125 	2021 Dec 18 1241:40	2021-125AL	P      O  M 	Starlink 3268	Starlink Group 4-4-35	S50190    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2021-125 	2021 Dec 18 1241:40	2021-125AL	P      T  M 	Starlink 3268	Starlink Group 4-4-35	S50190    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-125 	2021 Dec 18 1241:40	2021-125AM	P      R  M 	Starlink 3273	Starlink Group 4-4-36	S50191    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-125 	2021 Dec 18 1241:40	2021-125AN	P      L  M 	Starlink 3259	Starlink Group 4-4-37	S50192    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2021-125 	2021 Dec 18 1241:40	2021-125AP	P      R  M 	Starlink 3261	Starlink Group 4-4-38	S50193    	SPXS	US	Falcon 9	129/B1051.11 F133	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -15593,7 +15593,7 @@
 2022-016 	2022 Feb 21 1444:20	2022-016C	P      O  M 	Starlink 3543	Starlink Group 4-8-03	S51716    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-016 	2022 Feb 21 1444:20	2022-016D	P      R  M 	Starlink 3445	Starlink Group 4-8-04	S51717    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-016 	2022 Feb 21 1444:20	2022-016E	P      L  M 	Starlink 3546	Starlink Group 4-8-05	S51718    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2022-016 	2022 Feb 21 1444:20	2022-016F	P      O  M 	Starlink 3540	Starlink Group 4-8-06	S51719    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2022-016 	2022 Feb 21 1444:20	2022-016F	P      T  M 	Starlink 3540	Starlink Group 4-8-06	S51719    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-016 	2022 Feb 21 1444:20	2022-016G	P      L  M 	Starlink 3526	Starlink Group 4-8-07	S51720    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-016 	2022 Feb 21 1444:20	2022-016H	P      R  M 	Starlink 3524	Starlink Group 4-8-08	S51721    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-016 	2022 Feb 21 1444:20	2022-016J	P      O  M 	Starlink 3535	Starlink Group 4-8-09	S51722    	SPXS	US	Falcon 9	142/B1058.11 F142	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -17259,7 +17259,7 @@
 2022-119 	2022 Sep 24 2332:10	2022-119Z	P      O  M 	Starlink 4796	Starlink Group 4-35-24	S53909    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AA	P      R  M 	Starlink 5056	Starlink Group 4-35-25	S53910    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AB	P      O  M 	Starlink 5048	Starlink Group 4-35-26	S53911    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2022-119 	2022 Sep 24 2332:10	2022-119AC	P      O  M 	Starlink 5059	Starlink Group 4-35-27	S53912    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2022-119 	2022 Sep 24 2332:10	2022-119AC	P      T  M 	Starlink 5059	Starlink Group 4-35-27	S53912    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AD	P      O  M 	Starlink 5053	Starlink Group 4-35-28	S53913    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AE	P      R  M 	Starlink 5040	Starlink Group 4-35-29	S53914    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AF	P      R  M 	Starlink 5017	Starlink Group 4-35-30	S53915    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -17270,7 +17270,7 @@
 2022-119 	2022 Sep 24 2332:10	2022-119AL	P      L  M 	Starlink 5025	Starlink Group 4-35-35	S53920    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AM	P      F  M 	Starlink 5005	Starlink Group 4-35-36	S53921    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AN	P      O  M 	Starlink 5002	Starlink Group 4-35-37	S53922    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2022-119 	2022 Sep 24 2332:10	2022-119AP	P      O  M 	Starlink 5004	Starlink Group 4-35-38	S53923    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2022-119 	2022 Sep 24 2332:10	2022-119AP	P      T  M 	Starlink 5004	Starlink Group 4-35-38	S53923    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AQ	P      O  M 	Starlink 5001	Starlink Group 4-35-39	S53924    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AR	P      O  M 	Starlink 5011	Starlink Group 4-35-40	S53925    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-119 	2022 Sep 24 2332:10	2022-119AS	P      R  M 	Starlink 5014	Starlink Group 4-35-41	S53926    	SPXS	US	Falcon 9	178/B1073.4  F178	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -17404,7 +17404,7 @@
 2022-136 	2022 Oct 20 1450:40	2022-136Z	P      O  M 	Starlink 5192	Starlink Group 4-36-24	S54074    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-136 	2022 Oct 20 1450:40	2022-136AA	P      R  M 	Starlink 5212	Starlink Group 4-36-25	S54075    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-136 	2022 Oct 20 1450:40	2022-136AB	P      O  M 	Starlink 5201	Starlink Group 4-36-26	S54076    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2022-136 	2022 Oct 20 1450:40	2022-136AC	P      O  M 	Starlink 5171	Starlink Group 4-36-27	S54077    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2022-136 	2022 Oct 20 1450:40	2022-136AC	P      T  M 	Starlink 5171	Starlink Group 4-36-27	S54077    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-136 	2022 Oct 20 1450:40	2022-136AD	P      R  M 	Starlink 5138	Starlink Group 4-36-28	S54078    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-136 	2022 Oct 20 1450:40	2022-136AE	P      O  M 	Starlink 5175	Starlink Group 4-36-29	S54079    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2022-136 	2022 Oct 20 1450:40	2022-136AF	P      R  M 	Starlink 5160	Starlink Group 4-36-30	S54080    	SPXS	US	Falcon 9	179/B1062.10 F183	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -17527,7 +17527,7 @@
 2022-141 	2022 Oct 28 0114:10	2022-141BB	P      O  M 	Starlink 5264	Starlink Group 4-31-50	S54206    	SPXS	US	Falcon 9	184/B1063.8  F184	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2022-141 	2022 Oct 28 0114:10	2022-141BC	P      O  M 	Starlink 5262	Starlink Group 4-31-51	S54207    	SPXS	US	Falcon 9	184/B1063.8  F184	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2022-141 	2022 Oct 28 0114:10	2022-141BD	P      O  M 	Starlink 5255	Starlink Group 4-31-52	S54208    	SPXS	US	Falcon 9	184/B1063.8  F184	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2022-141 	2022 Oct 28 0114:10	2022-141BE	P      T  M 	Starlink 5259	Starlink Group 4-31-53	S54209    	SPXS	US	Falcon 9	184/B1063.8  F184	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2022-141 	2022 Oct 28 0114:10	2022-141BE	P      O  M 	Starlink 5259	Starlink Group 4-31-53	S54209    	SPXS	US	Falcon 9	184/B1063.8  F184	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2022-142 	2022 Oct 29 0101	2022-142A	P           	Shiyan 20C	Shiyan 20C	S54214    	CASC	CN	Chang Zheng 2D	Y72	-	JQ	LC43/94	-	-	SAST	CN	OS  	nasaspaceflight.com
 2022-143 	2022 Oct 31 0737:23	2022-143A	PPTH-MU     	Mengtian	Mengtian	S54216    	CMSEO	CN	Chang Zheng 5B	Y4	-	WEN	LC101	-	-	CALT	CN	OS  	nasaspaceflight.com
 2022-144 	2022 Nov  1 1341	2022-144A	P   G   c   	LDPE 2	LDPE-2	S54219    	AFRL	US	Falcon Heavy	004/B1066.1	-	KSC	LC39A	-	-	SPX	US	OS  	Wire
@@ -18047,7 +18047,7 @@
 2023-010 	2023 Jan 19 1543:10	2023-010AX	P      O  M 	Starlink 5305	Starlink Group 2-4-46	S55314    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-010 	2023 Jan 19 1543:10	2023-010AY	P      O  M 	Starlink 4623	Starlink Group 2-4-47	S55315    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-010 	2023 Jan 19 1543:10	2023-010AZ	P      O  M 	Starlink 5257	Starlink Group 2-4-48	S55316    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2023-010 	2023 Jan 19 1543:10	2023-010BA	P      O  M 	Starlink 5265	Starlink Group 2-4-49	S55317    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2023-010 	2023 Jan 19 1543:10	2023-010BA	P      T  M 	Starlink 5265	Starlink Group 2-4-49	S55317    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-010 	2023 Jan 19 1543:10	2023-010BB	P      O  M 	Starlink 5180	Starlink Group 2-4-50	S55318    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-010 	2023 Jan 19 1543:10	2023-010BC	P      O  M 	Starlink 5196	Starlink Group 2-4-51	S55319    	SPXS	US	Falcon 9	197/B1075.1  F199	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-011 	2023 Jan 24 2300:00	2023-011A	P           	Hawk 6B	Hawk 6B	S55324    	HE360	US	Electron	33	-	MARS	Pad 0C	-	-	RLABU	US	OS  	Wire
@@ -18112,7 +18112,7 @@
 2023-013 	2023 Jan 26 0932:20	2023-013BH	P      O  M 	Starlink 5555	Starlink Group 5-2-56	S55386    	SPXS	US	Falcon 9	201/B1067.9  F200	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2023-014 	2023 Jan 31 1615:00	2023-014A	P      R  M 	Starlink 5077	Starlink Group 2-6-01	S55391    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-014 	2023 Jan 31 1615:00	2023-014B	P      O  M 	Starlink 5085	Starlink Group 2-6-02	S55392    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2023-014 	2023 Jan 31 1615:00	2023-014C	P      O  M 	Starlink 4786	Starlink Group 2-6-03	S55393    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2023-014 	2023 Jan 31 1615:00	2023-014C	P      T  M 	Starlink 4786	Starlink Group 2-6-03	S55393    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-014 	2023 Jan 31 1615:00	2023-014D	P      R  M 	Starlink 5230	Starlink Group 2-6-04	S55394    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-014 	2023 Jan 31 1615:00	2023-014E	P      O  M 	Starlink 5274	Starlink Group 2-6-05	S55395    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-014 	2023 Jan 31 1615:00	2023-014F	P      O  M 	Starlink 5283	Starlink Group 2-6-06	S55396    	SPXS	US	Falcon 9	200/B1071.7  F201	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -19061,7 +19061,7 @@
 2023-078 	2023 May 31 0602:30	2023-078H	P      R  M 	Starlink 6190	Starlink Group 2-10-08	S56774    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-078 	2023 May 31 0602:30	2023-078J	P      T  M 	Starlink 6292	Starlink Group 2-10-09	S56775    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-078 	2023 May 31 0602:30	2023-078K	P      O  M 	Starlink 6274	Starlink Group 2-10-10	S56776    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2023-078 	2023 May 31 0602:30	2023-078L	P      O  M 	Starlink 5582	Starlink Group 2-10-11	S56777    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2023-078 	2023 May 31 0602:30	2023-078L	P      T  M 	Starlink 5582	Starlink Group 2-10-11	S56777    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-078 	2023 May 31 0602:30	2023-078M	P      O  M 	Starlink 6304	Starlink Group 2-10-12	S56778    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-078 	2023 May 31 0602:30	2023-078N	P      O  M 	Starlink 6231	Starlink Group 2-10-13	S56779    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2023-078 	2023 May 31 0602:30	2023-078P	P      L  M 	Starlink 5963	Starlink Group 2-10-14	S56780    	SPXS	US	Falcon 9	229/B1061.14 F229	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -20883,7 +20883,7 @@
 2024-017 	2024 Jan 24 0035:00	2024-017B	P      R  M 	Starlink 31271	Starlink Group 7-11-02	S58827    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-017 	2024 Jan 24 0035:00	2024-017C	P      O  M 	Starlink 31222	Starlink Group 7-11-03	S58828    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-017 	2024 Jan 24 0035:00	2024-017D	P      O  M 	Starlink 31258	Starlink Group 7-11-04	S58829    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2024-017 	2024 Jan 24 0035:00	2024-017E	P      L  M 	Starlink 31253	Starlink Group 7-11-05	S58830    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2024-017 	2024 Jan 24 0035:00	2024-017E	P      O  M 	Starlink 31253	Starlink Group 7-11-05	S58830    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-017 	2024 Jan 24 0035:00	2024-017F	P      O  M 	Starlink 31232	Starlink Group 7-11-06	S58831    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-017 	2024 Jan 24 0035:00	2024-017G	P      O  M 	Starlink 31263	Starlink Group 7-11-07	S58832    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-017 	2024 Jan 24 0035:00	2024-017H	P      R  M 	Starlink 31175	Starlink Group 7-11-08	S58833    	SPXS	US	Falcon 9	292/B1063.16 F293	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -21492,7 +21492,7 @@
 2024-068 	2024 Apr 10 0540:00	2024-068N	P      O  M 	Starlink 31592	Starlink Group 6-48-13	S59467    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-068 	2024 Apr 10 0540:00	2024-068P	P      O  M 	Starlink 31267	Starlink Group 6-48-14	S59468    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-068 	2024 Apr 10 0540:00	2024-068Q	P      O  M 	Starlink 31381	Starlink Group 6-48-15	S59469    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2024-068 	2024 Apr 10 0540:00	2024-068R	P      O  M 	Starlink 31546	Starlink Group 6-48-16	S59470    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2024-068 	2024 Apr 10 0540:00	2024-068R	P      T  M 	Starlink 31546	Starlink Group 6-48-16	S59470    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-068 	2024 Apr 10 0540:00	2024-068S	P      O  M 	Starlink 31575	Starlink Group 6-48-17	S59471    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-068 	2024 Apr 10 0540:00	2024-068T	P      R  M 	Starlink 31375	Starlink Group 6-48-18	S59472    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-068 	2024 Apr 10 0540:00	2024-068U	P      O  M 	Starlink 31610	Starlink Group 6-48-19	S59473    	SPXS	US	Falcon 9	323/B1083.2  F322	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -21712,7 +21712,7 @@
 2024-088 	2024 May 10 0430:00	2024-088A	P      O mM 	Starlink 11107	Starlink Group 8-2-01	S59708    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088B	P      O mM 	Starlink 11088	Starlink Group 8-2-02	S59709    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088C	P      O mM 	Starlink 11092	Starlink Group 8-2-03	S59710    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2024-088 	2024 May 10 0430:00	2024-088D	P      T mM 	Starlink 11082	Starlink Group 8-2-04	S59711    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2024-088 	2024 May 10 0430:00	2024-088D	P      O mM 	Starlink 11082	Starlink Group 8-2-04	S59711    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088E	P      O mM 	Starlink 11108	Starlink Group 8-2-05	S59712    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088F	P      O mM 	Starlink 11100	Starlink Group 8-2-06	S59713    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088G	P      O mM 	Starlink 11094	Starlink Group 8-2-07	S59714    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -21727,7 +21727,7 @@
 2024-088 	2024 May 10 0430:00	2024-088R	P      O  M 	Starlink 31766	Starlink Group 8-2-16	S59723    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088S	P      O  M 	Starlink 31836	Starlink Group 8-2-17	S59724    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088T	P      O  M 	Starlink 31820	Starlink Group 8-2-18	S59725    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2024-088 	2024 May 10 0430:00	2024-088U	P      L  M 	Starlink 31642	Starlink Group 8-2-19	S59726    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2024-088 	2024 May 10 0430:00	2024-088U	P      O  M 	Starlink 31642	Starlink Group 8-2-19	S59726    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-088 	2024 May 10 0430:00	2024-088V	P      O  M 	Starlink 31827	Starlink Group 8-2-20	S59727    	SPXS	US	Falcon 9	330/B1082.4  F334	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-089 	2024 May 11 2343	2024-089A	P           	Shiyan 23 Weixing	Shiyan 23 Weixing	S59728    	CNSA	CN	Chang Zheng 4C	Y50	-	JQ	LC43/94	-	-	CALT	CN	OS  	nasaspaceflight.com
 2024-090 	2024 May 13 0053:00	2024-090A	P      L  M 	Starlink 31472	Starlink Group 6-58-01	S59730    	SPXS	US	Falcon 9	336/B1073.15 F335	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -21953,7 +21953,7 @@
 2024-107 	2024 Jun  5 0216:00	2024-107J	P      R mM 	Starlink 11143	Starlink Group 8-5-09	S59953    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-107 	2024 Jun  5 0216:00	2024-107K	P      O mM 	Starlink 11133	Starlink Group 8-5-10	S59954    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-107 	2024 Jun  5 0216:00	2024-107L	P      O mM 	Starlink 11144	Starlink Group 8-5-11	S59955    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2024-107 	2024 Jun  5 0216:00	2024-107M	P      T mM 	Starlink 11134	Starlink Group 8-5-12	S59956    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2024-107 	2024 Jun  5 0216:00	2024-107M	P      O mM 	Starlink 11134	Starlink Group 8-5-12	S59956    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-107 	2024 Jun  5 0216:00	2024-107N	P      O mM 	Starlink 11142	Starlink Group 8-5-13	S59957    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-107 	2024 Jun  5 0216:00	2024-107P	P      O  M 	Starlink 31995	Starlink Group 8-5-14	S59958    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-107 	2024 Jun  5 0216:00	2024-107Q	P      O  M 	Starlink 31989	Starlink Group 8-5-15	S59959    	SPXS	US	Falcon 9	356/B1067.20 F344	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -22012,7 +22012,7 @@
 2024-112 	2024 Jun  8 1258	2024-112U	P      O  M 	Starlink 31825	Starlink Group 8-8-19	S60056    	SPXS	US	Falcon 9	345/B1061.21 F346	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-112 	2024 Jun  8 1258	2024-112V	P      O  M 	Starlink 31437	Starlink Group 8-8-20	S60057    	SPXS	US	Falcon 9	345/B1061.21 F346	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-113 	2024 Jun 19 0340:00	2024-113A	P      O mM 	Starlink 11181	Starlink Group 9-1-01	S60059    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2024-113 	2024 Jun 19 0340:00	2024-113B	P      O mM 	Starlink 11176	Starlink Group 9-1-02	S60060    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2024-113 	2024 Jun 19 0340:00	2024-113B	P      T mM 	Starlink 11176	Starlink Group 9-1-02	S60060    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-113 	2024 Jun 19 0340:00	2024-113C	P      O mM 	Starlink 11167	Starlink Group 9-1-03	S60061    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-113 	2024 Jun 19 0340:00	2024-113D	P      O mM 	Starlink 11166	Starlink Group 9-1-04	S60062    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-113 	2024 Jun 19 0340:00	2024-113E	P      O mM 	Starlink 11165	Starlink Group 9-1-05	S60063    	SPXS	US	Falcon 9	351/B1082.5  F347	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
@@ -22129,7 +22129,7 @@
 2024-122 	2024 Jun 29 1157	2024-122A	P   G       	Zhongxing 3A	Fenghuo-3 01?	S60179    	ZLZB	CN	Chang Zheng 7A	Y8	-	WEN	LC201	-	-	CALT	CN	OS  	nasaspaceflight.com
 2024-123 	2024 Jul  1 0306:00	2024-123A	P           	Daichi-4	ALOS-4	S60182    	JAXA	J	H3-22S	H3-F3	-	TNSC	Y2	-	-	JAXA	J	OS  	Wire
 2024-124 	2024 Jul  3 0855:00	2024-124A	P      O mM 	Starlink 11168	Starlink Group 8-9-01	S60183    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2024-124 	2024 Jul  3 0855:00	2024-124B	P      O mM 	Starlink 11187	Starlink Group 8-9-02	S60184    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2024-124 	2024 Jul  3 0855:00	2024-124B	P      T mM 	Starlink 11187	Starlink Group 8-9-02	S60184    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-124 	2024 Jul  3 0855:00	2024-124C	P      O mM 	Starlink 11180	Starlink Group 8-9-03	S60185    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-124 	2024 Jul  3 0855:00	2024-124D	P      O mM 	Starlink 11197	Starlink Group 8-9-04	S60186    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-124 	2024 Jul  3 0855:00	2024-124E	P      O mM 	Starlink 11194	Starlink Group 8-9-05	S60187    	SPXS	US	Falcon 9	365/B1073.16 F353	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -22317,7 +22317,7 @@
 2024-138 	2024 Aug  4 0724:00	2024-138V	P      O  M 	Starlink 32180	Starlink Group 11-1-20	S60374    	SPXS	US	Falcon 9	364/B1082.6  F360	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-138 	2024 Aug  4 0724:00	2024-138W	P      O  M 	Starlink 32281	Starlink Group 11-1-21	S60375    	SPXS	US	Falcon 9	364/B1082.6  F360	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-138 	2024 Aug  4 0724:00	2024-138X	P      O  M 	Starlink 32277	Starlink Group 11-1-22	S60376    	SPXS	US	Falcon 9	364/B1082.6  F360	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
-2024-138 	2024 Aug  4 0724:00	2024-138Y	P      O  M 	Starlink 32269	Starlink Group 11-1-23	S60377    	SPXS	US	Falcon 9	364/B1082.6  F360	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
+2024-138 	2024 Aug  4 0724:00	2024-138Y	P      T  M 	Starlink 32269	Starlink Group 11-1-23	S60377    	SPXS	US	Falcon 9	364/B1082.6  F360	-	VSFBS	SLC4E	-	-	SPX	US	OS  	Wire
 2024-139 	2024 Aug  4 1502:53	2024-139A	PP-H-V-     	S.S. Francis R. Scobee	Cygnus NG-21	S60378    	NGIS	US	Falcon 9	367/B1080.10 F361	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-139 	2024 Aug  4 1502:53	1998-067WT	P ---D-     	Binar-4	Binar-4	S60952    	CURTIN	AU	Falcon 9	367/B1080.10 F361	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2024-139 	2024 Aug  4 1502:53	1998-067WU	P ---D-     	Emma	CosmoGirl-Sat	S60953    	COSGIR	J	Falcon 9	367/B1080.10 F361	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -24195,7 +24195,7 @@
 2025-034 	2025 Feb 18 2321:50	2025-034J	P      O  M 	Starlink 32810	Starlink Group 10-12-09	S63037    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-034 	2025 Feb 18 2321:50	2025-034K	P      O  M 	Starlink 32812	Starlink Group 10-12-10	S63038    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-034 	2025 Feb 18 2321:50	2025-034L	P      O  M 	Starlink 32811	Starlink Group 10-12-11	S63039    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
-2025-034 	2025 Feb 18 2321:50	2025-034M	P      L  M 	Starlink 32832	Starlink Group 10-12-12	S63040    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
+2025-034 	2025 Feb 18 2321:50	2025-034M	P      O  M 	Starlink 32832	Starlink Group 10-12-12	S63040    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-034 	2025 Feb 18 2321:50	2025-034N	P      O  M 	Starlink 32820	Starlink Group 10-12-13	S63041    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-034 	2025 Feb 18 2321:50	2025-034P	P      O  M 	Starlink 32795	Starlink Group 10-12-14	S63042    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2025-034 	2025 Feb 18 2321:50	2025-034Q	P      O  M 	Starlink 32827	Starlink Group 10-12-15	S63043    	SPXS	US	Falcon 9	432/B1080.16 F439	-	CC	LC40	-	-	SPX	US	OS  	Wire
@@ -24643,8 +24643,8 @@
 2025-071 	2025 Apr  7 2306:10	2025-071C	P      O  M 	Starlink 33845	Starlink Group 11-11-03	S63495    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-071 	2025 Apr  7 2306:10	2025-071D	P      T  M 	Starlink 33829	Starlink Group 11-11-04	S63496    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-071 	2025 Apr  7 2306:10	2025-071E	P      O  M 	Starlink 33815	Starlink Group 11-11-05	S63497    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2025-071 	2025 Apr  7 2306:10	2025-071F	P      L  M 	Starlink 33833	Starlink Group 11-11-06	S63498    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2025-071 	2025 Apr  7 2306:10	2025-071G	P      O  M 	Starlink 33534	Starlink Group 11-11-07	S63499    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2025-071 	2025 Apr  7 2306:10	2025-071F	P      O  M 	Starlink 33833	Starlink Group 11-11-06	S63498    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2025-071 	2025 Apr  7 2306:10	2025-071G	P      L  M 	Starlink 33534	Starlink Group 11-11-07	S63499    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-071 	2025 Apr  7 2306:10	2025-071H	P      O  M 	Starlink 33838	Starlink Group 11-11-08	S63500    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-071 	2025 Apr  7 2306:10	2025-071J	P      O  M 	Starlink 33837	Starlink Group 11-11-09	S63501    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-071 	2025 Apr  7 2306:10	2025-071K	P      O  M 	Starlink 33818	Starlink Group 11-11-10	S63502    	SPXS	US	Falcon 9	458/B1093.1  F458	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -24956,7 +24956,7 @@
 2025-092 	2025 May  4 0854:40	2025-092M	P      O  M 	Starlink 34060	Starlink Group 6-84-12	S63815    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
 2025-092 	2025 May  4 0854:40	2025-092N	P      O  M 	Starlink 34048	Starlink Group 6-84-13	S63816    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
 2025-092 	2025 May  4 0854:40	2025-092P	P      O  M 	Starlink 33959	Starlink Group 6-84-14	S63817    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
-2025-092 	2025 May  4 0854:40	2025-092Q	P      O  M 	Starlink 34058	Starlink Group 6-84-15	S63818    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
+2025-092 	2025 May  4 0854:40	2025-092Q	P      L  M 	Starlink 34058	Starlink Group 6-84-15	S63818    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
 2025-092 	2025 May  4 0854:40	2025-092R	P      R  M 	Starlink 34055	Starlink Group 6-84-16	S63819    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
 2025-092 	2025 May  4 0854:40	2025-092S	P      O  M 	Starlink 33794	Starlink Group 6-84-17	S63820    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
 2025-092 	2025 May  4 0854:40	2025-092T	P      O  M 	Starlink 34047	Starlink Group 6-84-18	S63821    	SPXS	US	Falcon 9	473/B1078.20 F470	-	KSC	LC39A	-	-	SPX	US	OS  	nasaspaceflight.com
@@ -27040,7 +27040,7 @@
 2025-233 	2025 Oct 17 0708	2025-233P	P      O  M 	Qianfan Xingzuo 06-14	Qianfan Jigui 18-14	S66046    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2025-233 	2025 Oct 17 0708	2025-233Q	P      O  M 	Qianfan Xingzuo 06-15	Qianfan Jigui 18-15	S66047    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2025-233 	2025 Oct 17 0708	2025-233R	P      O  M 	Qianfan Xingzuo 06-16	Qianfan Jigui 18-16	S66048    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2025-233 	2025 Oct 17 0708	2025-233S	P      T  M 	Qianfan Xingzuo 06-17	Qianfan Jigui 18-17	S66049    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2025-233 	2025 Oct 17 0708	2025-233S	P      O  M 	Qianfan Xingzuo 06-17	Qianfan Jigui 18-17	S66049    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2025-233 	2025 Oct 17 0708	2025-233T	P      O  M 	Qianfan Xingzuo 06-18	Qianfan Jigui 18-18	S66050    	YUANX	CN	Chang Zheng 6A	Y24	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2025-234 	2025 Oct 19 0333	2025-234B	P       ?   	PRSC-HS1	PRSC-HS1	S66054    	SUPA	PK	Lijian-1	Y8	-	JQ	LC130	-	-	ZKYT	CN	OS  	nasaspaceflight.com
 2025-234 	2025 Oct 19 0333	2025-234C	P       ?   	Beibuwan-1	Zhongke-1 04	S66055    	THUI/ZHWK	CN	Lijian-1	Y8	-	JQ	LC130	-	-	ZKYT	CN	OS  	nasaspaceflight.com
@@ -27244,7 +27244,7 @@
 2025-245 	2025 Oct 29 1635:20	2025-245T	P      O  M 	Starlink 35485	Starlink Group 10-37-18	S66251    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245U	P      O  M 	Starlink 35483	Starlink Group 10-37-19	S66252    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245V	P      O  M 	Starlink 35486	Starlink Group 10-37-20	S66253    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
-2025-245 	2025 Oct 29 1635:20	2025-245W	P      L  M 	Starlink 35488	Starlink Group 10-37-21	S66254    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
+2025-245 	2025 Oct 29 1635:20	2025-245W	P      O  M 	Starlink 35488	Starlink Group 10-37-21	S66254    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245X	P      O  M 	Starlink 35616	Starlink Group 10-37-22	S66255    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245Y	P      O  M 	Starlink 35619	Starlink Group 10-37-23	S66256    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245Z	P      O  M 	Starlink 35615	Starlink Group 10-37-24	S66257    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
@@ -27252,7 +27252,7 @@
 2025-245 	2025 Oct 29 1635:20	2025-245AB	P      L  M 	Starlink 35529	Starlink Group 10-37-26	S66259    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245AC	P      O  M 	Starlink 35420	Starlink Group 10-37-27	S66260    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-245 	2025 Oct 29 1635:20	2025-245AD	P      O  M 	Starlink 35536	Starlink Group 10-37-28	S66261    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
-2025-245 	2025 Oct 29 1635:20	2025-245AE	P      O  M 	Starlink 35487	Starlink Group 10-37-29	S66262    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
+2025-245 	2025 Oct 29 1635:20	2025-245AE	P      L  M 	Starlink 35487	Starlink Group 10-37-29	S66262    	SPXS	US	Falcon 9	558/B1083.15 F556	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-246 	2025 Oct 31 1544:46	2025-246A	PH-H-V-     	Shenzhou 21	Shenzhou 21 Fanhui Cang	S66263    	CMSEO	CN	Chang Zheng 2F	Y21	-	JQ	LC43/91	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-247 	2025 Oct 31 2041:10	2025-247A	P      O  M 	Starlink 35801	Starlink Group 11-23-01	S66265    	SPXS	US	Falcon 9	559/B1063.29 F557	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2025-247 	2025 Oct 31 2041:10	2025-247B	P      O  M 	Starlink 35056	Starlink Group 11-23-02	S66266    	SPXS	US	Falcon 9	559/B1063.29 F557	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -28199,12 +28199,12 @@
 2025-310 	2025 Dec 25 1411	2025-310A	P           	Obzor-R No. 1	Obzor-R No. 1	S67234    	ROSK	RU	Soyuz-2-1A	-	-	GIK-1	LC43/4?	-	-	VVKO	RU	OS  	spaceflightnow.com
 2025-311 	2025 Dec 25 2326	2025-311A	P      O  M 	WHDW 17-01	Xingwang Digui 17-01	S67236    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311B	P      O  M 	WHDW 17-02	Xingwang Digui 17-02	S67237    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-311 	2025 Dec 25 2326	2025-311C	P      O  M 	WHDW 17-03	Xingwang Digui 17-03	S67238    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-311 	2025 Dec 25 2326	2025-311C	P      T  M 	WHDW 17-03	Xingwang Digui 17-03	S67238    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311D	P      O  M 	WHDW 17-04	Xingwang Digui 17-04	S67239    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-311 	2025 Dec 25 2326	2025-311E	P      O  M 	WHDW 17-05	Xingwang Digui 17-05	S67240    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-311 	2025 Dec 25 2326	2025-311F	P      O  M 	WHDW 17-06	Xingwang Digui 17-06	S67241    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-311 	2025 Dec 25 2326	2025-311G	P      O  M 	WHDW 17-07	Xingwang Digui 17-07	S67242    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
-2025-311 	2025 Dec 25 2326	2025-311H	P      O  M 	WHDW 17-08	Xingwang Digui 17-08	S67243    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-311 	2025 Dec 25 2326	2025-311E	P      T  M 	WHDW 17-05	Xingwang Digui 17-05	S67240    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-311 	2025 Dec 25 2326	2025-311F	P      T  M 	WHDW 17-06	Xingwang Digui 17-06	S67241    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-311 	2025 Dec 25 2326	2025-311G	P      T  M 	WHDW 17-07	Xingwang Digui 17-07	S67242    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
+2025-311 	2025 Dec 25 2326	2025-311H	P      T  M 	WHDW 17-08	Xingwang Digui 17-08	S67243    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311J	P      O  M 	WHDW 17-09	Xingwang Digui 17-09	S67244    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-312 	2025 Dec 26 1607	2025-312A	P   G       	Feng Yun 4C	FY-4 03 xing	S67246    	NSMC	CN	Chang Zheng 3B	Y120	-	XSC	LC2	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-313 	2025 Dec 28 1318:05	2025-313B	P       ?   	Marafon No. 1	Marafon E	S67249    	NPOPM/MAIO	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS95 	nasaspaceflight.com
@@ -29374,7 +29374,7 @@
 2026-067 	2026 Mar 30 1102:00	2026-067V	P           	ION SCV Astounding Alexandra	ION SCV-019	S68435    	DORBIT	I	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067W	P           	Hawk 14B	Hawk 14B	S68436    	HE360	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067X	P           	Aiglonsat-1	Aiglonsat-1	S68437    	AIGLON	CH	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-067 	2026 Mar 30 1102:00	2026-067Y	P       ?   	DB-BECON-2-VU	Dream Big Constellation 5	S68438    	NSL	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-067 	2026 Mar 30 1102:00	2026-067Y	P       ?   	Decimalsat-1	Decimalsat-1	S68438    	OCULLO	MY	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067Z	P       ?   	Ghost Rider	Ghost Rider	S68439    	SANL	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AA	P       ?   	Harbinger	Harbinger	S68440    	UTU	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AB	P           	Hawk 14C	Hawk 14C	S68441    	HE360	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -29393,7 +29393,7 @@
 2026-067 	2026 Mar 30 1102:00	2026-067AQ	P           	AISSAT-4	AISSAT-4	S68454    	KYST/STATS	N	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AR	P           	DB-CHARMS-ND	Dream Big Constellation 4	S68455    	NSL	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AS	P           	Parus-6U1	Parus-6U-1	S68456    	TAIPT/TASA	TW	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-067 	2026 Mar 30 1102:00	2026-067AT	P       ?   	Decimalsat-1	Decimalsat-1	S68457    	OCULLO	MY	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-067 	2026 Mar 30 1102:00	2026-067AT	P           	DB-BECON-2-VU	Dream Big Constellation 5	S68457    	NSL	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AU	P           	SAL-E	SAL-E	S68458    	CALP	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AV	P           	DB-GLOBE MISSION EARTH-UT	Dream Big Constellation 6	S68459    	NSL	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-067 	2026 Mar 30 1102:00	2026-067AW	P           	COSMO	COSMO	S68460    	UCO	US	Falcon 9	xxx/B1093.12 F622	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -30029,7 +30029,7 @@
 2026-104 	2026 May 12 1158	2026-104P	P      O  M 	Qianfan Xingzuo 08-14	Qianfan Jigui 09-14	S69086    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-104 	2026 May 12 1158	2026-104Q	P      O  M 	Qianfan Xingzuo 08-15	Qianfan Jigui 09-15	S69087    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-104 	2026 May 12 1158	2026-104R	P      O  M 	Qianfan Xingzuo 08-16	Qianfan Jigui 09-16	S69088    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2026-104 	2026 May 12 1158	2026-104S	P      T  M 	Qianfan Xingzuo 08-17	Qianfan Jigui 09-17	S69089    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2026-104 	2026 May 12 1158	2026-104S	P      O  M 	Qianfan Xingzuo 08-17	Qianfan Jigui 09-17	S69089    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-104 	2026 May 12 1158	2026-104T	P      O  M 	Qianfan Xingzuo 08-18	Qianfan Jigui 09-18	S69090    	YUANX	CN	Chang Zheng 6A	Y23	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-105 	2026 May 14 0300	2026-105B	P           	Dingzhihua Shiyan Zaihe	DHSZ	S69096    	YOUD	CN	Zhuque-2E	Y5	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
 2026-106 	2026 May 15 0433	2026-106A	P       ?   	Youxi	Tianyan-27	S69097    	KAIYUN	CN	Lijian-1	Y13	-	JQ	LC130	-	-	ZKYT	CN	OS  	nasaspaceflight.com
@@ -30723,15 +30723,15 @@
 2026-153 	2026 Jul  4 0930	2026-153G	P      O  M 	Qianfan Xingzuo 13-07	Qianfan Jigui 13-07	S69806    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153H	P      O  M 	Qianfan Xingzuo 13-08	Qianfan Jigui 13-08	S69807    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153J	P      O  M 	Qianfan Xingzuo 13-09	Qianfan Jigui 13-09	S69808    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2026-153 	2026 Jul  4 0930	2026-153K	P      O  M 	Qianfan Xingzuo 13-10	Qianfan Jigui 13-10	S69809    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2026-153 	2026 Jul  4 0930	2026-153K	P      T  M 	Qianfan Xingzuo 13-10	Qianfan Jigui 13-10	S69809    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153L	P      D  M 	Qianfan Xingzuo 13-11	Qianfan Jigui 13-11	S69810    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2026-153 	2026 Jul  4 0930	2026-153M	P      A  M 	Qianfan Xingzuo 13-12	Qianfan Jigui 13-12	S69811    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2026-153 	2026 Jul  4 0930	2026-153M	P      O  M 	Qianfan Xingzuo 13-12	Qianfan Jigui 13-12	S69811    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153N	P      O  M 	Qianfan Xingzuo 13-13	Qianfan Jigui 13-13	S69812    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153P	P      O  M 	Qianfan Xingzuo 13-14	Qianfan Jigui 13-14	S69813    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153Q	P      A  M 	Qianfan Xingzuo 13-15	Qianfan Jigui 13-15	S69814    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-153 	2026 Jul  4 0930	2026-153R	P      O  M 	Qianfan Xingzuo 13-16	Qianfan Jigui 13-16	S69815    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2026-153 	2026 Jul  4 0930	2026-153S	P      A  M 	Qianfan Xingzuo 13-17	Qianfan Jigui 13-17	S69816    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
-2026-153 	2026 Jul  4 0930	2026-153T	P      A  M 	Qianfan Xingzuo 13-18	Qianfan Jigui 13-18	S69817    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2026-153 	2026 Jul  4 0930	2026-153S	P      D  M 	Qianfan Xingzuo 13-17	Qianfan Jigui 13-17	S69816    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
+2026-153 	2026 Jul  4 0930	2026-153T	P      D  M 	Qianfan Xingzuo 13-18	Qianfan Jigui 13-18	S69817    	YUANX	CN	Chang Zheng 6A	Yxx	-	TYSC	LC9A	-	-	CGWIC/SAST	CN	OS  	nasaspaceflight.com
 2026-154 	2026 Jul  5 1050:00	2026-154A	P      O  M 	Starlink 37520	Starlink Group 10-50-01	S69819    	SPXS	US	Falcon 9	xxx/B1090.13 F661	-	CC	LC40	-	-	SPX	US	OS  	SpaceX
 2026-154 	2026 Jul  5 1050:00	2026-154B	P      O  M 	Starlink 37553	Starlink Group 10-50-02	S69820    	SPXS	US	Falcon 9	xxx/B1090.13 F661	-	CC	LC40	-	-	SPX	US	OS  	SpaceX
 2026-154 	2026 Jul  5 1050:00	2026-154C	P      O  M 	Starlink 37561	Starlink Group 10-50-03	S69821    	SPXS	US	Falcon 9	xxx/B1090.13 F661	-	CC	LC40	-	-	SPX	US	OS  	SpaceX
@@ -30763,7 +30763,7 @@
 2026-154 	2026 Jul  5 1050:00	2026-154AE	P      O  M 	Starlink 37595	Starlink Group 10-50-29	S69847    	SPXS	US	Falcon 9	xxx/B1090.13 F661	-	CC	LC40	-	-	SPX	US	OS  	SpaceX
 2026-155 	2026 Jul  5 1343	2026-155A	P      O  M 	Qianfan Xingzuo 15-01	Qianfan Jigui 15-01	S69848    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-155 	2026 Jul  5 1343	2026-155B	P      O  M 	Qianfan Xingzuo 15-02	Qianfan Jigui 15-02	S69849    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-155 	2026 Jul  5 1343	2026-155C	P      T  M 	Qianfan Xingzuo 15-03	Qianfan Jigui 15-03	S69850    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-155 	2026 Jul  5 1343	2026-155C	P      O  M 	Qianfan Xingzuo 15-03	Qianfan Jigui 15-03	S69850    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-155 	2026 Jul  5 1343	2026-155D	P      O  M 	Qianfan Xingzuo 15-04	Qianfan Jigui 15-04	S69851    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-155 	2026 Jul  5 1343	2026-155E	P      O  M 	Qianfan Xingzuo 15-05	Qianfan Jigui 15-05	S69852    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-155 	2026 Jul  5 1343	2026-155F	P      O  M 	Qianfan Xingzuo 15-06	Qianfan Jigui 15-06	S69853    	YUANX	CN	Chang Zheng 8A	Y9	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
@@ -31021,15 +31021,15 @@
 2026-166 	2026 Jul 21 1449:34	2026-166H	P      D  M 	Starlink 38118	Starlink Group 17-39-08	S100108   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166J	P      A  M 	Starlink 37712	Starlink Group 17-39-09	S100109   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166K	P      O  M 	Starlink 38101	Starlink Group 17-39-10	S100110   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-166 	2026 Jul 21 1449:34	2026-166L	P      A  M 	Starlink 38115	Starlink Group 17-39-11	S100111   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-166 	2026 Jul 21 1449:34	2026-166M	P      D  M 	Starlink 38113	Starlink Group 17-39-12	S100112   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-166 	2026 Jul 21 1449:34	2026-166L	P      O  M 	Starlink 38115	Starlink Group 17-39-11	S100111   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-166 	2026 Jul 21 1449:34	2026-166M	P      A  M 	Starlink 38113	Starlink Group 17-39-12	S100112   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166N	P      A  M 	Starlink 38072	Starlink Group 17-39-13	S100113   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166P	P      D  M 	Starlink 38088	Starlink Group 17-39-14	S100114   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-166 	2026 Jul 21 1449:34	2026-166Q	P      D  M 	Starlink 38044	Starlink Group 17-39-15	S100115   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-166 	2026 Jul 21 1449:34	2026-166Q	P      A  M 	Starlink 38044	Starlink Group 17-39-15	S100115   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166R	P      A  M 	Starlink 38038	Starlink Group 17-39-16	S100116   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166S	P      D  M 	Starlink 38062	Starlink Group 17-39-17	S100117   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166T	P      A  M 	Starlink 38030	Starlink Group 17-39-18	S100118   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-166 	2026 Jul 21 1449:34	2026-166U	P      D  M 	Starlink 38096	Starlink Group 17-39-19	S100119   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-166 	2026 Jul 21 1449:34	2026-166U	P      A  M 	Starlink 38096	Starlink Group 17-39-19	S100119   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166V	P      A  M 	Starlink 38120	Starlink Group 17-39-20	S100120   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166W	P      A  M 	Starlink 38160	Starlink Group 17-39-21	S100121   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-166 	2026 Jul 21 1449:34	2026-166X	P      D  M 	Starlink 38135	Starlink Group 17-39-22	S100122   	SPXS	US	Falcon 9	xxx/B1082.23 F668	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -31408,7 +31408,7 @@
 2026-197 	2026 Aug 26 0935:11	2026-197A	P      O  M 	Starlink 38373	Starlink Group 15-22-01	S100502   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-197 	2026 Aug 26 0935:11	2026-197B	P      O  M 	Starlink 38368	Starlink Group 15-22-02	S100503   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-197 	2026 Aug 26 0935:11	2026-197C	P      O  M 	Starlink 38356	Starlink Group 15-22-03	S100504   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-197 	2026 Aug 26 0935:11	2026-197D	P      O  M 	Starlink 38371	Starlink Group 15-22-04	S100505   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-197 	2026 Aug 26 0935:11	2026-197D	P      T  M 	Starlink 38371	Starlink Group 15-22-04	S100505   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-197 	2026 Aug 26 0935:11	2026-197E	P      O  M 	Starlink 38315	Starlink Group 15-22-05	S100506   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-197 	2026 Aug 26 0935:11	2026-197F	P      O  M 	Starlink 38277	Starlink Group 15-22-06	S100507   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-197 	2026 Aug 26 0935:11	2026-197G	P      O  M 	Starlink 38355	Starlink Group 15-22-07	S100508   	SPXS	US	Falcon 9	xxx/B1082.24 F684	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -31660,32 +31660,32 @@
 2026-224 	2026 Sep 26 1400	2026-224W	P      DC M 	USA 705	SBST R-3 PL21	S100852   	SFSSC	US	Falcon 9	xxx/B1100.10 F691	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-224 	2026 Sep 26 1400	2026-224X	P      DC M 	USA 706	SBST R-3 PL22	S100853   	SFSSC	US	Falcon 9	xxx/B1100.10 F691	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-224 	2026 Sep 26 1400	2026-224Y	P      DC M 	USA 707	SBST R-3 PL23	S100854   	SFSSC	US	Falcon 9	xxx/B1100.10 F691	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225A	P      A  M 	Starlink 40083	Starlink Group 31-1-01	S100855   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225A	P      O  M 	Starlink 40083	Starlink Group 31-1-01	S100855   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-225 	2026 Sep 28 1248:59	2026-225B	P      D  M 	Starlink 40084	Starlink Group 31-1-02	S100856   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225C	P      A  M 	Starlink 40094	Starlink Group 31-1-03	S100857   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225D	P      D  M 	Starlink 40099	Starlink Group 31-1-04	S100858   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225E	P      A  M 	Starlink 40093	Starlink Group 31-1-05	S100859   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225F	P      A  M 	Starlink 40098	Starlink Group 31-1-06	S100860   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225G	P      A  M 	Starlink 40100	Starlink Group 31-1-07	S100861   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225H	P      A  M 	Starlink 40075	Starlink Group 31-1-08	S100862   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225J	P      A  M 	Starlink 40085	Starlink Group 31-1-09	S100863   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225K	P      A  M 	Starlink 40086	Starlink Group 31-1-10	S100864   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225L	P      A  M 	Starlink 40090	Starlink Group 31-1-11	S100865   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225M	P      A  M 	Starlink 40091	Starlink Group 31-1-12	S100866   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225N	P      A  M 	Starlink 40087	Starlink Group 31-1-13	S100867   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225P	P      D  M 	Starlink 40092	Starlink Group 31-1-14	S100868   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225Q	P      A  M 	Starlink 40077	Starlink Group 31-1-15	S100869   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225R	P      A  M 	Starlink 40080	Starlink Group 31-1-16	S100870   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225S	P      A  M 	Starlink 40079	Starlink Group 31-1-17	S100871   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225T	P      A  M 	Starlink 40081	Starlink Group 31-1-18	S100872   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225U	P      A  M 	Starlink 40088	Starlink Group 31-1-19	S100873   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225V	P      A  M 	Starlink 40078	Starlink Group 31-1-20	S100874   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225W	P      A  M 	Starlink 40103	Starlink Group 31-1-21	S100875   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225X	P      A  M 	Starlink 40101	Starlink Group 31-1-22	S100876   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225Y	P      A  M 	Starlink 40082	Starlink Group 31-1-23	S100877   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225Z	P      A  M 	Starlink 40076	Starlink Group 31-1-24	S100878   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225AA	P      A  M 	Starlink 40095	Starlink Group 31-1-25	S100879   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-225 	2026 Sep 28 1248:59	2026-225AB	P      A  M 	Starlink 40097	Starlink Group 31-1-26	S100880   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225C	P      O  M 	Starlink 40094	Starlink Group 31-1-03	S100857   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225D	P      O  M 	Starlink 40099	Starlink Group 31-1-04	S100858   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225E	P      O  M 	Starlink 40093	Starlink Group 31-1-05	S100859   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225F	P      O  M 	Starlink 40098	Starlink Group 31-1-06	S100860   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225G	P      O  M 	Starlink 40100	Starlink Group 31-1-07	S100861   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225H	P      O  M 	Starlink 40075	Starlink Group 31-1-08	S100862   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225J	P      O  M 	Starlink 40085	Starlink Group 31-1-09	S100863   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225K	P      O  M 	Starlink 40086	Starlink Group 31-1-10	S100864   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225L	P      O  M 	Starlink 40090	Starlink Group 31-1-11	S100865   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225M	P      O  M 	Starlink 40091	Starlink Group 31-1-12	S100866   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225N	P      O  M 	Starlink 40087	Starlink Group 31-1-13	S100867   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225P	P      O  M 	Starlink 40092	Starlink Group 31-1-14	S100868   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225Q	P      O  M 	Starlink 40077	Starlink Group 31-1-15	S100869   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225R	P      O  M 	Starlink 40080	Starlink Group 31-1-16	S100870   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225S	P      O  M 	Starlink 40079	Starlink Group 31-1-17	S100871   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225T	P      O  M 	Starlink 40081	Starlink Group 31-1-18	S100872   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225U	P      O  M 	Starlink 40088	Starlink Group 31-1-19	S100873   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225V	P      O  M 	Starlink 40078	Starlink Group 31-1-20	S100874   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225W	P      O  M 	Starlink 40103	Starlink Group 31-1-21	S100875   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225X	P      O  M 	Starlink 40101	Starlink Group 31-1-22	S100876   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225Y	P      O  M 	Starlink 40082	Starlink Group 31-1-23	S100877   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225Z	P      O  M 	Starlink 40076	Starlink Group 31-1-24	S100878   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225AA	P      O  M 	Starlink 40095	Starlink Group 31-1-25	S100879   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-225 	2026 Sep 28 1248:59	2026-225AB	P      O  M 	Starlink 40097	Starlink Group 31-1-26	S100880   	SPXS	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-225 	2026 Sep 28 1248:59	2026-225AC	P           	Starship FT-14	Starship 41	S100881   	SPX	US	Starship V3	B21/S41	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-226 	2026 Oct  1 1510:06	2026-226A	PH-H-V-     	Dragon Grace (Crew-13)	Dragon C213.2	S100882   	SPX	US	Falcon 9	xxx/B1101.3  F692	-	CC	LC40	-	-	SPX	US	OS  	Wire
 2026-227 	2026 Oct  1 1832:00	2026-227	PXAA        	Transporter-18	Rideshare Adapter Stack	A11991    	SPX	US	Falcon 9	xxx/B1082.25 F693	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -31984,12 +31984,12 @@
 2026-242 	2026 Oct 23 2248:44	2026-242AC	P      A  M 	Starlink 38426	Starlink Group 15-15-27	S101184   	SPXS	US	Falcon 9	xxx/B1063.36 F699	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-243 	2026 Oct 25 0203	2026-243A	P      O  M 	WHDW 28-01	Xingwang Digui 28-01	S101185   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-243 	2026 Oct 25 0203	2026-243B	P      O  M 	WHDW 28-02	Xingwang Digui 28-02	S101186   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-243 	2026 Oct 25 0203	2026-243C	P      O  M 	WHDW 28-03	Xingwang Digui 28-03	S101187   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-243 	2026 Oct 25 0203	2026-243D	P      O  M 	WHDW 28-04	Xingwang Digui 28-04	S101188   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-243 	2026 Oct 25 0203	2026-243E	P      O  M 	WHDW 28-05	Xingwang Digui 28-05	S101189   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-243 	2026 Oct 25 0203	2026-243C	P      T  M 	WHDW 28-03	Xingwang Digui 28-03	S101187   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-243 	2026 Oct 25 0203	2026-243D	P      T  M 	WHDW 28-04	Xingwang Digui 28-04	S101188   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-243 	2026 Oct 25 0203	2026-243E	P      T  M 	WHDW 28-05	Xingwang Digui 28-05	S101189   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-243 	2026 Oct 25 0203	2026-243F	P      O  M 	WHDW 28-06	Xingwang Digui 28-06	S101190   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-243 	2026 Oct 25 0203	2026-243G	P      O  M 	WHDW 28-07	Xingwang Digui 28-07	S101191   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-243 	2026 Oct 25 0203	2026-243H	P      O  M 	WHDW 28-08	Xingwang Digui 28-08	S101192   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-243 	2026 Oct 25 0203	2026-243G	P      T  M 	WHDW 28-07	Xingwang Digui 28-07	S101191   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-243 	2026 Oct 25 0203	2026-243H	P      T  M 	WHDW 28-08	Xingwang Digui 28-08	S101192   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-243 	2026 Oct 25 0203	2026-243J	P      O  M 	WHDW 28-09	Xingwang Digui 28-09	S101193   	ZXW	CN	Chang Zheng 8A	Y12	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-244 	2026 Oct 27 0725:23	2026-244A	P      O  M 	Starlink 38504	Starlink Group 15-16-01	S101200   	SPXS	US	Falcon 9	xxx/B1082.26 F700	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-244 	2026 Oct 27 0725:23	2026-244B	P      O  M 	Starlink 38230	Starlink Group 15-16-02	S101201   	SPXS	US	Falcon 9	xxx/B1082.26 F700	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -32097,7 +32097,7 @@
 2026-251 	2026 Nov  7 0048:42	2026-251Y	P      DC M 	USA 748	SBST R-4 PL23	S101317   	SFSSC	US	Falcon 9	xxx/B1095.8  F702	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-252 	2026 Nov  7 1325?	2026-252A	P           	Kosmos-2621	Uragan-K1 No. 21L	S101318   	VVKOV/IACG	RU	Soyuz-2-1B	-	-	GIK-1	LC43/3	-	-	FKA	RU	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253A	P      A  M 	WHDW 29-01	Xingwang Digui 29-01	S101320   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
-2026-253 	2026 Nov  8 2024	2026-253B	P      O  M 	WHDW 29-02	Xingwang Digui 29-02	S101321   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
+2026-253 	2026 Nov  8 2024	2026-253B	P      T  M 	WHDW 29-02	Xingwang Digui 29-02	S101321   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253C	P      A  M 	WHDW 29-03	Xingwang Digui 29-03	S101322   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253D	P      A  M 	WHDW 29-04	Xingwang Digui 29-04	S101323   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-253 	2026 Nov  8 2024	2026-253E	P      A  M 	WHDW 29-05	Xingwang Digui 29-05	S101324   	ZXW	CN	Chang Zheng 12	Y11	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
@@ -32132,32 +32132,32 @@
 2026-255 	2026 Nov 12 0436:30	2026-255W	P      DC M 	USA 769	SBST R-5 PL21	S101354   	SFSSC	US	Falcon 9	xxx/B1103.7  F703	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-255 	2026 Nov 12 0436:30	2026-255X	P      DC M 	USA 770	SBST R-5 PL22	S101355   	SFSSC	US	Falcon 9	xxx/B1103.7  F703	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-255 	2026 Nov 12 0436:30	2026-255Y	P      DC M 	USA 771	SBST R-5 PL23	S101356   	SFSSC	US	Falcon 9	xxx/B1103.7  F703	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256A	P      D mM 	Starlink 40096	Starlink Group 31-2-01	S101358   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256B	P      D  M 	Starlink 40127	Starlink Group 31-2-02	S101359   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256C	P      A  M 	Starlink 40104	Starlink Group 31-2-03	S101360   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256D	P      D mM 	Starlink 40120	Starlink Group 31-2-04	S101361   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256E	P      A  M 	Starlink 40117	Starlink Group 31-2-05	S101362   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256F	P      A  M 	Starlink 40115	Starlink Group 31-2-06	S101363   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256G	P      A  M 	Starlink 40114	Starlink Group 31-2-07	S101364   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256H	P      A  M 	Starlink 40118	Starlink Group 31-2-08	S101365   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256J	P      A  M 	Starlink 40113	Starlink Group 31-2-09	S101366   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256K	P      D  M 	Starlink 40111	Starlink Group 31-2-10	S101367   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256L	P      D  M 	Starlink 40119	Starlink Group 31-2-11	S101368   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256M	P      D  M 	Starlink 40109	Starlink Group 31-2-12	S101369   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256N	P      D  M 	Starlink 40126	Starlink Group 31-2-13	S101370   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256P	P      D  M 	Starlink 40110	Starlink Group 31-2-14	S101371   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256Q	P      D  M 	Starlink 40121	Starlink Group 31-2-15	S101372   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256R	P      A  M 	Starlink 40124	Starlink Group 31-2-16	S101373   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256S	P      A  M 	Starlink 40134	Starlink Group 31-2-17	S101374   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256T	P      A  M 	Starlink 40102	Starlink Group 31-2-18	S101375   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256U	P      A  M 	Starlink 40130	Starlink Group 31-2-19	S101376   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256V	P      A  M 	Starlink 40108	Starlink Group 31-2-20	S101377   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256A	P      O mM 	Starlink 40096	Starlink Group 31-2-01	S101358   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256B	P      O  M 	Starlink 40127	Starlink Group 31-2-02	S101359   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256C	P      O  M 	Starlink 40104	Starlink Group 31-2-03	S101360   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256D	P      O mM 	Starlink 40120	Starlink Group 31-2-04	S101361   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256E	P      O  M 	Starlink 40117	Starlink Group 31-2-05	S101362   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256F	P      O  M 	Starlink 40115	Starlink Group 31-2-06	S101363   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256G	P      O  M 	Starlink 40114	Starlink Group 31-2-07	S101364   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256H	P      O  M 	Starlink 40118	Starlink Group 31-2-08	S101365   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256J	P      O  M 	Starlink 40113	Starlink Group 31-2-09	S101366   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256K	P      O  M 	Starlink 40111	Starlink Group 31-2-10	S101367   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256L	P      O  M 	Starlink 40119	Starlink Group 31-2-11	S101368   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256M	P      O  M 	Starlink 40109	Starlink Group 31-2-12	S101369   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256N	P      O  M 	Starlink 40126	Starlink Group 31-2-13	S101370   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256P	P      O  M 	Starlink 40110	Starlink Group 31-2-14	S101371   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256Q	P      O  M 	Starlink 40121	Starlink Group 31-2-15	S101372   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256R	P      O  M 	Starlink 40124	Starlink Group 31-2-16	S101373   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256S	P      O  M 	Starlink 40134	Starlink Group 31-2-17	S101374   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256T	P      O  M 	Starlink 40102	Starlink Group 31-2-18	S101375   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256U	P      O  M 	Starlink 40130	Starlink Group 31-2-19	S101376   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256V	P      O  M 	Starlink 40108	Starlink Group 31-2-20	S101377   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-256 	2026 Nov 13 2247:36	2026-256W	P      F rM 	Starlink 40133	Starlink Group 31-2-21	S101378   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-256 	2026 Nov 13 2247:36	2026-256X	P      A gM 	Starlink 40132	Starlink Group 31-2-22	S101379   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-256 	2026 Nov 13 2247:36	2026-256Y	P      A  M 	Starlink 40129	Starlink Group 31-2-23	S101380   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256Z	P      A  M 	Starlink 40128	Starlink Group 31-2-24	S101381   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256AA	P      A  M 	Starlink 40131	Starlink Group 31-2-25	S101382   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-256 	2026 Nov 13 2247:36	2026-256AB	P      A  M 	Starlink 40125	Starlink Group 31-2-26	S101383   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256Z	P      O  M 	Starlink 40128	Starlink Group 31-2-24	S101381   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256AA	P      O  M 	Starlink 40131	Starlink Group 31-2-25	S101382   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-256 	2026 Nov 13 2247:36	2026-256AB	P      O  M 	Starlink 40125	Starlink Group 31-2-26	S101383   	SPXS	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-256 	2026 Nov 13 2247:36	2026-256AC	P           	Starship FT-15	Starship 42	S101384   	SPX	US	Starship V3	B22/S42	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-257 	2026 Nov 14 0116:15	2026-257A	P       ?   	Kaisant-Hermes	Germes 3	S101388   	KAIS	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS  	nasaspaceflight.com
 2026-257 	2026 Nov 14 0116:15	2026-257B	P           	KOEN	KOEN	S101389   	MTLAB	RU	Soyuz-2-1B	-	-	VOST	PU1S	-	-	GKLS/FKA	RU	OS  	nasaspaceflight.com
@@ -32218,7 +32218,7 @@
 2026-260 	2026 Nov 20 1159	2026-260A	P      A  M 	WHDW 30-01	Xingwang Digui 30-01	S101416   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260B	P      A  M 	WHDW 30-02	Xingwang Digui 30-02	S101417   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260C	P      A  M 	WHDW 30-03	Xingwang Digui 30-03	S101418   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-260 	2026 Nov 20 1159	2026-260D	P      O  M 	WHDW 30-04	Xingwang Digui 30-04	S101419   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-260 	2026 Nov 20 1159	2026-260D	P      T  M 	WHDW 30-04	Xingwang Digui 30-04	S101419   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260E	P      A  M 	WHDW 30-05	Xingwang Digui 30-05	S101420   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260F	P      A  M 	WHDW 30-06	Xingwang Digui 30-06	S101421   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
 2026-260 	2026 Nov 20 1159	2026-260G	P      A  M 	WHDW 30-07	Xingwang Digui 30-07	S101422   	ZXW	CN	Chang Zheng 8A	Y13	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
@@ -32393,7 +32393,7 @@
 2026-277 	2026 Dec  5 2100	2026-277X	P      DC M 	USA 864	Starshield PA A10-22	S101603   	NROC	US	Falcon 9	xxx/B1088.21 F710	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-277 	2026 Dec  5 2100	2026-277Y	P      DC M 	USA 865	Starshield PA A10-23	S101604   	NROC	US	Falcon 9	xxx/B1088.21 F710	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-278 	2026 Dec  7 1550	2026-278A	P      A  M 	OneWeb SL1001	OneWeb L21-001	S101605   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-278 	2026 Dec  7 1550	2026-278B	P      A  M 	OneWeb SL1002	OneWeb L21-002	S101606   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-278 	2026 Dec  7 1550	2026-278B	P      D  M 	OneWeb SL1002	OneWeb L21-002	S101606   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278C	P      A  M 	OneWeb SL1003	OneWeb L21-003	S101607   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278D	P      A  M 	OneWeb SL1004	OneWeb L21-004	S101608   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278E	P      A  M 	OneWeb SL1006	OneWeb L21-005	S101609   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -32416,7 +32416,7 @@
 2026-278 	2026 Dec  7 1550	2026-278X	P      A  M 	OneWeb SL1024	OneWeb L21-022	S101626   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278Y	P      A  M 	OneWeb SL1025	OneWeb L21-023	S101627   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278Z	P      A  M 	OneWeb SL1026	OneWeb L21-024	S101628   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
-2026-278 	2026 Dec  7 1550	2026-278AA	P      A  M 	OneWeb SL1027	OneWeb L21-025	S101629   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
+2026-278 	2026 Dec  7 1550	2026-278AA	P      D  M 	OneWeb SL1027	OneWeb L21-025	S101629   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278AB	P      A  M 	OneWeb SL1028	OneWeb L21-026	S101630   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278AC	P      A  M 	OneWeb SL1029	OneWeb L21-027	S101631   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-278 	2026 Dec  7 1550	2026-278AD	P      A  M 	OneWeb SL1030	OneWeb L21-028	S101632   	ONEWEBE	UK	Falcon 9	xxx/B1095.9  F711	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -32459,12 +32459,12 @@
 2026-284 	2026 Dec 14 0725	2026-284D	P      D  M 	WHDW 31-04	Xingwang Digui 31-04	S101671   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-284 	2026 Dec 14 0725	2026-284E	P      D  M 	WHDW 31-05	Xingwang Digui 31-05	S101672   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-284 	2026 Dec 14 0725	2026-284F	P      D  M 	WHDW 31-06	Xingwang Digui 31-06	S101673   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
-2026-284 	2026 Dec 14 0725	2026-284G	P      A  M 	WHDW 31-07	Xingwang Digui 31-07	S101674   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
-2026-284 	2026 Dec 14 0725	2026-284H	P      A  M 	WHDW 31-08	Xingwang Digui 31-08	S101675   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
+2026-284 	2026 Dec 14 0725	2026-284G	P      D  M 	WHDW 31-07	Xingwang Digui 31-07	S101674   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
+2026-284 	2026 Dec 14 0725	2026-284H	P      D  M 	WHDW 31-08	Xingwang Digui 31-08	S101675   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-284 	2026 Dec 14 0725	2026-284J	P      D  M 	WHDW 31-09	Xingwang Digui 31-09	S101676   	ZXW	CN	Chang Zheng 12	Y12	-	HCSLS	LC2	-	-	ZHSH/SAST	CN	OS  	nasaspaceflight.com
 2026-285 	2026 Dec 14 1234	-	-	-	-	-	-	-	Electron	102	-	MAHIA	LC1A?	-	-	RLABN	NZ	OS  	Wire
-2026-286 	2026 Dec 16 0321	2026-286A	P       ?   	Zhongguo Yidong 03	Zhongguo Yidong 03	S101689   	ZYD	CN	Lijian-1	Y16	DFHT	HHAI	LP6	-	-	ZKYT	CN	OS  	nasaspaceflight.com
-2026-286 	2026 Dec 16 0321	2026-286B	P       ?   	Taijing-6	Taijing-6	S101690   	WEINA	CN	Lijian-1	Y16	DFHT	HHAI	LP6	-	-	ZKYT	CN	OS  	nasaspaceflight.com
+2026-286 	2026 Dec 16 0321	2026-286A	P           	Taijing-6	Taijing-6	S101689   	WEINA	CN	Lijian-1	Y16	DFHT	HHAI	LP6	-	-	ZKYT	CN	OS  	nasaspaceflight.com
+2026-286 	2026 Dec 16 0321	2026-286B	P           	Zhongguo Yidong 03	Zhongguo Yidong 03	S101690   	ZYD	CN	Lijian-1	Y16	DFHT	HHAI	LP6	-	-	ZKYT	CN	OS  	nasaspaceflight.com
 2026-287 	2026 Dec 17 0619:16	2026-287A	P      DC M 	USA 884	SBST R-8 PL01	S101692   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-287 	2026 Dec 17 0619:16	2026-287B	P      DC M 	USA 885	SBST R-8 PL02	S101693   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-287 	2026 Dec 17 0619:16	2026-287C	P      DC M 	USA 886	SBST R-8 PL03	S101694   	SFSSC	US	Falcon 9	xxx/B1093.19 F714	-	VSFBS	SLC4E	-	-	SPX	US	OS  	nasaspaceflight.com
@@ -32513,37 +32513,40 @@
 2026-289 	2026 Dec 19 1118	2026-289X	P      D  M 	Kuiper-00852	Kuiper LF04-22	S101738   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-289 	2026 Dec 19 1118	2026-289Y	P      D  M 	Kuiper-00853	Kuiper LF04-23	S101739   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
 2026-289 	2026 Dec 19 1118	2026-289Z	P      D  M 	Kuiper-00855	Kuiper LF04-24	S101740   	KUIP	US	Falcon 9	xxx/B1080.30 F715	-	CC	LC40	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290A	P      D  M 	WHDW 32-01	Xingwang Digui 32-01	S101741   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290B	P      D  M 	WHDW 32-02	Xingwang Digui 32-02	S101742   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290C	P      D  M 	WHDW 32-03	Xingwang Digui 32-03	S101743   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290D	P      D  M 	WHDW 32-04	Xingwang Digui 32-04	S101744   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290E	P      D  M 	WHDW 32-05	Xingwang Digui 32-05	S101745   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290F	P      D  M 	WHDW 32-06	Xingwang Digui 32-06	S101746   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290G	P      D  M 	WHDW 32-07	Xingwang Digui 32-07	S101747   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290H	P      D  M 	WHDW 32-08	Xingwang Digui 32-08	S101748   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-290 	2026 Dec 21 0040	2026-290J	P      D  M 	WHDW 32-09	Xingwang Digui 32-09	S101749   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291A	P      D  M 	Starlink 40106	Starlink Group 31-3-01	S101751   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291B	P      D  M 	Starlink 40107	Starlink Group 31-3-02	S101752   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291C	P      D  M 	Starlink 40112	Starlink Group 31-3-03	S101753   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291D	P      D  M 	Starlink 40116	Starlink Group 31-3-04	S101754   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291E	P      D  M 	Starlink 40122	Starlink Group 31-3-05	S101755   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291F	P      D  M 	Starlink 40123	Starlink Group 31-3-06	S101756   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291G	P      D  M 	Starlink 40135	Starlink Group 31-3-07	S101757   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291H	P      D  M 	Starlink 40136	Starlink Group 31-3-08	S101758   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291J	P      D  M 	Starlink 40137	Starlink Group 31-3-09	S101759   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291K	P      D  M 	Starlink 40139	Starlink Group 31-3-10	S101760   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291L	P      D  M 	Starlink 40141	Starlink Group 31-3-11	S101761   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291M	P      D  M 	Starlink 40142	Starlink Group 31-3-12	S101762   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291N	P      D  M 	Starlink 40144	Starlink Group 31-3-13	S101763   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291P	P      D  M 	Starlink 40145	Starlink Group 31-3-14	S101764   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291Q	P      D  M 	Starlink 40146	Starlink Group 31-3-15	S101765   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291R	P      D  M 	Starlink 40147	Starlink Group 31-3-16	S101766   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291S	P      D  M 	Starlink 40148	Starlink Group 31-3-17	S101767   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291T	P      D  M 	Starlink 40149	Starlink Group 31-3-18	S101768   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291U	P      D  M 	Starlink 40150	Starlink Group 31-3-19	S101769   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291V	P      D  M 	Starlink 40151	Starlink Group 31-3-20	S101770   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291W	P      D  M 	Starlink 40152	Starlink Group 31-3-21	S101771   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291X	P      D  M 	Starlink 40153	Starlink Group 31-3-22	S101772   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291Y	P      D  M 	Starlink 40155	Starlink Group 31-3-23	S101773   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291Z	P      D  M 	Starlink 40159	Starlink Group 31-3-24	S101774   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
-2026-291 	2026 Dec 21 2113:57	2026-291AA	P           	Starship Flight 16	Starship 43	S101775   	SPX	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290A	P      D  M 	WHDW 32-01	Xingwang Digui 32-01	S101741   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290B	P      D  M 	WHDW 32-02	Xingwang Digui 32-02	S101742   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290C	P      D  M 	WHDW 32-03	Xingwang Digui 32-03	S101743   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290D	P      D  M 	WHDW 32-04	Xingwang Digui 32-04	S101744   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290E	P      D  M 	WHDW 32-05	Xingwang Digui 32-05	S101745   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290F	P      D  M 	WHDW 32-06	Xingwang Digui 32-06	S101746   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290G	P      D  M 	WHDW 32-07	Xingwang Digui 32-07	S101747   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290H	P      D  M 	WHDW 32-08	Xingwang Digui 32-08	S101748   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-290 	2026 Dec 21 0046	2026-290J	P      D  M 	WHDW 32-09	Xingwang Digui 32-09	S101749   	ZXW	CN	Chang Zheng 8A	Y14	-	HCSLS	LC1	-	-	ZHSH/CALT	CN	OS  	nasaspaceflight.com
+2026-291 	2026 Dec 21 1837	2026-291A	P           	Weili Kongjian 7-01	Centispace-7-01	S101751   	CENTI	CN	Kuaizhou-1A	-	-	JQ	LC43/95A	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-291 	2026 Dec 21 1837	2026-291B	P           	Weili Kongjian 7-02	Centispace-7-02	S101752   	CENTI	CN	Kuaizhou-1A	-	-	JQ	LC43/95A	-	-	EXPACE	CN	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292A	P      D  M 	Starlink 40106	Starlink Group 31-3-01	S101753   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292B	P      D  M 	Starlink 40107	Starlink Group 31-3-02	S101754   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292C	P      D  M 	Starlink 40112	Starlink Group 31-3-03	S101755   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292D	P      D  M 	Starlink 40116	Starlink Group 31-3-04	S101756   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292E	P      D  M 	Starlink 40122	Starlink Group 31-3-05	S101757   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292F	P      D  M 	Starlink 40123	Starlink Group 31-3-06	S101758   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292G	P      D  M 	Starlink 40135	Starlink Group 31-3-07	S101759   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292H	P      D  M 	Starlink 40136	Starlink Group 31-3-08	S101760   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292J	P      D  M 	Starlink 40137	Starlink Group 31-3-09	S101761   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292K	P      D  M 	Starlink 40139	Starlink Group 31-3-10	S101762   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292L	P      D  M 	Starlink 40141	Starlink Group 31-3-11	S101763   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292M	P      D  M 	Starlink 40142	Starlink Group 31-3-12	S101764   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292N	P      D  M 	Starlink 40144	Starlink Group 31-3-13	S101765   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292P	P      D  M 	Starlink 40145	Starlink Group 31-3-14	S101766   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292Q	P      D  M 	Starlink 40146	Starlink Group 31-3-15	S101767   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292R	P      D  M 	Starlink 40147	Starlink Group 31-3-16	S101768   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292S	P      D  M 	Starlink 40148	Starlink Group 31-3-17	S101769   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292T	P      D  M 	Starlink 40149	Starlink Group 31-3-18	S101770   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292U	P      D  M 	Starlink 40150	Starlink Group 31-3-19	S101771   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292V	P      D  M 	Starlink 40151	Starlink Group 31-3-20	S101772   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292W	P      D  M 	Starlink 40152	Starlink Group 31-3-21	S101773   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292X	P      D  M 	Starlink 40153	Starlink Group 31-3-22	S101774   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292Y	P      D  M 	Starlink 40155	Starlink Group 31-3-23	S101775   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292Z	P      D  M 	Starlink 40159	Starlink Group 31-3-24	S101776   	SPXS	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-292 	2026 Dec 21 2113:57	2026-292AA	P           	Starship Flight 16	Starship 43	S101777   	SPX	US	Starship V3	B23/S43	-	STB	OLP2	-	-	SPX	US	OS  	nasaspaceflight.com
+2026-293 	2026 Dec 23 0516	2026-293A	P           	LOXSAT	LOXSAT	S101778   	ETA/MSFC	US	Electron	104	-	MAHIA	LC1B	-	-	RLABN	NZ	OS  	Wire

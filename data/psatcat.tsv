@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 22 0010:42
+# Updated 2026 Dec 24 1115:35
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -9399,7 +9399,7 @@ S44493    	2019-053A	Zhongxing 18 hao	2019 Aug 19 	2019 Aug 19	2019 Aug 19	2019 
 S44495    	2019-054A	BRO-1	2019 Aug 19 	2020 Dec 31	2025?	2025?	-	Unseen	-	-	-	B	SIG	S	-	-	F	ST/SG/SER.E/934	   95.5 	     533	     549	 97.5 	2019 Aug 26 	     532	     549	 45.02 	-
 S44497    	2019-054C	Pearl White 1	2019 Aug 19 	2020?	2023?	2023?	-	SPC Cube	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/928	   95.5 	     545	     562	 45.0 	2019 Aug 21 	     533	     550	 45.01 	-
 S44498    	2019-054D	Pearl White 2	2019 Aug 19 	2020?	2023?	2023?	-	SPC Cube	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/928	   95.5 	     545	     562	 45.0 	2019 Aug 21 	     532	     549	 45.01 	-
-S44499    	2019-054E	Global-4	2019 Aug 19 	2023 Feb	*	*	-	BlackSky	-	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/928	   95.5 	     545	     562	 45.0 	2019 Aug 21 	     536	     550	 45.01 	-
+S44499    	2019-054E	Global-4	2019 Aug 19 	2023 Feb	2026 Nov?	2026 Nov?	-	BlackSky	-	-	-	B	IMG	S	-	-	US	ST/SG/SER.E/928	   95.5 	     545	     562	 45.0 	2019 Aug 21 	     536	     550	 45.01 	-
 S44504    	2019-055A	Soyuz MS-14	2019 Aug 22 	2019 Sep 6	2019 Sep  6	2019 Sep  6 2132	-	Soyuz MS	-	-	M	C	SS	S	-	-	RU	ST/SG/SER.E/915	   88.6 	     200	     243	 51.7 	2019 Sep  5 	     410	     420	 51.65 	-
 S44506    	2019-056A	Navstar 78	2019 Aug 22 	2023 Feb  5	*	*	-	GPS III	3	-	M	D	NAV	S	-	-	US	ST/SG/SER.E/928	  369.8 	    1213	   20191	 55.0 	2026 Aug  7 	   20010	   20353	 55.61 	-
 S44516    	2019-022J	AC-10 Probe (Venturini)	2019 Apr 17 	2019 Apr 17	2019 Apr 17	2019 Apr 17	-	AC10 Probe	-	-	-	D	SCI	S	-	ATM	US	ST/SG/SER.E/928	   93.9 	     463	     467	 51.7 	2019 Aug 31 	     471	     484	 51.64 	-
@@ -10426,7 +10426,7 @@ S46454    	2020-065A	Jilin-1 GaoFen 03B01 xing	2020 Sep 15 	2023 Feb	2026 Mar?	2
 S46455    	2020-065B	Jilin-1 GaoFen 03B02 xing	2020 Sep 15 	2023 Feb	2026 Jan?	2026 Jan?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     526	     546	 97.5 	2026 Jan  2 	     325	     326	 97.25 	-
 S46456    	2020-065C	Jilin-1 GaoFen 03B03 xing	2020 Sep 15 	2023 Feb	2025 Dec?	2025 Dec?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     527	     546	 97.5 	2025 Dec  2 	     317	     319	 97.26 	-
 S46457    	2020-065D	Jilin-1 GaoFen 03B04 xing	2020 Sep 15 	2023 Feb	2026 Sep?	2026 Sep?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     527	     546	 97.5 	2026 Aug  7 	     353	     361	 97.22 	-
-S46458    	2020-065E	Jilin-1 GaoFen 03B05 xing	2020 Sep 15 	2023 Feb	*	*	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     527	     546	 97.5 	2026 Aug  7 	     363	     373	 97.21 	-
+S46458    	2020-065E	Jilin-1 GaoFen 03B05 xing	2020 Sep 15 	2023 Feb	2026 Nov?	2026 Nov?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     527	     546	 97.5 	2026 Aug  7 	     363	     373	 97.21 	-
 S46459    	2020-065F	Jilin-1 GaoFen 03B06 xing	2020 Sep 15 	2023 Feb	2026 Aug?	2026 Aug?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     525	     547	 97.5 	2026 Aug  7 	     314	     326	 97.22 	-
 S46460    	2020-065G	Jilin-1 GaoFen 03C01 xing	2020 Sep 15 	2023 Feb	2026 Sep?	2026 Sep?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     526	     546	 97.5 	2026 Aug  7 	     333	     344	 97.21 	-
 S46461    	2020-065H	Jilin-1 GaoFen 03C02 xing	2020 Sep 15 	2023 Feb	2026 May?	2026 May?	-	Jilin-1 GF	1	-	M	B	IMG	S	-	-	CN	ST/SG/SER.E/1033	   95.4 	     526	     546	 97.5 	2026 May  2 	     309	     320	 97.23 	-
@@ -12264,7 +12264,7 @@ S49140    	2021-082L	Starlink-3118	2021 Sep 14 	2024 Apr 16	2024 Apr 16	2024 Jul
 S49141    	2021-082M	Starlink-3093	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S49142    	2021-082N	Starlink-3042	2021 Sep 14 	2023 Mar  1	2024 Dec 16	2025 May  4?	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2025 May  6 	     253	     270	 69.99 	-
 S49143    	2021-082P	Starlink-3109	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     572	     577	 70.00 	-
-S49144    	2021-082Q	Starlink-3100	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
+S49144    	2021-082Q	Starlink-3100	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S49145    	2021-082R	Starlink-3119	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S49146    	2021-082S	Starlink-3116	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     363	 70.0 	2026 Aug  7 	     571	     577	 70.00 	-
 S49147    	2021-082T	Starlink-3071	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
@@ -16041,7 +16041,7 @@ S56303    	2023-056T	Starlink-30097	2023 Apr 19 	2023 Jun 16	2023 Jun 16?	2023 J
 S56304    	2023-056U	Starlink-30099	2023 Apr 19 	2023 Apr 19	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.8 	     407	     411	 43.0 	2026 Aug  7 	     481	     484	 43.00 	-
 S56305    	2023-056V	Starlink-30094	2023 Apr 19 	2023 Apr 19	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   93.2 	     429	     431	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
 S56306    	2023-056W	Starlink-30112	2023 Apr 19 	2023 Apr 19	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   93.2 	     429	     431	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
-S56307    	2022-144J	USA 344	2022 Nov  1 	2023 Jan	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/1130	 1445.6 	   35945	   36001	  2.8 	2024 May  9 	   35874	   35903	  3.72 	-
+S56307    	2022-144J	USA 344	2022 Nov  1 	2023 Jan	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	US	ST/SG/SER.E/1130	 1445.6 	   35945	   36001	  2.8 	2024 May  9 	   35874	   35903	  3.72 	-
 S56308    	2023-057A	POEM-2	2023 Apr 22 	2023 Apr 22	*	*	-	ISRO Aux	-	-	-	C	TECH	S	-	-	[IN]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S56309    	2023-057B	LUMELITE-4	2023 Apr 22 	2023 Apr 22	*	*	-	NUS	-	-	-	A	TECH	S	-	-	[SG]	-	-	-	-	-	2023 Apr 25 	     576	     588	 10.00 	-
 S56310    	2023-057C	TeLEOS-2	2023 Apr 22 	2023 Apr 22	*	*	-	STE	-	P	-	B	IMG-R	S	-	-	[SG]	-	-	-	-	-	2023 Apr 25 	     580	     588	  9.99 	-
@@ -16167,7 +16167,7 @@ S56450    	2023-064C	Starlink 5970	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G
 S56451    	2023-064D	Starlink 5985	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   93.0 	     417	     422	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
 S56452    	2023-064E	Starlink 5986	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     416	     421	 70.0 	2026 Aug  7 	     570	     573	 70.00 	-
 S56453    	2023-064F	Starlink 5935	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     416	     420	 70.0 	2026 Aug  7 	     570	     573	 70.00 	-
-S56454    	2023-064G	Starlink 5959	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     412	     416	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
+S56454    	2023-064G	Starlink 5959	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     412	     416	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S56455    	2023-064H	Starlink 5987	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.8 	     411	     415	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
 S56456    	2023-064J	Starlink 5995	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     414	     418	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
 S56457    	2023-064K	Starlink 5994	2023 May 10 	2023 May 10	*	*	-	Starlink 1.5 G2	2 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1131	   92.9 	     412	     417	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
@@ -18124,7 +18124,7 @@ S58826    	2024-017A	Starlink-31233	2024 Jan 24 	2024 May  6	2024 May  6	*	-	Sta
 S58827    	2024-017B	Starlink-31271	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     481	     483	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S58828    	2024-017C	Starlink-31222	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     481	     483	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S58829    	2024-017D	Starlink-31258	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     481	     483	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
-S58830    	2024-017E	Starlink-31253	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     478	     481	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
+S58830    	2024-017E	Starlink-31253	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     478	     481	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
 S58831    	2024-017F	Starlink-31232	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.2 	     481	     483	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S58832    	2024-017G	Starlink-31263	2024 Jan 24 	2024 Jan 24	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.1 	     473	     475	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S58833    	2024-017H	Starlink-31175	2024 Jan 24 	2024 Jan 24	2024 Mar  4	2025 Jan 28?	-	Starlink 2M S1	7 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1195	   94.1 	     471	     474	 53.2 	2025 Jan 30 	     247	     261	 53.12 	-
@@ -18948,7 +18948,7 @@ S59706    	2024-087B	Zhihui Tianwang 1-01B	2024 May  9 	2024 May  9	*	*	-	ZHTW	-
 S59708    	2024-088A	Starlink-11107	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S59709    	2024-088B	Starlink-11088	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S59710    	2024-088C	Starlink-11092	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
-S59711    	2024-088D	Starlink-11082	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
+S59711    	2024-088D	Starlink-11082	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S59712    	2024-088E	Starlink-11108	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S59713    	2024-088F	Starlink-11100	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S59714    	2024-088G	Starlink-11094	2024 May 10 	2024 May 10	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
@@ -18963,7 +18963,7 @@ S59722    	2024-088Q	Starlink-31843	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S
 S59723    	2024-088R	Starlink-31766	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S59724    	2024-088S	Starlink-31836	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S59725    	2024-088T	Starlink-31820	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
-S59726    	2024-088U	Starlink-31642	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
+S59726    	2024-088U	Starlink-31642	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S59727    	2024-088V	Starlink-31827	2024 May 10 	2024 May 10	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S59728    	2024-089A	Shiyan 23 Weixing	2024 May 11 	2024 May 11	*	*	-	SW14	-	-	-	D	TECH	S	-	-	[CN]	-	-	-	-	-	2024 May 14 	     592	     601	 97.77 	-
 S59730    	2024-090A	Starlink-31472	2024 May 13 	2024 May 13	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1215	   93.5 	     443	     445	 43.0 	2026 Aug  7 	     469	     477	 43.00 	-
@@ -19188,7 +19188,7 @@ S59952    	2024-107H	Starlink-11124	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D
 S59953    	2024-107J	Starlink-11143	2024 Jun  5 	2024 Jun  5	2025 Dec  3	2026 Jan 21?	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     340	 53.2 	2026 Jan 23 	     294	     305	 53.14 	-
 S59954    	2024-107K	Starlink-11133	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S59955    	2024-107L	Starlink-11144	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S59956    	2024-107M	Starlink-11134	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
+S59956    	2024-107M	Starlink-11134	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S59957    	2024-107N	Starlink-11142	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S59958    	2024-107P	Starlink-31995	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S59959    	2024-107Q	Starlink-31989	2024 Jun  5 	2024 Jun  5	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -19234,7 +19234,7 @@ S60043    	2024-112F	Starlink-11086	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D
 S60044    	2024-112G	Starlink-11148	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     340	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60045    	2024-112H	Starlink-11116	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60046    	2024-112J	Starlink-11155	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S60047    	2024-112K	Starlink-11163	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S60047    	2024-112K	Starlink-11163	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60048    	2024-112L	Starlink-11135	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60049    	2024-112M	Starlink-11151	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     339	     339	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60050    	2024-112N	Starlink-11137	2024 Jun  8 	2024 Jun  8	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1216	   91.3 	     338	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
@@ -19375,7 +19375,7 @@ S60190    	2024-124H	Starlink-11179	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D
 S60191    	2024-124J	Starlink-11175	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S60192    	2024-124K	Starlink-11173	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     360	     360	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S60193    	2024-124L	Starlink-11172	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     359	     361	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S60194    	2024-124M	Starlink-11152	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
+S60194    	2024-124M	Starlink-11152	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S60195    	2024-124N	Starlink-11193	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   91.7 	     359	     361	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S60196    	2024-124P	Starlink-31869	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S60197    	2024-124Q	Starlink-32023	2024 Jul  3 	2024 Jul  3	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1222	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -19761,7 +19761,7 @@ S60737    	2024-152T	Starlink-32289	2024 Aug 28 	2024 Aug 27	*	*	-	Starlink 2M S
 S60738    	2024-152U	Starlink-32304	2024 Aug 28 	2024 Aug 27	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   92.2 	     380	     382	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S60739    	2024-152V	Starlink-32235	2024 Aug 28 	2024 Aug 27	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   92.2 	     380	     382	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
 S60740    	2024-152W	Starlink-32315	2024 Aug 28 	2024 Aug 27	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1227	   92.2 	     380	     382	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
-S60741    	2022-144K	USA 399	2022 Nov  1 	2024 Sep	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/1227	 1430.0 	   35669	   35690	  3.9 	-	       0	       0	  0.00 	-
+S60741    	2022-144K	USA 399	2022 Nov  1 	2024 Sep	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	US	ST/SG/SER.E/1227	 1430.0 	   35669	   35690	  3.9 	-	       0	       0	  0.00 	-
 S60745    	2024-153A	Yunyao-1 15	2024 Aug 29 	2024 Aug 29	*	*	-	Yunyao	-	-	-	B	MET-RO	S	-	-	[CN]	-	-	-	-	-	2024 Sep  3 	     527	     548	 97.62 	-
 S60746    	2024-153B	Yunyao-1 16	2024 Aug 29 	2024 Aug 29	*	*	-	Yunyao	-	-	-	B	MET-RO	S	-	-	[CN]	-	-	-	-	-	2024 Sep  4 	     526	     548	 97.62 	-
 S60747    	2024-153C	Yunyao-1 17	2024 Aug 29 	2024 Aug 29	*	*	-	Yunyao	-	-	-	B	MET-RO	S	-	-	[CN]	-	-	-	-	-	2024 Sep  4 	     525	     548	 97.62 	-
@@ -19887,7 +19887,7 @@ S61050    	2024-164A	Starlink-11286	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D
 S61051    	2024-164B	Starlink-11252	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61052    	2024-164C	Starlink-11284	2024 Sep 13 	2024 Sep 13	2025 Sep 17	2025 Oct  2?	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2025 Oct  4 	     314	     326	 53.15 	-
 S61053    	2024-164D	Starlink-11230	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S61054    	2024-164E	Starlink-11294	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S61054    	2024-164E	Starlink-11294	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61055    	2024-164F	Starlink-11268	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61056    	2024-164G	Starlink-11156	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     338	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61057    	2024-164H	Starlink-11231	2024 Sep 13 	2024 Sep 13	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
@@ -19960,7 +19960,7 @@ S61240    	2024-174C	Jilin-1 SAR-01A	2024 Sep 24 	2024 Sep 24	*	*	-	Jilin-1 SAR	
 S61241    	2024-174D	Yunyao-1 21	2024 Sep 24 	2024 Sep 24	*	*	-	Yunyao	-	-	-	B	MET-RO	S	-	-	[CN]	-	-	-	-	-	2024 Sep 27 	     508	     526	 97.45 	-
 S61242    	2024-174E	Yunyao-1 22	2024 Sep 24 	2024 Sep 24	*	*	-	Yunyao	-	-	-	B	MET-RO	S	-	-	[CN]	-	-	-	-	-	2024 Sep 27 	     507	     527	 97.46 	-
 S61243    	2024-175A	Starlink-11300	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S61244    	2024-175B	Starlink-11276	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S61244    	2024-175B	Starlink-11276	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61245    	2024-175C	Starlink-11280	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61246    	2024-175D	Starlink-11308	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61247    	2024-175E	Starlink-11305	2024 Sep 25 	2024 Sep 25	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1229	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
@@ -20051,10 +20051,10 @@ S61567    	2024-185R	Qianfan Jigui 02-16	2024 Oct 15 	2025 Feb 14	2025 Feb 14	20
 S61568    	2024-185S	Qianfan Jigui 02-17	2024 Oct 15 	2024 Oct 15	2024 Oct 15	2024 Oct 15	-	Qianfan	1	P	M	B	COM	S	-	-	[CN]	-	-	-	-	-	2024 Nov 13 	     795	     808	 88.99 	-
 S61569    	2024-185T	Qianfan Jigui 02-18	2024 Oct 15 	2025 Apr  1	2025 Apr  1	2025 Apr  1	-	Qianfan	1	P	M	B	COM	S	-	-	[CN]	-	-	-	-	-	2025 Apr  3 	    1045	    1058	 88.98 	-
 S61571    	2024-186A	Gao Fen 12-05	2024 Oct 15 	2024 Oct 15	*	*	-	JB-5	-	P	M	D	IMG-R	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	     624	     627	 97.91 	-
-S61574    	2024-187A	Starlink-11356	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
+S61574    	2024-187A	Starlink-11356	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61575    	2024-187B	Starlink-11376	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61576    	2024-187C	Starlink-11372	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
-S61577    	2024-187D	Starlink-11375	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     338	     342	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S61577    	2024-187D	Starlink-11375	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     338	     342	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61578    	2024-187E	Starlink-11285	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61579    	2024-187F	Starlink-11275	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S61580    	2024-187G	Starlink-11342	2024 Oct 18 	2024 Oct 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1239	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
@@ -20299,7 +20299,7 @@ S61880    	2024-204G	Starlink-11328	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D
 S61881    	2024-204H	Starlink-11329	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     361	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61882    	2024-204J	Starlink-11398	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     361	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61883    	2024-204K	Starlink-11383	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
-S61884    	2024-204L	Starlink-11359	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S61884    	2024-204L	Starlink-11359	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61885    	2024-204M	Starlink-11301	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     360	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61886    	2024-204N	Starlink-11351	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.7 	     359	     361	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S61887    	2024-204P	Starlink-32410	2024 Nov  9 	2024 Nov  9	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -20406,7 +20406,7 @@ S62014    	2024-213G	Starlink-11385	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D
 S62015    	2024-213H	Starlink-11396	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62016    	2024-213J	Starlink-11393	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62017    	2024-213K	Starlink-11343	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S62018    	2024-213L	Starlink-11411	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
+S62018    	2024-213L	Starlink-11411	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62019    	2024-213M	Starlink-11404	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62020    	2024-213N	Starlink-11378	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62021    	2024-213P	Starlink-32520	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     464	 53.16 	-
@@ -20449,7 +20449,7 @@ S62059    	2024-217C	Starlink-11454	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D
 S62060    	2024-217D	Starlink-11473	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62061    	2024-217E	Starlink-11429	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62062    	2024-217F	Starlink-11470	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.2 	     334	     336	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
-S62063    	2024-217G	Starlink-11427	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
+S62063    	2024-217G	Starlink-11427	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     341	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S62064    	2024-217H	Starlink-11456	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     338	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
 S62065    	2024-217J	Starlink-11474	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
 S62066    	2024-217K	Starlink-11463	2024 Nov 24 	2024 Nov 24	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     340	     340	 53.2 	2026 Aug  7 	     358	     360	 53.16 	-
@@ -21358,7 +21358,7 @@ S63036    	2025-034H	Starlink-32818	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S
 S63037    	2025-034J	Starlink-32810	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63038    	2025-034K	Starlink-32812	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     474	     476	 53.16 	-
 S63039    	2025-034L	Starlink-32811	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
-S63040    	2025-034M	Starlink-32832	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
+S63040    	2025-034M	Starlink-32832	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     470	     471	 53.16 	-
 S63041    	2025-034N	Starlink-32820	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.3 	     434	     435	 53.2 	2026 Aug  7 	     474	     476	 53.16 	-
 S63042    	2025-034P	Starlink-32795	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.0 	     418	     421	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
 S63043    	2025-034Q	Starlink-32827	2025 Feb 18 	2025 Feb 18	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1287	   93.5 	     446	     449	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -21790,7 +21790,7 @@ S63494    	2025-071B	Starlink-33819	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO 
 S63495    	2025-071C	Starlink-33845	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     474	     476	 53.16 	-
 S63496    	2025-071D	Starlink-33829	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S63497    	2025-071E	Starlink-33815	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
-S63498    	2025-071F	Starlink-33833	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
+S63498    	2025-071F	Starlink-33833	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S63499    	2025-071G	Starlink-33534	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S63500    	2025-071H	Starlink-33838	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63501    	2025-071J	Starlink-33837	2025 Apr  7 	2025 Apr  8	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
@@ -22556,7 +22556,7 @@ S64284    	2025-121B	Hulianwang W. Digui 04-02	2025 Jun  5 	2025 Jun  5	*	*	-	HW
 S64285    	2025-121C	Hulianwang W. Digui 04-03	2025 Jun  5 	2025 Jun  5	*	*	-	HWD	2 0	P	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1166	    1169	 86.50 	-
 S64286    	2025-121D	Hulianwang W. Digui 04-04	2025 Jun  5 	2025 Jun  5	*	*	-	HWD	2 0	P	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1166	    1169	 86.50 	-
 S64287    	2025-121E	Hulianwang W. Digui 04-05	2025 Jun  5 	2025 Jun  5	*	*	-	HWD	2 0	P	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	    1166	    1169	 86.50 	-
-S64289    	2022-144L	USA 546	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/1302	 1447.3 	   35556	   36072	  4.6 	-	       0	       0	  0.00 	-
+S64289    	2022-144L	USA 546	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	US	ST/SG/SER.E/1302	 1447.3 	   35556	   36072	  4.6 	-	       0	       0	  0.00 	-
 S64290    	2025-122A	SXM-10	2025 Jun  7 	2025 Jun  7	*	*	-	Sirius XM	-	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	 1434.9 	   35757	   35771	  0.0 	2026 Aug  7 	   35779	   35793	  0.02 	-
 S64291    	2025-123A	Starlink-34448	2025 Jun  8 	2025 Jun  8	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     440	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S64292    	2025-123B	Starlink-34362	2025 Jun  8 	2025 Jun  8	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     440	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
@@ -22712,7 +22712,7 @@ S64462    	2025-130AA	Starlink-34336	2025 Jun 18 	2025 Jun 18	*	*	-	Starlink 2MO
 S64463    	2025-130AB	Starlink-34400	2025 Jun 18 	2025 Jun 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.9 	     417	     421	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S64464    	2025-130AC	Starlink-34429	2025 Jun 18 	2025 Jun 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S64465    	2025-130AD	Starlink-34449	2025 Jun 18 	2025 Jun 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.9 	     418	     419	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
-S64466    	2022-144M	USA 547	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/1302	 1426.8 	   35386	   35624	  4.6 	-	       0	       0	  0.00 	-
+S64466    	2022-144M	USA 547	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	US	ST/SG/SER.E/1302	 1426.8 	   35386	   35624	  4.6 	-	       0	       0	  0.00 	-
 S64467    	2025-131A	Kosmos-2589	2025 Jun 19 	2025 Jun 19	*	*	-	Ekspress 14F166A	-	P	M	D	TECH	S	-	-	RU	ST/SG/SER.E/1291	   82.1 	    -426	     200	 63.4 	2026 Aug  7 	   35751	   35762	  0.06 	-
 S64470    	2025-132A	Zhongxing 9C	2025 Jun 20 	2025 Jun 20	*	*	-	ZX	-	-	M	C	COM	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	   35772	   35801	  0.04 	-
 S64472    	2025-133A	Starlink-34493	2025 Jun 23 	2025 Jun 23	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.2 	     432	     433	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -22923,7 +22923,7 @@ S64718    	2025-142Y	Starlink-34546	2025 Jun 28 	2025 Jun 28	*	*	-	Starlink 2MO 
 S64719    	2025-142Z	Starlink-34577	2025 Jun 28 	2025 Jun 28	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.5 	     394	     399	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S64720    	2025-142AA	Starlink-34572	2025 Jun 28 	2025 Jun 28	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.5 	     394	     399	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S64721    	2025-142AB	Starlink-34558	2025 Jun 28 	2025 Jun 28	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   92.5 	     394	     399	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
-S64722    	2022-144N	USA 548	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	US	ST/SG/SER.E/1302	 1426.2 	   35587	   35598	  4.5 	-	       0	       0	  0.00 	-
+S64722    	2022-144N	USA 548	2022 Nov  1 	2025 Jun	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON *	S	-	-	US	ST/SG/SER.E/1302	 1426.2 	   35587	   35598	  4.5 	-	       0	       0	  0.00 	-
 S64723    	2025-143A	METEOSAT 13 (MTG-S1)	2025 Jul  1 	2025 Jul  1	*	*	-	Meteosat	-	-	M	C	MET	S	-	-	I-EUM	ST/SG/SER.E/1298	 1436.1 	   35771	   35801	  1.0 	2026 Aug  7 	   35772	   35801	  0.61 	-
 S64724    	2025-144A	Starlink-34393	2025 Jul  2 	2025 Jul  2	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S64725    	2025-144B	Starlink-34562	2025 Jul  2 	2025 Jul  2	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     474	     476	 53.16 	-
@@ -23289,9 +23289,9 @@ S65152    	2025-171W	Kuiper-000xx	2025 Aug 11 	2025 Aug  8	*	*	-	Kuiper	4 0	P	M	
 S65153    	2025-171X	Kuiper-000xx	2025 Aug 11 	2025 Aug  8	*	*	-	Kuiper	4 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     629	     629	 51.90 	-
 S65154    	2025-171Y	Kuiper-000xx	2025 Aug 11 	2025 Aug  8	*	*	-	Kuiper	4 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     629	     629	 51.90 	-
 S65155    	2025-171Z	Kuiper-000xx	2025 Aug 11 	2025 Aug  8	*	*	-	Kuiper	4 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     629	     629	 51.90 	-
-S65156    	2022-144P	USA 551	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
-S65157    	2022-144Q	USA 552	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
-S65158    	2022-144R	USA 553	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65156    	2022-144P	USA 551	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65157    	2022-144Q	USA 552	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65158    	2022-144R	USA 553	2022 Nov  1 	2025 Aug	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S65159    	2025-172A	METOP-SG A1	2025 Aug 13 	2025 Aug 13	*	*	-	METOP	-	-	-	C	MET	S	-	-	I-EUM	ST/SG/SER.E/1298	  101.4 	     809	     826	 98.7 	2025 Aug 15 	     807	     818	 98.71 	-
 S65160    	2025-173A	NTS 3	2025 Aug 13 	2025 Aug 13	*	*	-	STP2	-	-	M	D	NAV	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	   35671	   35678	  3.36 	-
 S65161    	2025-173B	USA 554	2025 Aug 13 	2025 Aug 13	*	*	-	LDPE	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	2025 Dec 24 	   36115	   36191	  2.85 	-
@@ -23763,8 +23763,8 @@ S65646    	2025-210AA	Starlink-35183	2025 Sep 18 	2025 Sep 18	*	*	-	Starlink 2MO
 S65647    	2025-210AB	Starlink-35202	2025 Sep 18 	2025 Sep 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     462	     463	 53.16 	-
 S65648    	2025-210AC	Starlink-34868	2025 Sep 18 	2025 Sep 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S65649    	2025-210AD	Starlink-35079	2025 Sep 18 	2025 Sep 18	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     474	     476	 53.16 	-
-S65650    	2022-144S	USA 556	2022 Nov  1 	2025 Sep	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
-S65651    	2022-144T	USA 557	2022 Nov  1 	2025 Sep	*	*	-	USSF GEO Patrol	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65650    	2022-144S	USA 556	2022 Nov  1 	2025 Sep	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65651    	2022-144T	USA 557	2022 Nov  1 	2025 Sep	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S65652    	2025-211A	Starlink-35328	2025 Sep 19 	2025 Sep 19	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.28 	-
 S65653    	2025-211B	Starlink-34210	2025 Sep 19 	2025 Sep 19	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.28 	-
 S65654    	2025-211C	Starlink-35227	2025 Sep 19 	2025 Sep 19	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.28 	-
@@ -23837,7 +23837,7 @@ S65720    	2025-214J	Geely Xingzuo 06 zu 08	2025 Sep 24 	2025 Sep 24	*	*	-	GeeSp
 S65721    	2025-214K	Geely Xingzuo 06 zu 09	2025 Sep 24 	2025 Sep 24	*	*	-	GeeSpace	-	-	M	B	NAV	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	     612	     624	 49.98 	-
 S65722    	2025-214L	Geely Xingzuo 06 zu 10	2025 Sep 24 	2025 Sep 24	*	*	-	GeeSpace	-	-	M	B	NAV	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	     610	     626	 49.99 	-
 S65723    	2025-214M	Geely Xingzuo 06 zu 11	2025 Sep 24 	2025 Sep 24	*	*	-	GeeSpace	-	-	M	B	NAV	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	     611	     625	 49.98 	-
-S65724    	2024-134H	USA 566	2024 Jul 30 	2025 Oct  1	*	*	-	USSF GEO Patrol	-	-	M	D	EW*	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S65724    	2024-134H	USA 566	2024 Jul 30 	2025 Oct  1	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S65725    	2025-215A	IMAP	2025 Sep 24 	2025 Sep 24	*	*	-	SOLTP	-	P	M	C	SCI	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S65726    	2025-215B	SWFO-L1	2025 Sep 24 	2025 Sep 24	*	*	-	Triana	-	P	M	C	SCI	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S65727    	2025-215C	Carruthers Geocorona Obs	2025 Sep 24 	2025 Sep 24	*	*	-	SOLTP	-	P	M	C	SCI	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
@@ -24242,7 +24242,7 @@ S66140    	2025-237AC	Starlink-35625	2025 Oct 22 	2025 Oct 22	*	*	-	Starlink 2MO
 S66141    	2025-237AD	Starlink-35603	2025 Oct 22 	2025 Oct 22	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S66142    	2025-238A	Tongxin Jishu Shiyan 20	2025 Oct 23 	2025 Oct 23	*	*	-	TJS11	-	P	M	D	SIG	S	-	-	[CN]	-	-	-	-	-	2026 Aug  7 	   35769	   35802	  5.36 	-
 S66144    	2025-239A	Spainsat NG-2	2025 Oct 24 	2025 Oct 24	2025 Nov 28	2025 Dec?	-	Hisdesat	-	P	M	D	COM	S	-	-	[E]	-	-	-	-	-	2025 Dec 14 	    3958	   69520	 15.93 	-
-S66145    	2024-134J	USA 567	2024 Jul 30 	2025 Oct 20?	*	*	-	USSF GEO Patrol	-	-	M	D	EW*	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S66145    	2024-134J	USA 567	2024 Jul 30 	2025 Oct 20?	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S66146    	2025-240A	Starlink-35318	2025 Oct 25 	2025 Oct 25	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S66147    	2025-240B	Starlink-33948	2025 Oct 25 	2025 Oct 25	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S66148    	2025-240C	Starlink-35081	2025 Oct 25 	2025 Oct 25	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
@@ -24349,7 +24349,7 @@ S66250    	2025-245S	Starlink-35338	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO 
 S66251    	2025-245T	Starlink-35485	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     469	     471	 53.16 	-
 S66252    	2025-245U	Starlink-35483	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     474	     475	 53.16 	-
 S66253    	2025-245V	Starlink-35486	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     470	     471	 53.16 	-
-S66254    	2025-245W	Starlink-35488	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 7	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     469	     471	 53.16 	-
+S66254    	2025-245W	Starlink-35488	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     469	     471	 53.16 	-
 S66255    	2025-245X	Starlink-35616	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 53.16 	-
 S66256    	2025-245Y	Starlink-35619	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     465	 53.16 	-
 S66257    	2025-245Z	Starlink-35615	2025 Oct 29 	2025 Oct 29	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     474	     475	 53.16 	-
@@ -24634,8 +24634,8 @@ S66545    	2025-266A	Shi Jian 30A	2025 Nov 19 	2025 Nov 19	*	*	-	SJ30	-	-	M	D	TE
 S66546    	2025-266B	Shi Jian 30B	2025 Nov 19 	2025 Nov 19	*	*	-	SJ30	-	-	M	D	TECH	S	-	-	[CN]	-	-	-	-	-	2026 Aug  8 	     514	     523	 51.80 	-
 S66547    	2025-266C	Shi Jian 30C	2025 Nov 19 	2025 Nov 19	*	*	-	SJ30	-	-	M	D	TECH	S	-	-	[CN]	-	-	-	-	-	2026 Aug  8 	     513	     523	 51.80 	-
 S66549    	2025-277A	Shi Jian 28	2025 Nov 30 	2025 Nov 30	*	*	-	SJ28	-	-	-	C	TECH	S	-	-	[CN]	-	-	-	-	-	2025 Dec 11 	   35783	   35789	  5.02 	-
-S66551    	2024-134K	USA 568	2024 Jul 30 	2025 Nov 30?	*	*	-	USSF GEO Patrol	-	-	M	D	EW*	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
-S66552    	2024-134L	USA 569	2024 Jul 30 	2025 Nov 30?	*	*	-	USSF GEO Patrol	-	-	M	D	EW*	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S66551    	2024-134K	USA 568	2024 Jul 30 	2025 Nov 30?	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S66552    	2024-134L	USA 569	2024 Jul 30 	2025 Nov 30?	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S66554    	2025-267A	Global-33	2025 Nov 20 	2025 Nov 20	*	*	-	BlackSky	-	P	-	B	IMG	S	-	-	[US]	-	-	-	-	-	2025 Nov 25 	     468	     477	 42.02 	-
 S66557    	2025-268A	Starlink 35699	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     484	 43.00 	-
 S66558    	2025-268B	Starlink 35695	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     481	     484	 43.00 	-
@@ -25526,7 +25526,7 @@ S67476    	2026-010A	Tianqi Xingzuo 1-38	2026 Jan 15 	2026 Jan 15	*	*	-	Tianqi	-
 S67477    	2026-010B	Tianqi Xingzuo 1-39	2026 Jan 15 	2026 Jan 15	*	*	-	Tianqi	-	-	-	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Jan 20 	     836	     852	 44.98 	-
 S67478    	2026-010C	Tianqi Xingzuo 1-40	2026 Jan 15 	2026 Jan 15	*	*	-	Tianqi	-	-	-	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Jan 20 	     835	     852	 44.98 	-
 S67479    	2026-010D	Tianqi Xingzuo 1-41	2026 Jan 15 	2026 Jan 15	*	*	-	Tianqi	-	-	-	B	COM	S	-	-	[CN]	-	-	-	-	-	2026 Jan 20 	     835	     852	 44.98 	-
-S67480    	2025-173E	USA 571	2025 Aug 13 	2026 Jan 16	*	*	-	USSF GEO Patrol	-	-	M	D	EW*	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
+S67480    	2025-173E	USA 571	2025 Aug 13 	2026 Jan 16	*	*	-	USSF GEO Patrol	-	P	M	D	WEAPON?	S	-	-	[US]	-	-	-	-	-	-	       0	       0	  0.00 	-
 S67482    	2025-313BE	TriSat-4	2025 Dec 28 	2025 Dec 28	2026 Jul?	2026 Jul?	-	OKB5P	-	-	-	B	TECH	S	-	-	RU	ST/SG/SER.E/1326	   94.7 	     494	     509	 97.4 	2026 Mar 11 	     469	     479	 97.40 	-
 S67483    	2025-276ED	ION Stellar Stephanus	2025 Nov 28 	2025 Nov 28	*	*	-	DORBIT	-	P	M	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Aug  7 	     567	     579	 97.52 	-
 S67484    	2026-011A	USA 572	2026 Jan 17 	2026 Jan 17	*	*	-	NRO Star C	-	P	M	D	IMG/SIG?	S	-	-	[US]	-	-	-	-	-	2026 Jul 28 	     575	     578	 70.02 	-
@@ -26417,7 +26417,7 @@ S68401    	2026-063X	Starlink 37175	2026 Mar 26 	2026 Mar 26	*	*	-	Starlink 2MO 
 S68402    	2026-063Y	Starlink 36360	2026 Mar 26 	2026 Mar 26	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.29 	-
 S68403    	2026-063Z	Starlink 37218	2026 Mar 26 	2026 Mar 26	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.28 	-
 S68404    	2026-063AA	Starlink 37188	2026 Mar 26 	2026 Mar 26	*	*	-	Starlink 2MO S4	11 2	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     464	     466	 97.28 	-
-S68405    	2026-064A	Shiyan 33	2026 Mar 27 	2026 Mar 27	*	*	-	SW33	-	-	M	D	WEAPON	S	-	-	[CN]	-	-	-	-	-	2026 Mar 30 	     484	     505	 97.47 	-
+S68405    	2026-064A	Shiyan 33	2026 Mar 27 	2026 Mar 27	*	*	-	SW33	-	-	M	D	WEAPON?	S	-	-	[CN]	-	-	-	-	-	2026 Mar 30 	     484	     505	 97.47 	-
 S68408    	2026-065A	Celeste IOD-1	2026 Mar 28 	2026 Mar 28	*	*	-	Celeste	-	P	-	C	NAV	S	-	-	[I-ESA]	-	-	-	-	-	2026 Mar 30 	     500	     521	 97.41 	-
 S68409    	2026-065B	Celeste IOD-2	2026 Mar 28 	2026 Mar 28	*	*	-	Celeste	-	P	-	C	NAV	S	-	-	[I-ESA]	-	-	-	-	-	2026 Mar 30 	     502	     519	 97.41 	-
 S68412    	2026-066A	Bai Xiang	2026 Mar 30 	2026 Mar 30	*	*	-	Qingzhou	-	-	-	B	SS	S	-	-	[CN]	-	-	-	-	-	2026 Apr  2 	     584	     621	 84.96 	-
@@ -26445,7 +26445,7 @@ S68434    	2026-067U	Vireon-1	2026 Mar 30 	2026 Mar 30	*	*	-	Vireon	-	-	-	B	IMG	
 S68435    	2026-067V	ION SCV Astounding Alexan	2026 Mar 30 	2026 Mar 30	*	*	-	DORBIT	-	P	M	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Aug  7 	     500	     511	 97.46 	-
 S68436    	2026-067W	Hawk 14B	2026 Mar 30 	2026 Mar 30	*	*	-	H360	1	P	M	B	SIG	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     508	     511	 97.46 	-
 S68437    	2026-067X	Aiglonsat-1	2026 Mar 30 	2026 Mar 30	*	*	-	Aiglon	-	-	-	A	TECH	S	-	-	[CH]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
-S68438    	2026-067Y	Dream Big 5	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     519	 97.45 	-
+S68438    	2026-067Y	Decimalsat-1	2026 Mar 30 	2026 Mar 30	*	*	-	Ocullo	-	-	-	B	TECH	S	-	-	[MY]	-	-	-	-	-	2026 Apr 14 	     509	     512	 97.45 	-
 S68439    	2026-067Z	Ghost Rider	2026 Mar 30 	2026 Mar 30	*	*	-	Sandia	-	-	-	D	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     512	 97.45 	-
 S68440    	2026-067AA	Harbinger	2026 Mar 30 	2026 Mar 30	*	*	-	UTU	-	-	-	A	IMG	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
 S68441    	2026-067AB	Hawk 14C	2026 Mar 30 	2026 Mar 30	*	*	-	H360	1	P	M	B	SIG	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     509	     510	 97.45 	-
@@ -26464,7 +26464,7 @@ S68453    	2026-067AP	IRIDE-MS1-Eaglet-2-11	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	
 S68454    	2026-067AQ	AISSAT-4	2026 Mar 30 	2026 Mar 30	*	*	-	NORSAT	-	-	-	C	COM	S	-	-	[N]	-	-	-	-	-	2026 Apr 14 	     512	     517	 97.45 	-
 S68455    	2026-067AR	Dream Big 1	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
 S68456    	2026-067AS	Parus-6U1	2026 Mar 30 	2026 Mar 30	*	*	-	TASA Cube	-	-	-	C	TECH	S	-	-	[TW]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
-S68457    	2026-067AT	Decimalsat-1	2026 Mar 30 	2026 Mar 30	*	*	-	Ocullo	-	-	-	B	TECH	S	-	-	[MY]	-	-	-	-	-	2026 Apr 14 	     509	     512	 97.45 	-
+S68457    	2026-067AT	Dream Big 5	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     519	 97.45 	-
 S68458    	2026-067AU	SAL-E	2026 Mar 30 	2026 Mar 30	*	*	-	CP	-	-	-	A	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.44 	-
 S68459    	2026-067AV	Dream Big 6	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
 S68460    	2026-067AW	COSMO	2026 Mar 30 	2026 Mar 30	*	*	-	UCO	-	-	-	A	SCI	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.44 	-
