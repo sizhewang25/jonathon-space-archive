@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 24 1114:06
+# Updated 2026 Dec 24 2353:28
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -28196,6 +28196,9 @@
 2025-F09  	2025 Dec 23 0113	2025-F09	PXA         	Spaceward	Spaceward	F01791    	INNOSP	KR	HANBIT-NANO	1	-	ALCA	HAN	-	-	INNOSP	KR	OF  	Wire
 2025-308 	2025 Dec 23 0200	2025-308A	P AD        	Dummy CZ-12A payload	-	S67231    	SAST	CN	Chang Zheng 12A	Y1	-	JQ	LC-CZ12A	-	-	SAST	CN	OS  	nasaspaceflight.com
 2025-309 	2025 Dec 24 0325:30	2025-309A	P           	SpaceMobile-006	BlueBird SM006	S67232    	ASTS	US	LVM3	LVM3-M6	-	SHAR	SLP	-	-	NSIL	IN	OS  	Wire
+2026-294 	2025 Dec 24 1427	2026-294A	P           	Yaogan 51 hao 01 xing	YG-51-01	S101780   	ZLZB?	CN	Chang Zheng 2C	-	-	XSC	LC3	-	-	CALT	CN	OS  	nasaspaceflight.com
+2026-294 	2025 Dec 24 1427	2026-294B	P           	Yaogan 51 hao 02 xing	YG-51-02	S101781   	ZLZB?	CN	Chang Zheng 2C	-	-	XSC	LC3	-	-	CALT	CN	OS  	nasaspaceflight.com
+2026-294 	2025 Dec 24 1427	2026-294C	P           	Yaogan 51 hao 03 xing	YG-51-03	S101782   	ZLZB?	CN	Chang Zheng 2C	-	-	XSC	LC3	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-310 	2025 Dec 25 1411	2025-310A	P           	Obzor-R No. 1	Obzor-R No. 1	S67234    	ROSK	RU	Soyuz-2-1A	-	-	GIK-1	LC43/4?	-	-	VVKO	RU	OS  	spaceflightnow.com
 2025-311 	2025 Dec 25 2326	2025-311A	P      O  M 	WHDW 17-01	Xingwang Digui 17-01	S67236    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com
 2025-311 	2025 Dec 25 2326	2025-311B	P      O  M 	WHDW 17-02	Xingwang Digui 17-02	S67237    	ZXW	CN	Chang Zheng 8A	Y6	-	HCSLS	LC1	-	-	CALT	CN	OS  	nasaspaceflight.com

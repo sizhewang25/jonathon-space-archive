@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 24 1115:35
+# Updated 2026 Dec 24 2354:56
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -14214,7 +14214,7 @@ S53462    	1998-067UB	HSU-SAT1	2022 Jul 15 	2023 Mar	2023 Feb?	2023 Feb?	-	HSU	-
 S53463    	1998-067UC	FUTABA	2022 Jul 15 	2022 Aug 12	2023 Feb?	2023 Feb?	-	Kyutech	-	-	-	A	TECH	S	-	-	J	ST/SG/SER.E/1132	   92.8 	     408	     419	 51.6 	2022 Aug 14 	     408	     419	 51.64 	-
 S53464    	1998-067UD	TUMnanosat	2022 Jul 15 	2022 Aug 12	2023 Jan?	2023 Jan?	-	TU Moldova	-	-	-	A	TECH	S	-	-	MD	A/AC.105/INF.455	   92.7 	     408	     410	 51.6 	2022 Aug 14 	     408	     418	 51.64 	-
 S53465    	2022-099A	Starlink-4415	2022 Aug 12 	2023 Mar  1	*	*	-	Starlink 1.5 G3	3 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.5 	     539	     542	 97.7 	2026 Aug  7 	     464	     466	 97.28 	-
-S53466    	2022-099B	Starlink-4398	2022 Aug 12 	2023 Mar  1	*	*	-	Starlink 1.5 G3	3 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.7 	     550	     552	 97.7 	2026 Aug  7 	     454	     455	 97.57 	-
+S53466    	2022-099B	Starlink-4398	2022 Aug 12 	2023 Mar  1	2026 Mar 11	2026 Dec  5?	-	Starlink 1.5 G3	3 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.7 	     550	     552	 97.7 	2026 Aug  7 	     454	     455	 97.57 	-
 S53467    	2022-099C	Starlink-4394	2022 Aug 12 	2023 Mar  1	2026 Mar 23	2026 Oct 25?	-	Starlink 1.5 G3	3 2	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.7 	     550	     552	 97.7 	2026 Aug  7 	     420	     423	 97.60 	-
 S53468    	2022-099D	Starlink-4400	2022 Aug 12 	2023 Mar  1	*	*	-	Starlink 1.5 G3	3 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.7 	     549	     553	 97.7 	2026 Aug  7 	     548	     550	 97.28 	-
 S53469    	2022-099E	Starlink-4399	2022 Aug 12 	2023 Mar  1	*	*	-	Starlink 1.5 G3	3 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1080	   95.7 	     550	     552	 97.7 	2026 Aug  7 	     464	     466	 97.29 	-
