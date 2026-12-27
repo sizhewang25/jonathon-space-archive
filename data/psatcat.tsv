@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 24 2354:56
+# Updated 2026 Dec 26 2302:37
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -21684,7 +21684,7 @@ S63381    	2025-063U	Starlink-33643	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO 
 S63382    	2025-063V	Starlink-33633	2025 Mar 26 	2025 Mar 26	2025 Dec 31?	2026 Mar 22?	-	Starlink 2MO S1	7 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Mar 24 	     311	     331	 53.15 	-
 S63383    	2025-063W	Starlink-33748	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63384    	2025-063X	Starlink-33658	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     419	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
-S63385    	2025-063Y	Starlink-33616	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
+S63385    	2025-063Y	Starlink-33616	2025 Mar 26 	2025 Mar 26	2026 Nov 26	2026 Dec 20?	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63386    	2025-063Z	Starlink-33571	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   93.5 	     443	     445	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63387    	2025-063AA	Starlink-33533	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S63388    	2025-063AB	Starlink-33629	2025 Mar 26 	2025 Mar 26	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1290	   92.9 	     418	     420	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -24656,7 +24656,7 @@ S66572    	2025-268R	Starlink 35870	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO 
 S66573    	2025-268S	Starlink 35650	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     484	 43.00 	-
 S66574    	2025-268T	Starlink 35812	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     484	 43.00 	-
 S66575    	2025-268U	Starlink 35810	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
-S66576    	2025-268V	Starlink 35814	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
+S66576    	2025-268V	Starlink 35814	2025 Nov 21 	2025 Nov 21	2026 Dec  1	2026 Dec 19?	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
 S66577    	2025-268W	Starlink 35815	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
 S66578    	2025-268X	Starlink 35743	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     483	 43.00 	-
 S66579    	2025-268Y	Starlink 35868	2025 Nov 21 	2025 Nov 21	*	*	-	Starlink 2MO S2	6 0	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     482	     484	 43.00 	-
