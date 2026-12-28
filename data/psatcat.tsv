@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 26 2302:37
+# Updated 2026 Dec 28 0018:45
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -12285,7 +12285,7 @@ S49161    	2021-082AH	Starlink-3080	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 
 S49162    	2021-082AJ	Starlink-3082	2021 Sep 14 	2023 Mar  1	2024 Aug 29	2024 Oct 14	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2024 Oct 16 	     295	     301	 69.99 	-
 S49163    	2021-082AK	Starlink-3088	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     571	     577	 70.00 	-
 S49164    	2021-082AL	Starlink-3106	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
-S49165    	2021-082AM	Starlink-3052	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
+S49165    	2021-082AM	Starlink-3052	2021 Sep 14 	2023 Mar  1	2026 Sep 13	2026 Dec 10?	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S49166    	2021-082AN	Starlink-3089	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     571	     577	 70.00 	-
 S49167    	2021-082AP	Starlink-3054	2021 Sep 14 	2023 Mar  1	*	*	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S49168    	2021-082AQ	Starlink-3101	2021 Sep 14 	2023 Mar  1	2025 Feb  6	2025 Apr  4?	-	Starlink 1.5 G2	2 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1031	   91.7 	     357	     362	 70.0 	2025 Apr  6 	     249	     255	 70.00 	-
@@ -20393,7 +20393,7 @@ S61978    	2024-210V	Starlink-32606	2024 Nov 14 	2024 Nov 14	*	*	-	Starlink 2M S
 S61979    	2024-210W	Starlink-32578	2024 Nov 14 	2024 Nov 14	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     414	     416	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
 S61980    	2024-210X	Starlink-32517	2024 Nov 14 	2024 Nov 14	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     414	     416	 43.0 	2026 Aug  7 	     481	     484	 43.00 	-
 S61981    	2024-210Y	Starlink-32522	2024 Nov 14 	2024 Nov 14	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     414	     416	 43.0 	2026 Aug  7 	     482	     484	 43.00 	-
-S61982    	2024-210Z	Starlink-32560	2024 Nov 14 	2024 Nov 14	*	*	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     414	     416	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
+S61982    	2024-210Z	Starlink-32560	2024 Nov 14 	2024 Nov 14	2026 Nov 25	2026 Dec 22?	-	Starlink 2M S2	6 0	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   92.9 	     414	     416	 43.0 	2026 Aug  7 	     482	     483	 43.00 	-
 S61983    	2024-211A	Tianzhou-8	2024 Nov 15 	2025 Jul  8	2025 Jul  8	2025 Jul  8 2246?	-	Tianzhou	-	P	M	C	SS	S	-	-	[CN]	-	-	-	-	-	2025 Jul 25 	     391	     400	 41.46 	-
 S62006    	2024-212A	ADS-01	2024 Nov 17 	2024 Nov 17	*	*	-	Optus	-	P	M	D	COM	S	-	-	AU	ST/SG/SER.E/1275	 1436.0 	   35786	   35786	  0.0 	2026 Aug  7 	   35777	   35796	  0.04 	-
 S62008    	2024-213A	Starlink-11433	2024 Nov 18 	2024 Nov 18	*	*	-	Starlink 2M D1	8 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1242	   91.3 	     339	     340	 53.2 	2026 Aug  7 	     359	     360	 53.16 	-
