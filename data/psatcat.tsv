@@ -1,5 +1,5 @@
 #JCAT	Piece	Name	LDate	TLast	TOp	TDate	TF	Program	Plane	Att	Mvr	Class	Category	Result	Control	Discipline	UNState	UNReg	UNPeriod	UNPerigee	UNApogee	UNInc	DispEpoch	DispPeri	DispApo	DispInc	Comment
-# Updated 2026 Dec 28 0018:45
+# Updated 2026 Dec 29 1016:18
 S00002    	1957 ALP 2	First Sputnik	1957 Oct  4 	1957 Oct 27	1957 Oct 27	1957 Oct 27	-	Sputnik	-	-	-	C	TECH	S	-	ENV*	SU	A/AC.105/INF.002	-	     227	     947	 65.1 	-	       0	       0	  0.00 	First Earth satellite
 S00003    	1957 BET 1	Second Sputnik	1957 Nov  3 	1957 Nov  9	1957 Nov  9	1957 Nov  9	-	Sputnik	-	-	-	C	BIO	S	-	BIO	SU	A/AC.105/INF.002	-	     225	    1671	 65.3 	-	       0	       0	  0.00 	First animal payload
 S00004    	1958 ALP	Explorer 1	1958 Feb  1 	1958 Apr  1	1958 Apr  1	1958 Apr  1	-	Explorer ABMA	-	-	-	C	SCI	S	JPL	P*	US	A/AC.105/INF.001	-	-	-	-	-	       0	       0	  0.00 	Discovered trapped radiation
@@ -9900,7 +9900,7 @@ S45415    	2020-019BH	Starlink 1316	2020 Mar 18 	2023 Mar  1	*	*	-	Starlink 1.0	
 S45416    	2020-019BJ	Starlink 1318	2020 Mar 18 	2025 Sep  1	2025 Jun 30	2025 Sep  1?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   92.1 	     379	     381	 53.0 	2025 Sep  3 	     403	     405	 53.05 	-
 S45417    	2020-019BK	Starlink 1286	2020 Mar 18 	2023 Mar  1	2025 Oct 19	2026 May 21?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   93.6 	     443	     453	 53.0 	2026 Aug  7 	     350	     358	 53.04 	-
 S45418    	2020-019BL	Starlink 1299	2020 Mar 18 	2020 Jul  1	2020 Jul  6?	2020 Jul  6?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   93.3 	     435	     436	 53.0 	2020 Jul  8 	     568	     570	 53.00 	-
-S45419    	2020-019BM	Starlink 1308	2020 Mar 18 	2023 Mar  1	*	*	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   93.8 	     456	     461	 53.0 	2026 Aug  7 	     351	     356	 53.04 	-
+S45419    	2020-019BM	Starlink 1308	2020 Mar 18 	2023 Mar  1	2026 Jan  4	2026 Oct 25?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/942	   93.8 	     456	     461	 53.0 	2026 Aug  7 	     351	     356	 53.04 	-
 S45424    	2020-020A	OWLID 00056 / SL0066	2020 Mar 21 	2023 Mar  1	*	*	-	OneWeb	1 2	-	M	B	COM	S	-	-	UK	ST/SG/SER.E/937	  110.0 	    1212	    1229	 87.4 	2026 Aug  7 	    1216	    1219	 87.89 	-
 S45425    	2020-020B	OWLID 00057 / SL0067	2020 Mar 21 	2023 Mar  1	*	*	-	OneWeb	1 2	-	M	B	COM	S	-	-	UK	ST/SG/SER.E/937	  110.0 	    1212	    1229	 87.4 	2026 Aug  7 	    1216	    1218	 87.89 	-
 S45426    	2020-020C	OWLID 00060 / SL0080	2020 Mar 21 	2023 Mar  1	*	*	-	OneWeb	1 2	-	M	B	COM	S	-	-	UK	ST/SG/SER.E/937	  110.0 	    1212	    1229	 87.4 	2026 Aug  7 	    1216	    1219	 87.89 	-
@@ -10060,7 +10060,7 @@ S45693    	2020-035AN	Starlink 1417	2020 Jun  4 	2023 Mar  1	*	*	-	Starlink 1.0	
 S45694    	2020-035AP	Starlink 1419	2020 Jun  4 	2022 Jul 23	2022 Jul 23	2022 Aug 10	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     363	     367	 53.0 	2022 Aug 12 	     544	     547	 53.05 	-
 S45695    	2020-035AQ	Starlink 1420	2020 Jun  4 	2023 Mar  1	2026 Jan 11	2026 Jun 21?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     364	     368	 53.0 	2026 Aug  7 	     331	     337	 53.04 	-
 S45696    	2020-035AR	Starlink 1422	2020 Jun  4 	2023 Mar  1	*	*	-	Starlink 1.0	1 3	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     363	     367	 53.0 	2026 Aug  7 	     438	     440	 53.15 	-
-S45697    	2020-035AS	Starlink 1351	2020 Jun  4 	2023 Mar  1	*	*	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     365	     369	 53.0 	2026 Aug  7 	     348	     353	 53.04 	-
+S45697    	2020-035AS	Starlink 1351	2020 Jun  4 	2023 Mar  1	2025 Dec 20	2026 Nov 19?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     365	     369	 53.0 	2026 Aug  7 	     348	     353	 53.04 	-
 S45698    	2020-035AT	Starlink 1370	2020 Jun  4 	2024 Mar  9	2024 Mar  9	2024 Jun 28	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     365	     368	 53.0 	2024 Jun 30 	     311	     312	 53.05 	-
 S45699    	2020-035AU	Starlink 1398	2020 Jun  4 	2023 Mar  1	2025 Apr 10	2025 Nov 30?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     364	     368	 53.0 	2025 Dec  2 	     396	     398	 53.05 	-
 S45700    	2020-035AV	Starlink 1400	2020 Jun  4 	2023 Mar  1	2026 Jan 10	2026 Jun 23?	-	Starlink 1.0	1 1	-	M	B	COM	S	-	-	US	ST/SG/SER.E/951	   91.9 	     364	     368	 53.0 	2026 Aug  7 	     332	     337	 53.04 	-
@@ -11152,7 +11152,7 @@ S47646    	2021-012AC	Starlink-2028	2021 Feb 16 	2023 Mar  1	2024 Nov 13	2024 De
 S47647    	2021-012AD	Starlink-2030	2021 Feb 16 	2023 Mar  1	2025 Mar 28	2025 Jun 25?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   91.5 	     348	     350	 53.1 	2025 Jun 27 	     245	     248	 53.05 	-
 S47648    	2021-012AE	Starlink-2031	2021 Feb 16 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   90.8 	     307	     318	 53.1 	2026 Aug  7 	     469	     471	 53.16 	-
 S47649    	2021-012AF	Starlink-2032	2021 Feb 16 	2023 Mar  1	2025 Oct 18	2026 Jan 25?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   90.8 	     311	     313	 53.1 	2026 Jan 27 	     405	     406	 53.05 	-
-S47650    	2021-012AG	Starlink-2033	2021 Feb 16 	2023 Mar  1	*	*	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   90.8 	     311	     313	 53.1 	2026 Aug  7 	     399	     402	 53.16 	-
+S47650    	2021-012AG	Starlink-2033	2021 Feb 16 	2023 Mar  1	2026 Feb 14	2026 Oct  6?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   90.8 	     311	     313	 53.1 	2026 Aug  7 	     399	     402	 53.16 	-
 S47651    	2021-012AH	Starlink-2035	2021 Feb 16 	2023 Mar  1	2025 Jan  8	2025 Mar 14?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   91.5 	     348	     350	 53.1 	2025 Mar 16 	     300	     304	 53.05 	-
 S47652    	2021-012AJ	Starlink-2036	2021 Feb 16 	2023 Mar  1	2026 Jan 15	2026 Jul 12?	-	Starlink 1.0V2	1 3	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   91.5 	     348	     350	 53.1 	2026 Aug  8 	     284	     296	 53.16 	-
 S47653    	2021-012AK	Starlink-2037	2021 Feb 16 	2023 Mar  1	2024 Nov  5	2025 Jan  5?	-	Starlink 1.0V2	1 1	P	M	B	COM	S	-	-	US	ST/SG/SER.E/983	   90.8 	     312	     314	 53.1 	2025 Jan  7 	     294	     297	 53.05 	-
@@ -13977,7 +13977,7 @@ S53164    	2022-083AJ	Starlink-4116	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 
 S53165    	2022-083AK	Starlink-4090	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     351	 53.2 	2026 Aug  7 	     538	     540	 53.16 	-
 S53166    	2022-083AL	Starlink-4110	2022 Jul 17 	2023 Mar  1	2026 Mar 21	2026 Oct  8?	-	Starlink 1.5 G4	4 5	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     352	 53.2 	2026 Aug  7 	     485	     487	 53.22 	-
 S53167    	2022-083AM	Starlink-3683	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     352	 53.2 	2026 Aug  7 	     531	     531	 53.16 	-
-S53168    	2022-083AN	Starlink-4105	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     352	 53.2 	2026 Aug  7 	     528	     529	 53.16 	-
+S53168    	2022-083AN	Starlink-4105	2022 Jul 17 	2023 Mar  1	2026 Aug  5	2026 Dec 13?	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     352	 53.2 	2026 Aug  7 	     528	     529	 53.16 	-
 S53169    	2022-083AP	Starlink-4117	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 5	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     347	     352	 53.2 	2026 Aug  7 	     469	     471	 53.16 	-
 S53170    	2022-083AQ	Starlink-4095	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 6	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     352	 53.2 	2026 Aug  7 	     538	     540	 53.16 	-
 S53171    	2022-083AR	Starlink-4052	2022 Jul 17 	2023 Mar  1	*	*	-	Starlink 1.5 G4	4 7	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1079	   91.5 	     348	     351	 53.2 	2026 Aug  7 	     458	     460	 53.16 	-
@@ -18640,7 +18640,7 @@ S59384    	2024-062L	Starlink-31715	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S
 S59385    	2024-062M	Starlink-31717	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     447	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S59386    	2024-062N	Starlink-31688	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
 S59387    	2024-062P	Starlink-31714	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.3 	     437	     439	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
-S59388    	2024-062Q	Starlink-31643	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
+S59388    	2024-062Q	Starlink-31643	2024 Apr  2 	2024 Apr  2	2026 Nov 24	2026 Dec 25?	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S59389    	2024-062R	Starlink-31647	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     462	     463	 53.16 	-
 S59390    	2024-062S	Starlink-31649	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.3 	     437	     439	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
 S59391    	2024-062T	Starlink-31644	2024 Apr  2 	2024 Apr  2	*	*	-	Starlink 2M S1	7 8	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1214	   93.5 	     446	     448	 53.2 	2026 Aug  7 	     461	     463	 53.16 	-
@@ -22622,7 +22622,7 @@ S64354    	2025-126L	Starlink-34473	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO 
 S64355    	2025-126M	Starlink-34270	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     441	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S64356    	2025-126N	Starlink-34397	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     440	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
 S64357    	2025-126P	Starlink-34454	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     441	 70.0 	2026 Aug  7 	     570	     574	 70.00 	-
-S64358    	2025-126Q	Starlink-34436	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     441	 70.0 	2026 Aug  7 	     570	     573	 70.00 	-
+S64358    	2025-126Q	Starlink-34436	2025 Jun 13 	2025 Jun 13	2026 Aug 31	2026 Dec 21?	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     441	 70.0 	2026 Aug  7 	     570	     573	 70.00 	-
 S64359    	2025-126R	Starlink-34291	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.2 	     429	     434	 70.0 	2026 Aug  7 	     570	     573	 70.00 	-
 S64360    	2025-126S	Starlink-34458	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     441	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
 S64361    	2025-126T	Starlink-34243	2025 Jun 13 	2025 Jun 13	*	*	-	Starlink 2MO S3	10 4	P	M	B	COM	S	-	-	US	ST/SG/SER.E/1302	   93.3 	     436	     440	 70.0 	2026 Aug  7 	     569	     574	 70.00 	-
@@ -22810,26 +22810,26 @@ S64564    	2025-135AN	Time Flies	2025 Jun 23 	2025 Jun 23	*	*	-	TrustPoint	-	-	-
 S64565    	2025-135AP	Shaggy	2025 Jun 23 	2025 Jun 23	*	*	-	Hubble Net	-	-	-	B	COM	S	-	-	[US]	-	-	-	-	-	2025 Jul 17 	     592	     595	 97.75 	-
 S64566    	2025-135AQ	ARVAKER 3	2025 Jun 23 	2025 Jun 23	*	*	-	Space Norway	-	-	-	B	SIG	S	-	-	[N]	-	-	-	-	-	2025 Jul 17 	     592	     594	 97.75 	-
 S64567    	2025-135AR	ARVAKER 2	2025 Jun 23 	2025 Jun 23	*	*	-	Space Norway	-	-	-	B	SIG	S	-	-	[N]	-	-	-	-	-	2025 Jul 17 	     592	     594	 97.75 	-
-S64568    	2025-135AS	IRIDE-MS2-HEO-3	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     592	     595	 97.75 	-
-S64569    	2025-135AT	IRIDE-MS2-HEO-2	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     592	     594	 97.75 	-
+S64568    	2025-135AS	IRIDE-MS2-HEO-3	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     592	     595	 97.75 	-
+S64569    	2025-135AT	IRIDE-MS2-HEO-2	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     592	     594	 97.75 	-
 S64570    	2025-135AU	ICEYE-X54	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[NL]	-	-	-	-	-	2025 Jul 17 	     591	     594	 97.75 	-
-S64571    	2025-135AV	IRIDE-MS2-HEO-5	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     591	     595	 97.75 	-
+S64571    	2025-135AV	IRIDE-MS2-HEO-5	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     591	     595	 97.75 	-
 S64572    	2025-135AW	ICEYE-X52	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[FI]	-	-	-	-	-	2025 Jul 17 	     591	     594	 97.75 	-
 S64573    	2025-135AX	VanZyl-2	2025 Jun 23 	2025 Jun 23	*	*	-	Muon	-	-	-	B	IMG	S	-	-	[L]	-	-	-	-	-	2025 Jul 17 	     591	     595	 97.75 	-
 S64574    	2025-135AY	ICEYE-X56	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[FI]	-	-	-	-	-	2025 Jul 17 	     591	     594	 97.75 	-
 S64575    	2025-135AZ	ION Charismatic Carlus	2025 Jun 23 	2025 Jun 23	*	*	-	DORBIT	-	P	M	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Aug  7 	     573	     592	 97.78 	-
-S64576    	2025-135BA	IRIDE-MS2-HEO-6	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     590	     595	 97.75 	-
+S64576    	2025-135BA	IRIDE-MS2-HEO-6	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     590	     595	 97.75 	-
 S64577    	2025-135BB	Lyra 1-03	2025 Jun 23 	2025 Jun 23	*	*	-	Sirion	-	-	-	B	COM	S	-	-	[AU]	-	-	-	-	-	2025 Jul 17 	     594	     612	 97.75 	-
 S64578    	2025-135BC	ICEYE-X57	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[US]	-	-	-	-	-	2025 Jul 17 	     589	     594	 97.75 	-
 S64579    	2025-135BD	GRUS-3 Alpha	2025 Jun 23 	2025 Jun 23	*	*	-	AXEL	-	P	-	B	IMG	S	-	-	[J]	-	-	-	-	-	2025 Jul 17 	     589	     595	 97.75 	-
 S64580    	2025-135BE	YAM-10	2025 Jun 23 	2025 Jun 23	*	*	-	LOFT	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2025 Jul 17 	     589	     595	 97.75 	-
 S64581    	2025-135BF	ICEYE-X55	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[FI]	-	-	-	-	-	2025 Jul 17 	     589	     594	 97.75 	-
-S64582    	2025-135BG	IRIDE-MS2-HEO-4	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     595	 97.75 	-
+S64582    	2025-135BG	IRIDE-MS2-HEO-4	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     595	 97.75 	-
 S64583    	2025-135BH	Capella 17	2025 Jun 23 	2025 Jun 23	*	*	-	Capella	-	P	M	B	IMG-R	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     588	     596	 97.77 	-
 S64584    	2025-135BJ	ICEYE-X53	2025 Jun 23 	2025 Jun 23	*	*	-	ICEYE	-	P	-	B	IMG-R	S	-	-	[FI]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
-S64585    	2025-135BK	IRIDE-MS2-HEO-9	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
+S64585    	2025-135BK	IRIDE-MS2-HEO-9	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
 S64586    	2025-135BL	Sejong-2	2025 Jun 23 	2025 Jun 23	*	*	-	Hancom	-	-	-	B	IMG	S	-	-	[KR]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
-S64587    	2025-135BM	IRIDE-MS2-HEO-8	2025 Jun 23 	2025 Jun 23	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
+S64587    	2025-135BM	IRIDE-MS2-HEO-8	2025 Jun 23 	2025 Jun 23	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2025 Jul 17 	     588	     594	 97.75 	-
 S64588    	2025-135BN	BIFROST-DNK	2025 Jun 23 	2025 Jun 23	*	*	-	FMI	-	-	-	D	IMG	S	-	-	DK	ST/SG/SER.E/1296	   96.5 	     577	     600	 97.7 	2025 Jul 17 	     587	     594	 97.75 	-
 S64589    	2025-135BP	Satoro-T3	2025 Jun 23 	2025 Jun 23	*	*	-	Satoro	-	-	-	B	TECH	S	-	-	[TW]	-	-	-	-	-	2025 Jul 17 	     587	     594	 97.75 	-
 S64590    	2025-135BQ	PARUS-T2	2025 Jun 23 	2025 Jun 23	*	*	-	TASA Cube	-	-	-	C	TECH	S	-	-	[J]	-	-	-	-	-	2025 Jul 17 	     586	     595	 97.75 	-
@@ -24771,14 +24771,14 @@ S66691    	2025-276AB	TRYAD 1	2025 Nov 28 	2025 Nov 28	*	*	-	Auburn	-	-	-	A	SCI	
 S66692    	2025-276AC	NewSat-52	2025 Nov 28 	2025 Nov 28	*	*	-	Satelog	1	-	M	B	IMG	S	-	-	UY	ST/SG/SER.E/1329	   94.9 	     510	     527	 97.5 	2026 Aug  7 	     502	     507	 97.42 	-
 S66693    	2025-276AD	AE5RB	2025 Nov 28 	2025 Nov 28	*	*	-	ArkEdge	-	-	-	B	SIG	S	-	-	[J]	-	-	-	-	-	2025 Dec 18 	     511	     515	 97.44 	-
 S66694    	2025-276AE	YAM-9	2025 Nov 28 	2025 Nov 28	*	*	-	LOFT	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2025 Dec 18 	     512	     514	 97.44 	-
-S66695    	2025-276AF	IRIDE-MS1-Eaglet-2-1	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     518	 97.44 	-
-S66696    	2025-276AG	IRIDE-MS1-Eaglet-2-2	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     512	     515	 97.44 	-
-S66697    	2025-276AH	IRIDE-MS1-Eaglet-2-3	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     511	     512	 97.44 	-
-S66698    	2025-276AJ	IRIDE-MS1-Eaglet-2-4	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     512	     515	 97.44 	-
-S66699    	2025-276AK	IRIDE-MS1-Eaglet-2-5	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     511	     516	 97.44 	-
-S66700    	2025-276AL	IRIDE-MS1-Eaglet-2-6	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     510	     512	 97.44 	-
-S66701    	2025-276AM	IRIDE-MS1-Eaglet-2-7	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     512	 97.45 	-
-S66702    	2025-276AN	IRIDE-MS1-Eaglet-2-8	2025 Nov 28 	2025 Nov 28	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     512	 97.45 	-
+S66695    	2025-276AF	IRIDE-MS1-Eaglet-2-1	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     518	 97.44 	-
+S66696    	2025-276AG	IRIDE-MS1-Eaglet-2-2	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     512	     515	 97.44 	-
+S66697    	2025-276AH	IRIDE-MS1-Eaglet-2-3	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     511	     512	 97.44 	-
+S66698    	2025-276AJ	IRIDE-MS1-Eaglet-2-4	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     512	     515	 97.44 	-
+S66699    	2025-276AK	IRIDE-MS1-Eaglet-2-5	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     511	     516	 97.44 	-
+S66700    	2025-276AL	IRIDE-MS1-Eaglet-2-6	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Dec 18 	     510	     512	 97.44 	-
+S66701    	2025-276AM	IRIDE-MS1-Eaglet-2-7	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     512	 97.45 	-
+S66702    	2025-276AN	IRIDE-MS1-Eaglet-2-8	2025 Nov 28 	2025 Nov 28	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2025 Nov 30 	     512	     512	 97.45 	-
 S66703    	2025-276AP	Pelican 6	2025 Nov 28 	2025 Nov 28	*	*	-	Pelican	2	P	M	B	IMG	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     465	     469	 97.37 	-
 S66704    	2025-276AQ	Flock 4h-1	2025 Nov 28 	2025 Nov 28	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	[US]	-	-	-	-	-	2025 Nov 30 	     511	     513	 97.44 	-
 S66705    	2025-276AR	Flock 4h-2	2025 Nov 28 	2025 Nov 28	*	*	-	Flock-4	2	-	-	B	IMG	S	-	-	[US]	-	-	-	-	-	2025 Dec 18 	     511	     512	 97.44 	-
@@ -26454,13 +26454,13 @@ S68443    	2026-067AD	Dream Big 2	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TEC
 S68444    	2026-067AE	SharjahSat-2	2026 Mar 30 	2026 Mar 30	*	*	-	Sharjah	-	-	-	A	TECH	S	-	-	[UAE]	-	-	-	-	-	2026 Apr 14 	     510	     512	 97.45 	-
 S68445    	2026-067AF	Dream Big 3	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     517	 97.45 	-
 S68446    	2026-067AG	Hades Spinnyone	2026 Mar 30 	2026 Mar 30	*	*	-	Hydra	-	-	-	A	COM	S	-	-	[E]	-	-	-	-	-	2026 Apr 14 	     511	     518	 97.44 	-
-S68447    	2026-067AH	IRIDE-MS1-Eaglet-2-14	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     510	     512	 97.45 	-
+S68447    	2026-067AH	IRIDE-MS1-Eaglet-2-14	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     510	     512	 97.45 	-
 S68448    	2026-067AJ	Hawk 14A	2026 Mar 30 	2026 Mar 30	*	*	-	H360	1	P	M	B	SIG	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     509	     511	 97.46 	-
-S68449    	2026-067AK	IRIDE-MS1-Eaglet-2-9	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
-S68450    	2026-067AL	IRIDE-MS1-Eaglet-2-13	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
-S68451    	2026-067AM	IRIDE-MS1-Eaglet-2-10	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
-S68452    	2026-067AN	IRIDE-MS1-Eaglet-2-16	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
-S68453    	2026-067AP	IRIDE-MS1-Eaglet-2-11	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
+S68449    	2026-067AK	IRIDE-MS1-Eaglet-2-9	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
+S68450    	2026-067AL	IRIDE-MS1-Eaglet-2-13	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
+S68451    	2026-067AM	IRIDE-MS1-Eaglet-2-10	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
+S68452    	2026-067AN	IRIDE-MS1-Eaglet-2-16	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
+S68453    	2026-067AP	IRIDE-MS1-Eaglet-2-11	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
 S68454    	2026-067AQ	AISSAT-4	2026 Mar 30 	2026 Mar 30	*	*	-	NORSAT	-	-	-	C	COM	S	-	-	[N]	-	-	-	-	-	2026 Apr 14 	     512	     517	 97.45 	-
 S68455    	2026-067AR	Dream Big 1	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
 S68456    	2026-067AS	Parus-6U1	2026 Mar 30 	2026 Mar 30	*	*	-	TASA Cube	-	-	-	C	TECH	S	-	-	[TW]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
@@ -26468,8 +26468,8 @@ S68457    	2026-067AT	Dream Big 5	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TEC
 S68458    	2026-067AU	SAL-E	2026 Mar 30 	2026 Mar 30	*	*	-	CP	-	-	-	A	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.44 	-
 S68459    	2026-067AV	Dream Big 6	2026 Mar 30 	2026 Mar 30	*	*	-	NSL	-	-	-	B	TECH	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.45 	-
 S68460    	2026-067AW	COSMO	2026 Mar 30 	2026 Mar 30	*	*	-	UCO	-	-	-	A	SCI	S	-	-	[US]	-	-	-	-	-	2026 Apr 14 	     512	     518	 97.44 	-
-S68461    	2026-067AX	IRIDE-MS1-Eaglet-2-12	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
-S68462    	2026-067AY	IRIDE-MS1-Eaglet-2-15	2026 Mar 30 	2026 Mar 30	*	*	-	OHBI	-	-	-	B	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
+S68461    	2026-067AX	IRIDE-MS1-Eaglet-2-12	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
+S68462    	2026-067AY	IRIDE-MS1-Eaglet-2-15	2026 Mar 30 	2026 Mar 30	*	*	-	IRIDE MS1	-	-	-	C	TECH	S	-	-	[I]	-	-	-	-	-	2026 Apr 14 	     511	     512	 97.45 	-
 S68463    	2026-067AZ	GARAI B	2026 Mar 30 	2026 Mar 30	*	*	-	Satlantis	-	-	-	B	IMG	S	-	-	[E]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
 S68464    	2026-067BA	FGN-100-D3	2026 Mar 30 	2026 Mar 30	*	*	-	Ulug Bey	-	-	-	B	NAV	S	-	-	[TR]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
 S68465    	2026-067BB	Hotsat-2	2026 Mar 30 	2026 Mar 30	*	*	-	SatVu	-	P	-	B	IMG	S	-	-	[UK]	-	-	-	-	-	2026 Apr 14 	     512	     515	 97.45 	-
@@ -26972,13 +26972,13 @@ S68977    	2026-099AC	Starlink 37371	2026 May  1 	2026 May  1	*	*	-	Starlink 2MO
 S68978    	2026-099AD	Starlink 37293	2026 May  1 	2026 May  1	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S68979    	2026-099AE	Starlink 36248	2026 May  1 	2026 May  1	*	*	-	Starlink 2MO S1	7 8	P	M	B	COM	S	-	-	[US]	-	-	-	-	-	2026 Aug  7 	     461	     463	 53.16 	-
 S68980    	2026-100A	PEARL-1B	2026 May  3 	2026 May  3	*	*	-	Foxconn	-	-	-	B	COM	S	-	-	[TW]	-	-	-	-	-	2026 May  8 	     592	     600	 97.74 	-
-S68981    	2026-100B	IRIDE-MS2-HEO-07	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
-S68982    	2026-100C	IRIDE-MS2-HEO-10	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
-S68983    	2026-100D	IRIDE-MS2-HEO-11	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     595	 97.74 	-
-S68984    	2026-100E	IRIDE-MS2-HEO-12	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
-S68985    	2026-100F	IRIDE-MS2-HEO-13	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     593	 97.74 	-
-S68986    	2026-100G	IRIDE-MS2-HEO-14	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     592	 97.74 	-
-S68987    	2026-100H	IRIDE-MS2-HEO-15	2026 May  3 	2026 May  3	*	*	-	Argotec	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     592	 97.74 	-
+S68981    	2026-100B	IRIDE-MS2-HEO-07	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
+S68982    	2026-100C	IRIDE-MS2-HEO-10	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
+S68983    	2026-100D	IRIDE-MS2-HEO-11	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     595	 97.74 	-
+S68984    	2026-100E	IRIDE-MS2-HEO-12	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     596	 97.74 	-
+S68985    	2026-100F	IRIDE-MS2-HEO-13	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     593	 97.74 	-
+S68986    	2026-100G	IRIDE-MS2-HEO-14	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     592	 97.74 	-
+S68987    	2026-100H	IRIDE-MS2-HEO-15	2026 May  3 	2026 May  3	*	*	-	IRIDE MS2	-	-	-	C	IMG	S	-	-	[I]	-	-	-	-	-	2026 May  8 	     592	     592	 97.74 	-
 S68988    	2026-100J	Telperion	2026 May  3 	2026 May  3	*	*	-	Orora	-	-	-	B	IMG	S	-	-	[GR]	-	-	-	-	-	2026 May  8 	     592	     599	 97.74 	-
 S68989    	2026-100K	BusanSat	2026 May  3 	2026 May  3	*	*	-	Nara Space	-	-	-	B	IMG	S	-	-	[KR]	-	-	-	-	-	2026 May  8 	     592	     598	 97.74 	-
 S68990    	2026-100L	PEARL-1A	2026 May  3 	2026 May  3	*	*	-	Foxconn	-	-	-	B	COM	S	-	-	[TW]	-	-	-	-	-	2026 May  8 	     592	     598	 97.73 	-

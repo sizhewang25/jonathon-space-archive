@@ -1,5 +1,5 @@
 #Launch_Tag	Launch_Date	Piece	Type	Name	PLName	JCAT	SatOwner	SatState	LV_Type	Flight_ID	Platform	Launch_Site	Launch_Pad	Ascent_Site	Ascent_Pad	Agency	LVState	Launch_Code	LTCite
-# Updated 2026 Dec 28 0017:28
+# Updated 2026 Dec 29 1014:54
 1957 ALP  	1957 Oct  4 1928:34	1957 ALP 2	P           	1-y ISZ	PS-1	S00002    	OKB1	SU	Sputnik 8K71PS	M1-PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Energiya
 1957 BET  	1957 Nov  3 0230:42	1957 BET 1	P A         	2-y ISZ	PS-2	S00003    	OKB1	SU	Sputnik 8K71PS	M1-2PS	-	NIIP-5	LC1	-	-	MVS	SU	OS  	Grahn-WWW
 1957-F01  	1957 Dec  6 1644:35	1957-F01	P   F       	Vanguard	Vanguard Test Satellite F	F00002    	NRL	US	Vanguard	TV-3	-	CC	LC18A	-	-	NRL	US	OF  	Vang-ER9948
@@ -26757,6 +26757,7 @@
 2025-216 	2025 Sep 25 0839:00	2025-216AB	P      O  M 	Starlink 34692	Starlink Group 10-15-26	S65759    	SPXS	US	Falcon 9	542/B1080.22 F540	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-216 	2025 Sep 25 0839:00	2025-216AC	P      O  M 	Starlink 34890	Starlink Group 10-15-27	S65760    	SPXS	US	Falcon 9	542/B1080.22 F540	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
 2025-216 	2025 Sep 25 0839:00	2025-216AD	P      O  M 	Starlink 34889	Starlink Group 10-15-28	S65761    	SPXS	US	Falcon 9	542/B1080.22 F540	-	CC	LC40	-	-	SPX	US	OS  	celestrak.org
+2025-217 	2025 Sep 25 1209	2025-217R	P      R rM 	Kuiper-00163	Kuiper KA03-16	S65777    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217A	P      O  M 	Kuiper-00120	Kuiper KA03-01	S65762    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217B	P      D  M 	Kuiper-00132	Kuiper KA03-02	S65763    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217C	P      O  M 	Kuiper-00133	Kuiper KA03-03	S65764    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
@@ -26772,7 +26773,6 @@
 2025-217 	2025 Sep 25 1209	2025-217N	P      O  M 	Kuiper-00155	Kuiper KA03-13	S65774    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217P	P      O  M 	Kuiper-00156	Kuiper KA03-14	S65775    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217Q	P      T  M 	Kuiper-00158	Kuiper KA03-15	S65776    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
-2025-217 	2025 Sep 25 1209	2025-217R	P      R rM 	Kuiper-00163	Kuiper KA03-16	S65777    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217S	P      O  M 	Kuiper-00165	Kuiper KA03-17	S65778    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217T	P      O  M 	Kuiper-00166	Kuiper KA03-18	S65779    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
 2025-217 	2025 Sep 25 1209	2025-217U	P      O  M 	Kuiper-00167	Kuiper KA03-19	S65780    	KUIP	US	Atlas V 551	AV-108	-	CC	SLC41	-	-	ULAL	US	OS  	Wire
@@ -30421,7 +30421,7 @@
 2026-128 	2026 Jun  9 0823	2026-128A	P      D  M 	Qianfan DTC 01	Qianfan DTC 01	S69472    	YUANX	CN	Zhuque-2E	Y6	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
 2026-128 	2026 Jun  9 0823	2026-128B	P           	Zhongguo Yidong 02	Zhongguo Yidong 02	S69473    	ZYD	CN	Zhuque-2E	Y6	-	JQ	LC43/96A	-	-	LANDSP	CN	OS  	nasaspaceflight.com
 2026-129 	2026 Jun 11 0730	2026-129A	P   G       	Tongxin Jishu Shiyan 25	TJS 25	S69474    	ZZB/CAST	CN	Chang Zheng 5	Y11	-	WEN	LC101	-	-	CALT	CN	OS  	nasaspaceflight.com
-2026-130 	2026 Jun 11 0800?	2026-130	PX  P       	CURVEBALL	CURVEBALL	A11891    	MDA	US	HASTE	89	-	MARS	Pad 0C	-	-	RLABU	US	OS  	nasaspaceflight.com
+2026-130 	2026 Jun 11 0814?	2026-130	PX  P       	CURVEBALL	CURVEBALL	A11891    	MDA	US	HASTE	89	-	MARS	Pad 0C	-	-	RLABU	US	OS  	nasaspaceflight.com
 2026-131 	2026 Jun 11 1505:59	2026-131A	P      O  M 	Starlink 37816	Starlink Group 17-44-01	S69478    	SPXS	US	Falcon 9	xxx/B1071.34 F650	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-131 	2026 Jun 11 1505:59	2026-131B	P      O  M 	Starlink 37878	Starlink Group 17-44-02	S69479    	SPXS	US	Falcon 9	xxx/B1071.34 F650	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
 2026-131 	2026 Jun 11 1505:59	2026-131C	P      O  M 	Starlink 37817	Starlink Group 17-44-03	S69480    	SPXS	US	Falcon 9	xxx/B1071.34 F650	-	VSFBS	SLC4E	-	-	SPX	US	OS  	SpaceX
@@ -32598,4 +32598,10 @@
 2026-298 	2026 Dec 27 0051	2026-298J	P           	Geely Xingzuo 07 zu 09 xing	GeeSAT 7-09	S101828   	GEESP	CN	Jielong-3	Y14	DFHT	HHAI	LP6	-	-	CZHJ	CN	OS  	nasaspaceflight.com
 2026-298 	2026 Dec 27 0051	2026-298K	P           	Geely Xingzuo 07 zu 10 xing	GeeSAT 7-10	S101829   	GEESP	CN	Jielong-3	Y14	DFHT	HHAI	LP6	-	-	CZHJ	CN	OS  	nasaspaceflight.com
 2026-298 	2026 Dec 27 0051	2026-298L	P           	Geely Xingzuo 07 zu 11 xing	GeeSAT 7-11	S101830   	GEESP	CN	Jielong-3	Y14	DFHT	HHAI	LP6	-	-	CZHJ	CN	OS  	nasaspaceflight.com
-2026-299 	2026 Dec 27 1356:35?	2026-299A	P           	Global-35?	BlackSky Global Gen 3-5?	S101832   	BSKG	US	Electron	105	-	MAHIA	LC1A	-	-	RLABN	NZ	OS  	nasaspaceflight.com
+2026-299 	2026 Dec 27 1356:35?	2026-299A	P           	Global-38	BlackSky Global Gen 3-8	S101832   	BSKG	US	Electron	105	-	MAHIA	LC1A	-	-	RLABN	NZ	OS  	nasaspaceflight.com
+2026-300 	2026 Dec 28 0944:25	2026-300A	P           	IRIDE Nimbus SAR 1	Nimbus SAR 1	S101835   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
+2026-300 	2026 Dec 28 0944:25	2026-300B	P           	IRIDE Nimbus SAR 2	Nimbus SAR 2	S101836   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
+2026-300 	2026 Dec 28 0944:25	2026-300C	P           	IRIDE Nimbus SAR 3	Nimbus SAR 3	S101837   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
+2026-300 	2026 Dec 28 0944:25	2026-300D	P           	IRIDE Nimbus SAR 4	Nimbus SAR 4	S101838   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
+2026-300 	2026 Dec 28 0944:25	2026-300E	P           	IRIDE Nimbus SAR 5	Nimbus SAR 5	S101839   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
+2026-300 	2026 Dec 28 0944:25	2026-300F	P           	IRIDE Nimbus SAR 6	Nimbus SAR 6	S101840   	ASI/ESA	I	Vega C	VV31	-	CSG	ZLV	-	-	AVIO	I	OS  	spaceflightnow.com
